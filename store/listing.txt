@@ -1,0 +1,102 @@
+DEN64 — GOOGLE PLAY STORE LISTING (English, US)
+Trademark rules: no "N64", "Nintendo", console names, game names, logos or screenshots
+of commercial games anywhere in the listing (title, text, graphics, screenshots, video).
+
+==== App name (max 30) ====
+Den64 - Retro Console Emulator
+
+==== Short description (max 80) ====
+Play your own 64-bit cartridge backups in HD. No ads, no tracking, no accounts.
+
+==== Full description (max 4000) ====
+Den64 is a fast, modern emulator for the classic 64-bit cartridge console era, made for people who want to play their own game backups on their phone, tablet or Android handheld without fiddling with settings.
+
+Pick a folder, press Play. Den64 does the rest.
+
+ZERO-CONFIG
+• Point Den64 at the folder with your game files (.z64, .n64, .v64, .zip or .7z) and it builds your library automatically, including archives that hold several versions of a game
+• ROM hack and translation patches (.bps / .ips) applied automatically, without touching your files
+• Smart per-game defaults: Den64 knows which games save to a memory card and which support rumble, and sets each one up for you
+• Three simple graphics presets (Accurate, HD, Performance) instead of dozens of plugin options
+
+SHARPER THAN EVER
+• 2× and 3× HD upscaling for crisp 3D
+• Optional 16:9 widescreen
+• Scanline and CRT screen filters
+• High-resolution texture packs you already own, imported in a tap
+• Settings are saved per game, and changes apply with one tap (you pick up exactly where you were)
+
+SAVE ANYWHERE
+• Save states with thumbnails: Auto, Quick and 8 manual slots
+• Quick save / quick load from the menu or a controller shortcut
+• Auto-save when you leave and auto-resume when you come back
+• Battery saves written automatically, plus a Recovery state every few minutes in case a game freezes
+• Back up all your saves, states, settings and button layouts to a single file (Drive, SD card, PC) and restore them on a new phone
+• Automatic backup after every session to a file you choose (put it in your cloud folder)
+• Undo an accidental state load
+
+PLAY YOUR WAY
+• Portrait mode: the game on top, controls underneath, so your thumbs never cover the action
+• Smart touch controls you can move, resize and hide, which hide automatically when a controller is in use
+• Combo buttons: one touch presses two buttons at once (perfect for long jumps and lock-on attacks)
+• Most Bluetooth and USB gamepads and Android gaming handhelds work out of the box
+• Full button remapping, saved per controller or per game
+• Launch games straight from frontends like ES-DE, Daijisho and Beacon
+• Up to 4 players with 4 controllers: pick who is Player 1-4, and Den64 remembers it after a reconnect
+• Rumble on your phone or controller
+• Adjustable stick deadzone and range, for controllers and the on-screen stick
+• Game volume control, and your music or podcast keeps playing alongside the game
+• Fast-forward 2×–4×
+• Cheat codes, saved per game
+• Expansion Pak and Transfer Pak support
+• Your own cover pictures matched to your games automatically
+
+RESPECTS YOU
+• One price, everything included: no ads, no subscriptions, no in-app purchases
+• No notification permission required, no "rate this app" pop-ups, no online check-ins
+• No internet permission: Den64 cannot send anything anywhere
+• No accounts, no analytics, no tracking
+
+OPEN SOURCE
+Den64 is free software under the GNU GPL v2, built on the open-source Mupen64Plus-Next emulation core with the GLideN64 renderer. The complete source code is available at github.com/quillandcell-commits/den64. Buying Den64 on Google Play supports its development and gets you automatic updates.
+
+IMPORTANT
+Den64 does not include any games, BIOS files or box art. You must supply your own legally obtained game files. Den64 is an independent project and is not affiliated with, endorsed by or sponsored by any console manufacturer or game publisher.
+
+Works on phones, tablets, Android handhelds and Android TV / Google TV. Requires a device with OpenGL ES 3.0. A recent mid-range phone or better is recommended for HD upscaling.
+
+==== Category / tags ====
+App type: Game  ·  Category: Arcade (or Tools: pick one and keep it for future updates)
+Tags: Emulator, Retro, Offline
+
+==== Contact ====
+Email: support@quillandcell.com
+Website: https://quillandcell.com
+Privacy policy URL: https://quillandcell.com/den64/privacy  (upload docs/privacy-policy.html there)
+
+==== Graphics ====
+App icon 512×512:          store/graphics/play-icon-512.png
+Feature graphic 1024×500:  store/graphics/feature-graphic-1024x500.png
+Phone screenshots (2–8, 16:9 or 9:16, min 1080 px on the short side for promotion): take on your phone,
+showing ONLY homebrew / the built-in test ROM:
+  1. Library (with homebrew titles only)
+  2. Game details sheet (Graphics + Controller Pak "Auto" chips)
+  3. Pause menu over the colour-bar test ROM (save-state strip)
+  4. Remap buttons screen
+  5. Touch-control edit mode
+  6. Settings → Saves (backup / restore)
+
+==== Data safety form ====
+Does your app collect or share any of the required user data types?  → No
+(Data collected: none. Data shared: none. The app has no INTERNET permission.)
+Is all of the user data collected by your app encrypted in transit? → not applicable (none collected)
+Do you provide a way for users to request that their data is deleted? → not applicable (none collected)
+
+==== Content rating (IARC) ====
+Category: Game. Answer No to violence,
+sexuality, language, controlled substances, gambling, user interaction/chat, sharing location,
+digital purchases. Expected rating: Everyone / PEGI 3.
+
+==== Other declarations ====
+Ads: No · Target audience: 13+ (not designed for children) · News app: No ·
+Government app: No · Financial features: None · Health: None · Account deletion: not applicable (no accounts)

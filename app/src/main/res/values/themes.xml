@@ -1,0 +1,8 @@
+<resources>
+    <style name="Theme.Den64" parent="android:Theme.Material.NoActionBar">
+        <item name="android:windowBackground">@color/den_background</item>
+    </style>
+    <style name="Theme.Den64.Fullscreen" parent="Theme.Den64">
+        <item name="android:windowBackground">@android:color/black</item>
+    </style>
+</resources>

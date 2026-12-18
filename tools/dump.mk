@@ -1,0 +1,31 @@
+ROOT_DIR := ROOTX
+LIBRETRO_DIR := $(ROOT_DIR)/libretro
+INCFLAGS := -I$(ROOT_DIR)/GLideN64/src/GLideNHQ/inc
+platform := android
+COREFLAGS :=
+GLES :=
+GLES3 := 1
+HAVE_NEON :=
+SOURCES_C :=
+SOURCES_CXX :=
+SOURCES_ASM :=
+SOURCES_NASM :=
+ANDROID := 1
+HAVE_PARALLEL_RSP := 0
+HAVE_PARALLEL_RDP := 0
+HAVE_THR_AL := 1
+LLE := 0
+AWK_DEST_DIR := ASMDEFX
+include $(CORE)/Makefile.common
+all:
+	@echo "SRC_C=$(SOURCES_C)"
+	@echo "SRC_CXX=$(SOURCES_CXX)"
+	@echo "SRC_ASM=$(SOURCES_ASM)"
+	@echo "SRC_NASM=$(SOURCES_NASM)"
+	@echo "INC=$(INCFLAGS)"
+	@echo "CORE=$(COREFLAGS)"
+	@echo "GL=$(GLFLAGS)"
+	@echo "DYNA=$(DYNAFLAGS)"
+	@echo "CF=$(CFLAGS)"
+	@echo "CXXF=$(CXXFLAGS)"
+	@echo "LD=$(LDFLAGS)"

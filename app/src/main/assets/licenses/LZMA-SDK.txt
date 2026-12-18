@@ -1,0 +1,11 @@
+LZMA SDK (7-Zip decoder), version 26.06
+Copyright holder: Igor Pavlov
+
+The LZMA SDK has been placed in the public domain by its author. Each source file
+used by Den64 states "Public domain" in its header. It may be copied, modified,
+used, compiled and distributed, in source or binary form, for any purpose,
+commercial or not, without restriction.
+
+Den64 uses the unmodified C decoder files (7z archive reading, LZMA, LZMA2, BCJ,
+Delta and PPMd decoders) to open .7z game files. Source: https://www.7-zip.org/sdk.html
+(the same files are in https://github.com/ip7z/7zip, folder C/).

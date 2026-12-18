@@ -1,0 +1,7 @@
+# Cleanup: app data, pushed files, emulator off
+serial emulator-5554
+sh am force-stop com.quillandcell.den64
+sh pm clear com.quillandcell.den64
+sh rm -rf /sdcard/Download/Den64Demo /sdcard/d64shoot /data/local/tmp/g1.z64 /data/local/tmp/d1.z64
+sh ls /sdcard/Download
+win "%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe" -s emulator-5554 emu kill

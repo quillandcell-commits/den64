@@ -1,0 +1,27 @@
+*.iml
+.gradle/
+/local.properties
+/.idea/
+.DS_Store
+build/
+/captures
+.externalNativeBuild/
+.cxx/
+# Unpacked core source (regenerated from n64core/third_party/*.tar.gz on first build)
+n64core/src/main/cpp/x/
+n64core/src/main/cpp/.extract.lock
+# Release signing: never commit keys or passwords (see keystore.properties.example)
+keystore.properties
+*.jks
+*.keystore
+# Signed builds (Android Studio "Generate Signed App Bundle/APK" writes to app/release/)
+app/release/
+app/debug/
+*.apk
+*.aab
+*.apks
+# Phone test files (regenerate: python tools/testrom/make_phone_test_files.py)
+test-files/
+
+# Kotlin compiler cache
+.kotlin/

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Android 6-11 Auto Backup (25 MB quota): library database, battery saves and app settings. Save states
+     are too big for the quota; never ROMs (they live in the player's own folders). -->
+<full-backup-content>
+    <include domain="database" path="." />
+    <include domain="file" path="saves/" />
+    <include domain="sharedpref" path="den64_settings.xml" />
+</full-backup-content>

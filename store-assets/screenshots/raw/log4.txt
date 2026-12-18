@@ -1,0 +1,321 @@
+--------- beginning of main
+12-15 07:28:59.272  1533  1704 D WM-GreedyScheduler: Ignoring {WorkSpec: f2164164-cb42-43fc-b01a-cf3c58f9f54c}. Requires device idle.
+12-15 07:28:59.272  1533  1704 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e519aa3-fad3-4ea5-a933-979261d27dec}. Requires device idle.
+12-15 07:28:59.272  1533  1704 D WM-GreedyScheduler: Starting work for 30bc99fa-0748-4eb9-9aa9-4831a6d78e4e
+12-15 07:28:59.273  1533  1704 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=30bc99fa-0748-4eb9-9aa9-4831a6d78e4e, generation=0)
+12-15 07:28:59.278  1533  1533 D WM-WorkerWrapper: Starting work for com.android.providers.media.MediaServiceV2
+12-15 07:28:59.279  1533  1533 D WM-SystemJobService: onStartJob for WorkGenerationalId(workSpecId=30bc99fa-0748-4eb9-9aa9-4831a6d78e4e, generation=0)
+12-15 07:28:59.279  1533  7069 I MediaServiceV2: Work initiated for action [ android.intent.action.MEDIA_SCANNER_SCAN_FILE ]
+12-15 07:28:59.280  1533  1826 D WM-Processor: Work WorkGenerationalId(workSpecId=30bc99fa-0748-4eb9-9aa9-4831a6d78e4e, generation=0) is already enqueued for processing
+12-15 07:28:59.284  1533  7069 I MediaServiceV2: Work ended for action [ android.intent.action.MEDIA_SCANNER_SCAN_FILE ]
+12-15 07:28:59.284  1533  1826 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=30bc99fa-0748-4eb9-9aa9-4831a6d78e4e, tags={ com.android.providers.media.MediaServiceV2 } ]
+12-15 07:28:59.285  1533  1533 D WM-Processor: Processor 30bc99fa-0748-4eb9-9aa9-4831a6d78e4e executed; reschedule = false
+12-15 07:28:59.285  1533  1533 D WM-SystemJobService: 30bc99fa-0748-4eb9-9aa9-4831a6d78e4e executed on JobScheduler
+12-15 07:28:59.287  1533  1826 D WM-GreedyScheduler: Cancelling work ID 30bc99fa-0748-4eb9-9aa9-4831a6d78e4e
+12-15 07:28:59.288  1533  1826 D WM-GreedyScheduler: Ignoring {WorkSpec: 0334439d-14d5-4c8a-aa17-e8c2434d9eb6}. Requires device idle.
+12-15 07:28:59.288  1533  1826 D WM-GreedyScheduler: Ignoring {WorkSpec: f2164164-cb42-43fc-b01a-cf3c58f9f54c}. Requires device idle.
+12-15 07:28:59.288  1533  1826 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e519aa3-fad3-4ea5-a933-979261d27dec}. Requires device idle.
+--------- beginning of system
+12-15 07:28:59.288   730   755 W JobScheduler: Job didn't exist in JobStore: a22f984 {androidx.work.systemjobscheduler} #u0a225/652 #MediaServiceV2#@androidx.work.systemjobscheduler@com.google.android.providers.media.module/androidx.work.impl.background.systemjob.SystemJobService
+12-15 07:28:59.288  1533  1533 D WM-SystemJobService: onStopJob for WorkGenerationalId(workSpecId=30bc99fa-0748-4eb9-9aa9-4831a6d78e4e, generation=0)
+12-15 07:28:59.298  1533  1704 D WM-SystemJobScheduler: Scheduling work ID d4bff012-3c22-4ca4-a961-e55e8e169d50Job ID 653
+12-15 07:28:59.299  1533  1704 D WM-GreedyScheduler: Ignoring {WorkSpec: 0334439d-14d5-4c8a-aa17-e8c2434d9eb6}. Requires device idle.
+12-15 07:28:59.299  1533  1704 D WM-GreedyScheduler: Ignoring {WorkSpec: f2164164-cb42-43fc-b01a-cf3c58f9f54c}. Requires device idle.
+12-15 07:28:59.299  1533  1704 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e519aa3-fad3-4ea5-a933-979261d27dec}. Requires device idle.
+12-15 07:28:59.299   567   567 I adbd    : adbd service requested 'sync:'
+12-15 07:28:59.359   567   567 I adbd    : adbd service requested 'shell,v2,raw:uiautomator dump /sdcard/d64shoot/r4_game.xml'
+12-15 07:28:59.408  7071  7071 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-15 07:28:59.410  7071  7071 I AndroidRuntime: Using default boot image
+12-15 07:28:59.410  7071  7071 I AndroidRuntime: Leaving lock profiling enabled
+12-15 07:28:59.411  7071  7071 I app_process: Core platform API enforcement enabled from the hiddenapi_platform_enforcement flag and the device API level
+12-15 07:28:59.411  7071  7071 I app_process: Using generational CollectorTypeCMC GC.
+12-15 07:28:59.458  7071  7071 D nativeloader: InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-15 07:28:59.465  7071  7071 D nativeloader: Load libicu_jni.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-15 07:28:59.465  7071  7071 D app_process: u_setTimeZoneFilesDirectory("/apex/com.android.tzdata/etc/tz/versioned/10/icu") succeeded. 
+12-15 07:28:59.465  7071  7071 D app_process: I18n APEX ICU file found: /apex/com.android.i18n/etc/icu/icudt78l.dat
+12-15 07:28:59.465  7071  7071 D nativeloader: Load libjavacore.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-15 07:28:59.465  7071  7071 D nativeloader: Load libopenjdk.so using APEX ns com_android_art for caller /apex/com.android.art/javalib/core-oj.jar: ok
+12-15 07:28:59.465   730   920 I HalDevMgr: bestIfaceCreationProposal is null, requestIface=STA, existingIface=[name=wlan0 type=STA]
+12-15 07:28:59.466  7071  7071 I app_process: Priority-to-niceness mapping: 19, 16, 13, 10, 0, -2, -4, -5, -6, -8
+12-15 07:28:59.466  7071  7071 W app_process: Unexpected CPU variant for x86: x86_64.
+12-15 07:28:59.466  7071  7071 W app_process: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, alderlake, pantherlake, default
+12-15 07:28:59.467  7071  7071 W app_process: ClassLoaderContext shared library size mismatch. Expected=2, found=0 (PCL[]{PCL[/system/framework/android.test.base.jar*736588042]#PCL[/system/framework/android.test.mock.jar*4008448454]} | PCL[])
+12-15 07:28:59.468  7071  7071 W app_process: ClassLoaderContext classpath size mismatch. expected=0, found=1 (PCL[]{PCL[/system/framework/android.test.runner.jar*805256125]{PCL[/system/framework/android.test.base.jar*736588042]#PCL[/system/framework/android.test.mock.jar*4008448454]}#PCL[/system/framework/android.test.base.jar*736588042]} | PCL[/system/framework/android.test.runner.jar*805256125])
+12-15 07:28:59.480  7071  7071 D nativeloader: Load libframework-connectivity-tiramisu-jni.so using APEX ns com_android_tethering for caller /apex/com.android.tethering/javalib/framework-connectivity-t.jar: ok
+12-15 07:28:59.480  7071  7071 D AndroidRuntime: Calling main entry com.android.commands.uiautomator.Launcher
+12-15 07:28:59.482  7071  7071 I AconfigPackage: android.media.swcodec.flags is mapped to com.android.media.swcodec
+12-15 07:28:59.482  7071  7071 I AconfigPackage: com.android.permission.flags is mapped to com.android.permission
+12-15 07:28:59.482  7071  7071 I AconfigPackage: com.android.permissioncontroller.flags is mapped to com.android.permission
+12-15 07:28:59.482  7071  7071 I AconfigPackage: com.google.android.widevine.flags is mapped to com.google.android.widevine
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.icu is mapped to com.android.i18n
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.appsearch.flags is mapped to com.android.appsearch
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.uprobestats.flags is mapped to com.android.uprobestats
+12-15 07:28:59.483  7071  7071 I AconfigPackage: android.uprobestats.mainline.flags is mapped to com.android.uprobestats
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.crashrecovery.flags is mapped to com.android.crashrecovery
+12-15 07:28:59.483  7071  7071 I AconfigPackage: android.provider.flags is mapped to com.android.configinfrastructure
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.server.deviceconfig is mapped to com.android.configinfrastructure
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.compos.flags is mapped to com.android.compos
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.art.flags is mapped to com.android.art
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.art.rw.flags is mapped to com.android.art
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.libcore is mapped to com.android.art
+12-15 07:28:59.483  7071  7071 I AconfigPackage: android.telecom.flags is mapped to com.android.telephonycore
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.internal.telecom.flags is mapped to com.android.telephonycore
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.telephony.flags is mapped to com.android.telephonycore
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.media.extractor.flags is mapped to com.android.media
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.media.metrics.flags is mapped to com.android.media
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.media.mainline.flags is mapped to com.android.media
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.wifi.flags is mapped to com.android.wifi
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.org.conscrypt.flags is mapped to com.android.conscrypt
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.org.conscrypt.net.flags is mapped to com.android.conscrypt
+12-15 07:28:59.483  7071  7071 I AconfigPackage: com.android.healthfitness.flags is mapped to com.android.healthfitness
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.ipsec.flags is mapped to com.android.ipsec
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.nfc.module.flags is mapped to com.android.nfcservices
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.nfc.module.nonexported.flags is mapped to com.android.nfcservices
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.adservices.ondevicepersonalization.flags is mapped to com.android.ondevicepersonalization
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.adbd.flags is mapped to com.android.adbd
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.bluetooth.beta.flags is mapped to com.android.bt
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.bluetooth.flags is mapped to com.android.bt
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.devicelock.flags is mapped to com.android.devicelock
+12-15 07:28:59.484  7071  7071 I AconfigPackage: android.os.profiling is mapped to com.android.profiling
+12-15 07:28:59.484  7071  7071 I AconfigPackage: android.os.profiling.anomaly.flags is mapped to com.android.profiling
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.os.statsd.flags is mapped to com.android.os.statsd
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.webapp.flags is mapped to com.android.webapp
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.rkpd.flags is mapped to com.android.rkpd
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.cellbroadcastreceiver.flags is mapped to com.android.cellbroadcast
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.adservices.flags is mapped to com.android.adservices
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.sdksandbox.flags is mapped to com.android.adservices
+12-15 07:28:59.484  7071  7071 I AconfigPackage: android.app.sdksandbox.flags is mapped to com.android.adservices
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.uwb.flags is mapped to com.android.uwb
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.ranging.flags is mapped to com.android.uwb
+12-15 07:28:59.484  7071  7071 I AconfigPackage: com.android.npumanager is mapped to com.android.npumanager
+12-15 07:28:59.485  7071  7071 I AconfigPackage: android.graphics.pdf.flags is mapped to com.android.mediaprovider
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.providers.media.flags is mapped to com.android.mediaprovider
+12-15 07:28:59.485  7071  7071 I AconfigPackage: android.graphics.pdf.flags.readonly is mapped to com.android.mediaprovider
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.tethering.mainline.beta is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: android.net.http is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.tethering.readonly.flags is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: android.net.vcn is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.net.flags is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.tethering.flags is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.tethering.beta.test is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.nearby.flags is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.net.thread.flags is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.net.ct.flags is mapped to com.android.tethering
+12-15 07:28:59.485  7071  7071 I AconfigPackage: com.android.system.virtualmachine.flags is mapped to com.android.virt
+12-15 07:28:59.485  7071  7071 E FeatureFlagsImplExport: android.os.flagging.AconfigStorageReadException: ERROR_PACKAGE_NOT_FOUND: package android.xr cannot be found on the device
+12-15 07:28:59.486  7071  7071 D UiAutomationConnection: Created on user UserHandle{0}
+12-15 07:28:59.486  7071  7071 I UiAutomation: Initialized for user 0 on display 0
+12-15 07:28:59.486  7071  7071 W UiAutomation: Created with deprecatead constructor, assumes DEFAULT_DISPLAY
+12-15 07:28:59.487   730  1393 D AccessibilityManagerService: changeCurrentUserForTestAutomationIfNeededLocked(0): ignoring because device doesn't support visible background users
+12-15 07:28:59.487   730  1393 I UiAutomationManager: Registering UiTestAutomationService (id=com.android.server.accessibility/UiAutomation, flags=0x0) when called by user 0
+12-15 07:28:59.487   730  1393 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-15 07:28:59.488   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_shortcut_target_service, current:{}, new:{}
+12-15 07:28:59.488   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_button_targets, current:{}, new:{}
+12-15 07:28:59.488   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_gesture_targets, current:{}, new:{}
+12-15 07:28:59.488   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_qs_targets, current:{}, new:{}
+12-15 07:28:59.488   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_key_gesture_targets, current:{}, new:{}
+12-15 07:28:59.488   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_top_row_key_targets, current:{}, new:{}
+12-15 07:28:59.488   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_quick_access_targets, current:{}, new:{}
+12-15 07:28:59.488   730  1393 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-15 07:28:59.489  1566  1591 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-15 07:28:59.489  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:28:59.489  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:28:59.489  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:28:59.489  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:28:59.489  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:28:59.489  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:28:59.490  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:28:59.490  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:28:59.490  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:28:59.490  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:28:59.490  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:28:59.490  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:28:59.490  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:28:59.490  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:28:59.490  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:28:59.490  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-15 07:28:59.491  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface ambientcue with targets# 0 (types=[])
+12-15 07:28:59.491  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-15 07:28:59.491  1034  1161 I AmbientCueRepository: Receiving SmartSpace targets # 0
+12-15 07:28:59.491   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.491   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.491   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.491   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.491   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.491   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.492   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.492   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.492   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.492   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.492   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.492   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.492   730  1393 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-15 07:28:59.494   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_shortcut_target_service, current:{}, new:{}
+12-15 07:28:59.494   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_button_targets, current:{}, new:{}
+12-15 07:28:59.494   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_gesture_targets, current:{}, new:{}
+12-15 07:28:59.494   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_qs_targets, current:{}, new:{}
+12-15 07:28:59.494   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_key_gesture_targets, current:{}, new:{}
+12-15 07:28:59.494   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_top_row_key_targets, current:{}, new:{}
+12-15 07:28:59.494   730  1393 V AccessibilityUserState: updateShortcutTargets: type:accessibility_quick_access_targets, current:{}, new:{}
+12-15 07:28:59.494   730  1393 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-15 07:28:59.494   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.494   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.494   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.494   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.494   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.494   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.495   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:28:59.496   730   730 D BatterySaverPolicy: accessibility changed to true, updating policy.
+12-15 07:28:59.497  1566  1591 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-15 07:28:59.497  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:28:59.497  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:28:59.497  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:28:59.497  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:28:59.497  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:28:59.497  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:28:59.497  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:28:59.497  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:28:59.497  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:28:59.497  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:28:59.498  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:28:59.498  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:28:59.498  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:28:59.498  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:28:59.498  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:28:59.498  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-15 07:28:59.499  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface ambientcue with targets# 0 (types=[])
+12-15 07:28:59.499  1034  1161 I AmbientCueRepository: Receiving SmartSpace targets # 0
+12-15 07:28:59.500  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-15 07:28:59.502   730  1675 D AccessibilityManagerService: .getAccessibilityShortcutTargets {shortcutType=32, userId=0}
+12-15 07:29:00.501  1533  2839 W MediaProvider: isAppCloneUserPair for user 0: false
+12-15 07:29:00.513  7071  7071 W AccessibilityNodeInfoDumper: Fetch time: 13ms
+12-15 07:29:00.514   730  5499 V AccessibilityManagerService: onUserStateChangedLocked for userId: 0, forceUpdate: false
+12-15 07:29:00.515   730  5499 V AccessibilityUserState: updateShortcutTargets: type:accessibility_shortcut_target_service, current:{}, new:{}
+12-15 07:29:00.515   730  5499 V AccessibilityUserState: updateShortcutTargets: type:accessibility_button_targets, current:{}, new:{}
+12-15 07:29:00.515   730  5499 V AccessibilityUserState: updateShortcutTargets: type:accessibility_gesture_targets, current:{}, new:{}
+12-15 07:29:00.515   730  5499 V AccessibilityUserState: updateShortcutTargets: type:accessibility_qs_targets, current:{}, new:{}
+12-15 07:29:00.515   730  5499 V AccessibilityUserState: updateShortcutTargets: type:accessibility_key_gesture_targets, current:{}, new:{}
+12-15 07:29:00.515   730  5499 V AccessibilityUserState: updateShortcutTargets: type:accessibility_top_row_key_targets, current:{}, new:{}
+12-15 07:29:00.515   730  5499 V AccessibilityUserState: updateShortcutTargets: type:accessibility_quick_access_targets, current:{}, new:{}
+12-15 07:29:00.515   730  5499 W MagnificationConnectionManager: requestConnection duplicated request: connect=false, mConnectionState=DISCONNECTED
+12-15 07:29:00.515   730  5499 D AccessibilityManagerService: restoreCurrentUserForTestAutomationIfNeededLocked(): ignoring because device doesn't support visible background users
+12-15 07:29:00.515  1566  1591 I AiAiEcho: Settings changed for uri: content://settings/secure/accessibility_enabled
+12-15 07:29:00.516  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:29:00.516  7071  7071 D AndroidRuntime: Shutting down VM
+12-15 07:29:00.516  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:29:00.516  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:29:00.516  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:29:00.516  7071  7081 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-15 07:29:00.517  7071  7084 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-15 07:29:00.517  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:29:00.518  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:29:00.518  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:29:00.518  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:29:00.518  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:29:00.518  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:29:00.518  1566  1783 I AiAiEcho: Predicting[0]:  [CONTEXT sampling_count=5 ]
+12-15 07:29:00.518  1566  1783 I AiAiEcho: EchoTargets: 
+12-15 07:29:00.518  1566  1783 I AiAiEcho: Filtered by AiAi flag check: 
+12-15 07:29:00.518  1566  1783 I AiAiEcho: [CONTEXT ratelimit_period="10 SECONDS" ]
+12-15 07:29:00.518  1566  1783 I AiAiEcho: #remoteViewsTwiddler: feature disabled.
+12-15 07:29:00.519  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface lockscreen with targets# 0 (types=[])
+12-15 07:29:00.519  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface ambientcue with targets# 0 (types=[])
+12-15 07:29:00.519  7071  7080 W libbinder.IPCThreadState: call to talkWithDriver in joinThreadPool returned error: -9 (Bad file descriptor), FD: -1
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.520   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.521   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.521   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.521   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.521   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.521   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.521   730   730 W libbinder.IPCThreadState: Sending oneway calls to frozen process.
+12-15 07:29:00.521   730   730 D BatterySaverPolicy: accessibility changed to false, updating policy.
+12-15 07:29:00.522  1034  1161 I AmbientCueRepository: Receiving SmartSpace targets # 0
+12-15 07:29:00.523  1566  1783 I AiAiEcho: #postPredictionTargets: Sending updates to UISurface home with targets# 0 (types=[])
+12-15 07:29:00.792  1533  1533 D WM-DelayedWorkTracker: Scheduling work d4bff012-3c22-4ca4-a961-e55e8e169d50
+12-15 07:29:00.792  1533  1533 D WM-GreedyScheduler: Starting tracking for d4bff012-3c22-4ca4-a961-e55e8e169d50
+12-15 07:29:00.793  1533  1826 D WM-ConstraintTracker: BatteryNotLowTracker: initial state = true
+12-15 07:29:00.793  1533  1826 D WM-BrdcstRcvrCnstrntTrc: BatteryNotLowTracker: registering receiver
+12-15 07:29:00.793  1533  1826 D WM-GreedyScheduler: Constraints met: Scheduling work ID WorkGenerationalId(workSpecId=d4bff012-3c22-4ca4-a961-e55e8e169d50, generation=0)
+12-15 07:29:00.794  1533  1826 D WM-Processor: Processor: processing WorkGenerationalId(workSpecId=d4bff012-3c22-4ca4-a961-e55e8e169d50, generation=0)
+12-15 07:29:00.796  1533  1533 D WM-WorkerWrapper: Starting work for com.android.providers.media.photopicker.sync.ProactiveSyncWorker
+12-15 07:29:00.797  1533  7085 I PSyncWorker: Starting proactive picker sync from sync source: 1
+12-15 07:29:00.797  1533  7085 I PickerSyncTracker: Created new sync future java.util.concurrent.CompletableFuture@74637ca[Not completed, 1 dependents]. Future map: {d4bff012-3c22-4ca4-a961-e55e8e169d50=java.util.concurrent.CompletableFuture@74637ca[Not completed, 1 dependents]}
+12-15 07:29:00.798  1533  7085 D PickerSyncController: syncAllMediaFromProvider() LOCAL, auth=com.android.providers.media.photopicker, retry=true
+12-15 07:29:00.798  1533  7085 D PickerSyncController: getSyncRequestParams() LOCAL, auth=com.android.providers.media.photopicker
+12-15 07:29:00.799  1533  7085 D PickerSyncController:    Latest ID/Gen=1cd6ac4eee827cf8:0000-0000:external_primary/3687
+12-15 07:29:00.799  1533  7085 D PickerSyncController:    Cached ID/Gen=1cd6ac4eee827cf8:0000-0000:external_primary/3678
+12-15 07:29:00.799  1533  7085 D PickerSyncController:    RESULT=SyncRequestParams{type=MEDIA_INCREMENTAL, gen=3678, latest=Bundle[{last_media_sync_generation=3687, media_collection_id=1cd6ac4eee827cf8:0000-0000:external_primary}], pageSize=1000}
+12-15 07:29:00.799  1533  7085 I PickerSyncController: Executing SyncAdd. isLocal: true. authority: com.android.providers.media.photopicker
+12-15 07:29:00.799  1533  7085 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-15 07:29:00.799  1533  7085 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Locked by thread pool-4-thread-19]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.799  1533  7085 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.799  1533  7085 D ExternalDbFacade: Token received for queryMedia = null
+12-15 07:29:00.806  1533  7085 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-15 07:29:00.806  1533  7085 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Locked by thread pool-4-thread-19]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.806  1533  7085 D PickerSyncController: Saving next page token: 1797337739000|445 for key: local_provider:media_add:resume
+12-15 07:29:00.806  1533  7085 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.806  1533  7085 D PickerNotificationSender: Sending a notification for media update
+12-15 07:29:00.806  1533  7085 D PickerNotificationSender: Sending a notification for merged album media update Videos
+12-15 07:29:00.806  1533  7085 D PickerNotificationSender: Sending a notification for album media update Videos
+12-15 07:29:00.807  1533  7085 D PickerNotificationSender: Sending a notification for merged album media update Favorites
+12-15 07:29:00.807  1533  7085 D PickerNotificationSender: Sending a notification for album media update Favorites
+12-15 07:29:00.807  1533  7085 D ExternalDbFacade: Token received for queryMedia = 1797337739000|445
+12-15 07:29:00.808  1533  7085 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-15 07:29:00.808  1533  7085 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Locked by thread pool-4-thread-19]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.808  1533  7085 D PickerSyncController: Clearing next page token for key: local_provider:media_add:resume
+12-15 07:29:00.808  1533  7085 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.808  1533  7085 D PickerNotificationSender: Sending a notification for media update
+12-15 07:29:00.809  1533  7085 D PickerNotificationSender: Sending a notification for merged album media update Videos
+12-15 07:29:00.809  1533  7085 D PickerNotificationSender: Sending a notification for album media update Videos
+12-15 07:29:00.809  1533  7085 D PickerNotificationSender: Sending a notification for merged album media update Favorites
+12-15 07:29:00.809  1533  7085 D PickerNotificationSender: Sending a notification for album media update Favorites
+12-15 07:29:00.809  1533  7085 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.PAGE_TOKEN=1797337739000|445, android.provider.extra.SYNC_GENERATION=3678, android.provider.extra.PAGE_SIZE=1000}] Total Rows: 1
+12-15 07:29:00.809  1533  7085 I PickerSyncController: Executing SyncRemove. isLocal: true. authority: com.android.providers.media.photopicker
+12-15 07:29:00.809  1533  7085 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-15 07:29:00.809  1533  7085 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Locked by thread pool-4-thread-19]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.809  1533  7085 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.810  1533  7085 D PickerSyncLockManager: Trying to acquire lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = [] with timeout.
+12-15 07:29:00.810  1533  7085 D CloseableReentrantLock: Successfully acquired lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Locked by thread pool-4-thread-19]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.810  1533  7085 D PickerSyncController: Clearing next page token for key: local_provider:media_remove:resume
+12-15 07:29:00.810  1533  7085 D CloseableReentrantLock: Successfully released lock com.android.providers.media.photopicker.sync.CloseableReentrantLock@80414af[Unlocked]. Lock Name = CLOUD_PROVIDER_LOCK. Threads that may be waiting to acquire this lock = []
+12-15 07:29:00.810  1533  7085 D PickerNotificationSender: Sending a notification for media update
+12-15 07:29:00.810  1533  7085 D PickerNotificationSender: Sending a notification for merged album media update Videos
+12-15 07:29:00.810  1533  7085 D PickerNotificationSender: Sending a notification for album media update Videos
+12-15 07:29:00.810  1533  7085 D PickerNotificationSender: Sending a notification for merged album media update Favorites
+12-15 07:29:00.810  1533  7085 D PickerNotificationSender: Sending a notification for album media update Favorites
+12-15 07:29:00.811  1533  7085 I PickerSyncController: Paged sync successful. QueryArgs: Bundle[{android.provider.extra.PAGE_TOKEN=1797337739000|445, android.provider.extra.SYNC_GENERATION=3678, android.provider.extra.PAGE_SIZE=1000}] Total Rows: 0
+12-15 07:29:00.811  1533  7085 I PickerSyncTracker: Marked sync future complete for work id: d4bff012-3c22-4ca4-a961-e55e8e169d50. Future map: {}
+12-15 07:29:00.811  1533  7085 I PSyncWorker: Completed picker proactive sync complete from local provider.
+12-15 07:29:00.811  1533  1831 I WM-WorkerWrapper: Worker result SUCCESS for Work [ id=d4bff012-3c22-4ca4-a961-e55e8e169d50, tags={ com.android.providers.media.photopicker.sync.ProactiveSyncWorker } ]
+12-15 07:29:00.812  1533  1533 D WM-Processor: Processor d4bff012-3c22-4ca4-a961-e55e8e169d50 executed; reschedule = false
+12-15 07:29:00.812  1533  1533 D WM-GreedyScheduler: Stopping tracking for WorkGenerationalId(workSpecId=d4bff012-3c22-4ca4-a961-e55e8e169d50, generation=0)
+12-15 07:29:00.817  1533  1831 D WM-GreedyScheduler: Cancelling work ID d4bff012-3c22-4ca4-a961-e55e8e169d50
+12-15 07:29:00.817  1533  1831 D WM-GreedyScheduler: Ignoring {WorkSpec: 0334439d-14d5-4c8a-aa17-e8c2434d9eb6}. Requires device idle.
+12-15 07:29:00.817  1533  1831 D WM-GreedyScheduler: Ignoring {WorkSpec: f2164164-cb42-43fc-b01a-cf3c58f9f54c}. Requires device idle.
+12-15 07:29:00.817  1533  1831 D WM-GreedyScheduler: Ignoring {WorkSpec: 5e519aa3-fad3-4ea5-a933-979261d27dec}. Requires device idle.
+12-15 07:29:00.817  1533  1831 D WM-BrdcstRcvrCnstrntTrc: BatteryNotLowTracker: unregistering receiver
+12-15 07:29:01.380   567   567 I adbd    : adbd service requested 'sync:'
+12-15 07:29:01.437   567   567 I adbd    : adbd service requested 'shell,v2,raw:logcat -d -t 300 > /sdcard/d64shoot/log4.txt'
+12-15 07:29:01.442  1533  1776 W MediaProvider: isAppCloneUserPair for user 0: false

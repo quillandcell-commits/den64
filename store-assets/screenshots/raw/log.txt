@@ -1,0 +1,21 @@
+﻿=== run 12/15/2026 08:43:35 ===
+> serial emulator-5554
+serial = emulator-5554
+> sh am force-stop com.quillandcell.den64
+> sh pm clear com.quillandcell.den64
+Success
+> sh rm -rf /sdcard/Download/Den64Demo /sdcard/d64shoot /data/local/tmp/g1.z64 /data/local/tmp/d1.z64
+> sh ls /sdcard/Download
+Hollow Run Plus.ips
+MegaDen
+MegaDenTest
+SharedRiff.gp5
+TestTabs
+qa_pdfs
+sample_3page (merged).pdf
+> win "%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe" -s emulator-5554 emu kill
+OK: killing emulator, bye bye
+
+OK
+
+=== done 12/15/2026 08:43:36 ===

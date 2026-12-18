@@ -1,0 +1,4 @@
+<resources>
+    <!-- Working title. Avoid "N64"/"Nintendo" in the store name (trademarks). -->
+    <string name="app_name">Den64</string>
+</resources>

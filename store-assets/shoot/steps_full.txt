@@ -1,0 +1,220 @@
+# Den64 store screenshots: the whole shoot in order (Dec 15, 2026).
+# Coordinates are for Medium_Phone_API_37.0 (1080x2400). Raw shots land in ..\screenshots\raw\
+start "%LOCALAPPDATA%\Android\Sdk\emulator\emulator.exe" -avd Medium_Phone_API_37.0 -no-snapshot-save -no-boot-anim
+serial emulator-5554
+boot
+win cd ..\.. && set "JAVA_HOME=C:\Program Files\Android\Android Studio\jbr" && gradlew.bat installDebug --console=plain
+# -- clean app, demo games + covers + hack into /sdcard/Download/Den64Demo
+sh am force-stop com.quillandcell.den64
+sh pm clear com.quillandcell.den64
+sh rm -rf /sdcard/Download/Den64Demo
+sh mkdir -p /sdcard/Download/Den64Demo
+push tools\demorom3d\Hollow Hop.z64|/data/local/tmp/g1.z64
+push tools\demorom3d\Night Hop.z64|/data/local/tmp/g2.z64
+push tools\demorom3d\Dune Dash.z64|/data/local/tmp/g3.z64
+push tools\demorom3d\Frost Hop.z64|/data/local/tmp/g4.z64
+push tools\demorom3d\Candy Isle.bps|/data/local/tmp/g5.bps
+push tools\demorom3d\Hollow Hop.png|/data/local/tmp/c1.png
+push tools\demorom3d\Night Hop.png|/data/local/tmp/c2.png
+push tools\demorom3d\Dune Dash.png|/data/local/tmp/c3.png
+push tools\demorom3d\Frost Hop.png|/data/local/tmp/c4.png
+push tools\demorom3d\Candy Isle.png|/data/local/tmp/c5.png
+sh cp /data/local/tmp/g1.z64 '/sdcard/Download/Den64Demo/Hollow Hop.z64'
+sh cp /data/local/tmp/g2.z64 '/sdcard/Download/Den64Demo/Night Hop.z64'
+sh cp /data/local/tmp/g3.z64 '/sdcard/Download/Den64Demo/Dune Dash.z64'
+sh cp /data/local/tmp/g4.z64 '/sdcard/Download/Den64Demo/Frost Hop.z64'
+sh cp /data/local/tmp/g1.z64 '/sdcard/Download/Den64Demo/Candy Isle (Hollow Hop hack).z64'
+sh cp /data/local/tmp/g5.bps '/sdcard/Download/Den64Demo/Candy Isle (Hollow Hop hack).bps'
+sh cp /data/local/tmp/c1.png '/sdcard/Download/Den64Demo/Hollow Hop.png'
+sh cp /data/local/tmp/c2.png '/sdcard/Download/Den64Demo/Night Hop.png'
+sh cp /data/local/tmp/c3.png '/sdcard/Download/Den64Demo/Dune Dash.png'
+sh cp /data/local/tmp/c4.png '/sdcard/Download/Den64Demo/Frost Hop.png'
+sh cp /data/local/tmp/c5.png '/sdcard/Download/Den64Demo/Candy Isle (Hollow Hop hack).png'
+sh rm /data/local/tmp/g1.z64 /data/local/tmp/g2.z64 /data/local/tmp/g3.z64 /data/local/tmp/g4.z64 /data/local/tmp/g5.bps /data/local/tmp/c1.png /data/local/tmp/c2.png /data/local/tmp/c3.png /data/local/tmp/c4.png /data/local/tmp/c5.png
+sh monkey -p com.quillandcell.den64 -c android.intent.category.LAUNCHER 1 > /dev/null 2>&1
+wait 9
+tapt Add games
+wait 3
+tapt Download
+wait 2
+tapt Den64Demo
+wait 2
+tapt USE THIS FOLDER
+wait 2
+tapo ALLOW
+wait 9
+# -- short sessions so Recently played fills up
+tapt Dune Dash
+wait 25
+key KEYCODE_BACK
+wait 1.5
+tapt Exit game
+wait 5
+tapt Frost Hop
+wait 22
+key KEYCODE_BACK
+wait 1.5
+tapt Exit game
+wait 5
+tapt Night Hop
+wait 22
+key KEYCODE_BACK
+wait 1.5
+tapt Exit game
+wait 5
+tapt Candy Isle
+wait 22
+key KEYCODE_BACK
+wait 1.5
+tapt Exit game
+wait 5
+# -- Hollow Hop: save slots, then 3x for the HD shot (02)
+tapt Hollow Hop
+wait 20
+key KEYCODE_BACK
+wait 1.5
+tapt Quick save
+wait 2
+tapt Resume
+wait 15
+key KEYCODE_BACK
+wait 1.5
+seek Save states
+tapt Every 2 min
+wait 1
+tapt Slot 1
+wait 1.5
+tapt Save
+wait 2
+key KEYCODE_BACK
+wait 15
+key KEYCODE_BACK
+wait 1.5
+seek Save states
+tapt Slot 2
+wait 1.5
+tapt Save
+wait 2
+key KEYCODE_BACK
+wait 20
+key KEYCODE_BACK
+wait 1.5
+seek Resolution
+tapt 3×
+wait 1
+seek Restart game to apply
+tapt Restart game to apply
+wait 16
+shot s02_a
+wait 3
+shot s02_b
+wait 3
+shot s02_c
+# -- button editor with the A+Z combo (05)
+key KEYCODE_BACK
+wait 1.5
+seek Edit on-screen buttons…
+tapt Edit on-screen buttons…
+wait 2.5
+sh input tap 1896 708
+wait 1.5
+sh input tap 1384 191
+wait 1.5
+shot s05_b
+tapt Done
+wait 1.5
+# -- portrait: saves (04) and cheats (07)
+key KEYCODE_BACK
+wait 1.5
+seek Orientation
+tapt Portrait
+wait 4
+key KEYCODE_BACK
+wait 4
+key KEYCODE_BACK
+wait 1.5
+shot r18_after
+seek Add cheat codes…
+tapt Add cheat codes…
+wait 2
+tapt Name (e.g. Infinite lives)
+wait 1
+sh input text 'Always%s9%scoins'
+key KEYCODE_BACK
+wait 1
+tapt Code: one
+wait 1
+sh input text '8100E53E%s0009'
+key KEYCODE_BACK
+wait 1
+tapt Add and turn on
+wait 2
+tapt Name (e.g. Infinite lives)
+wait 1
+sh input text 'Float%slike%sa%scloud'
+key KEYCODE_BACK
+wait 1
+tapt Code: one
+wait 1
+sh input text '8100D9C4%s4000'
+key KEYCODE_BACK
+wait 1
+tapt Add and turn on
+wait 3
+shot s07_a
+sh input tap 915 954
+wait 0.8
+sh input tap 915 1101
+wait 0.8
+tapt Done
+wait 1.5
+top
+sh input swipe 950 336 150 336 300
+wait 1
+tapt Exit game
+wait 6
+# -- Frost Hop in portrait (03)
+tapt Frost Hop
+wait 34
+shot s03_d
+key KEYCODE_BACK
+wait 1.5
+sh input swipe 950 336 150 336 300
+wait 1
+tapt Exit game
+wait 6
+# -- Night Hop, landscape + CRT (08)
+tapt Night Hop
+wait 16
+key KEYCODE_BACK
+wait 1.5
+seek Orientation
+tapt Landscape
+wait 4
+seek Screen filter
+tapt CRT
+wait 1
+key KEYCODE_BACK
+wait 14
+shot s08_b
+key KEYCODE_BACK
+wait 1.5
+tapt Exit game
+wait 6
+# -- home (01) and the hack's details (06)
+key KEYCODE_BACK
+wait 3
+shot r19_home
+tapt My library
+wait 3
+shot r19_lib
+tapn Details|1
+wait 2.5
+seek ROM hack / translation patch
+wait 1
+shot s06_a
+# -- clean up
+sh am force-stop com.quillandcell.den64
+sh pm clear com.quillandcell.den64
+sh rm -rf /sdcard/Download/Den64Demo /sdcard/d64shoot
+win "%LOCALAPPDATA%\Android\Sdk\platform-tools\adb.exe" -s emulator-5554 emu kill
