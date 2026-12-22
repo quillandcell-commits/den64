@@ -3,76 +3,72 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Den64 Privacy Policy · Quill and Cell</title>
+<title>Den64 Privacy Policy | Quill and Cell LLC</title>
+<meta name="description" content="Privacy policy for the Den64 app for Android. Den64 collects no personal information. Its only internet use is optional cover art downloads.">
+<link rel="stylesheet" href="/style.css">
+<link rel="icon" type="image/png" href="/favicon.png">
 <style>
-  body { font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.6;
-         max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; color: #1b2a49; background: #fff; }
-  h1 { font-size: 1.8rem; margin-bottom: 0.2rem; }
-  h2 { font-size: 1.15rem; margin-top: 2rem; }
-  .meta { color: #5a6680; margin-top: 0; }
-  .box { background: #fff6e6; border-left: 4px solid #ffb547; padding: 12px 16px; border-radius: 6px; }
-  a { color: #2b5bd7; }
+.shots { display:grid; grid-template-columns:repeat(auto-fit, minmax(150px, 1fr)); gap:12px; margin:16px 0; }
+.shots img { width:100%; border-radius:12px; border:1px solid var(--line); }
+.appicon { width:72px; height:72px; border-radius:18px; float:right; margin:0 0 12px 16px; }
+.btn { display:inline-block; background:var(--accent); color:#fff; text-decoration:none; padding:9px 16px; border-radius:8px; font-weight:600; }
+.short { background:#fff; border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:10px; padding:12px 20px; margin:16px 0; }
+details { background:#fff; border:1px solid var(--line); border-radius:10px; padding:10px 16px; margin:8px 0; }
+summary { cursor:pointer; font-weight:600; }
 </style>
 </head>
 <body>
-<h1>Den64 Privacy Policy</h1>
-<p class="meta">Effective December 8, 2026 · Quill and Cell LLC, Indiana, USA</p>
-
-<p class="box"><strong>Short version:</strong> Den64 collects no personal data, shares no data and contains no ads,
-analytics or tracking. It does not even have permission to use the internet.</p>
-
-<h2>Who we are</h2>
-<p>Den64 (“the app”) is published by Quill and Cell LLC (“we”). Questions about this policy:
-<a href="mailto:support@quillandcell.com">support@quillandcell.com</a>.</p>
-
-<h2>What the app collects</h2>
-<p>Nothing. The app does not request the Android <code>INTERNET</code> permission, so it cannot send any information
-off your device. It contains no advertising, analytics, crash-reporting or tracking software, and there are no accounts
-or sign-ins.</p>
-
-<h2>What stays on your device</h2>
-<ul>
-  <li><strong>Your game files.</strong> The app only reads the folders or files you choose with Android's file picker.
-    It never copies, uploads or modifies your game files.</li>
-  <li><strong>Your library, settings, saves and save states.</strong> These are stored in the app's private storage
-    on your device. They are deleted when you uninstall the app.</li>
-  <li><strong>Pictures you choose as cover art</strong> (one picture or a cover folder). The app stores only a reference to them.</li>
-  <li><strong>Files you import</strong> (texture packs, a Game Boy game for the Transfer Pak, cheat codes you type) are copied
-    into the app's private storage on your device and deleted when you uninstall.</li>
-</ul>
-
-<h2>Backups</h2>
-<ul>
-  <li><strong>Den64 backup file.</strong> If you use “Back up saves”, the app writes a .zip file to the location
-    you choose (for example your device, an SD card or a cloud folder you select). If you turn on automatic backup,
-    the app rewrites that same file after you play. Where that file goes is up to you; Den64 itself never connects to the internet.</li>
-  <li><strong>Android backup.</strong> If you have turned on Android's own device backup, Android may back up your
-    game library and battery saves to your Google account. That backup is performed by Android and Google under
-    <a href="https://policies.google.com/privacy">Google's Privacy Policy</a>, not by Den64, and you can turn it off
-    in your device settings.</li>
-</ul>
-
-<h2>Permissions</h2>
-<ul>
-  <li><strong>Vibrate</strong>: for rumble while you play.</li>
-  <li><strong>Folder and file access you grant</strong>: to find and load the games you choose. You can revoke it at
-    any time by removing the folder in the app or in Android settings.</li>
-</ul>
-
-<h2>Purchases</h2>
-<p>Den64 is sold through Google Play. Payment is handled entirely by Google; we receive no payment card details.
-Google gives us its standard order reports (for example, the country of purchase), which we use only for
-accounting and taxes.</p>
-
-<h2>Children</h2>
-<p>The app is not directed at children under 13 and collects no information from anyone, including children.</p>
-
-<h2>Open source</h2>
-<p>Den64 is free software under the GNU General Public License v2. You can inspect exactly what it does in the
-source code: <a href="https://github.com/quillandcell-commits/den64">github.com/quillandcell-commits/den64</a>.</p>
-
-<h2>Changes</h2>
-<p>If this policy ever changes, we will update this page and its effective date, and the Data safety section on
-Google Play, before releasing an app version that behaves differently.</p>
+<header><div class="wrap"><nav>
+  <a class="brand" href="/"><img src="/favicon.png" alt="" width="32" height="32" style="vertical-align:middle;border-radius:6px;margin-right:8px">Quill <span>&amp;</span> Cell</a>
+  <div class="links"><a href="/#products">Products</a><a href="/#about">About</a><a href="/support/">Support</a><a href="/privacy/">Privacy</a><a href="/terms/">Terms</a></div>
+</nav></div></header>
+<main><div class="wrap">
+  <p class="crumbs"><a href="/">Home</a> / <a href="/den64/">Den64</a> / Privacy</p>
+  <h1>Den64 Privacy Policy</h1>
+  <p class="meta">Effective December 22, 2026 (version 1.1.0 and later)</p>
+  <div class="short">
+    <p><strong>The short version</strong></p>
+    <ul>
+      <li>Den64 does not collect, send or sell any personal information.</li>
+      <li>The app has no ads, no analytics and no accounts. Its only use of the internet is optional cover art: it sends a game's name to fetch that game's picture, and you can turn this off.</li>
+      <li>Your games, saves and settings stay on your device (and in your own backups, if you make them).</li>
+    </ul>
+  </div>
+  <p>This policy explains how the Den64 app for Android ("the app") handles information. The app is published by Quill and Cell LLC, an Indiana limited liability company ("we", "us"). Our general <a href="/privacy/">privacy policy</a> covers our other products.</p>
+  <h2>Information we collect</h2>
+  <p>None. The app does not ask for your name, email address, location, contacts or any other personal information. The app uses the internet for one thing only, the optional cover art download described below. We do not use analytics, crash-reporting, advertising or tracking tools, and the app has no sign-in or account system. The permissions it asks for are vibration (for rumble) and internet access with network status (for cover art downloads only).</p>
+  <h2>Cover art downloads</h2>
+  <p>Starting with version 1.1.0, Den64 can download box art pictures for your library. The first time you add games, the app asks whether you want this; you can change your answer at any time in Settings &rarr; Cover pictures &rarr; "Download cover art".</p>
+  <ul>
+    <li><strong>What is sent:</strong> only the name of a game, as part of an HTTPS request for that game's picture. Nothing else: no account, no device ID, no list of your files, no location and no usage data.</li>
+    <li><strong>Where it goes:</strong> to GitHub's servers (raw.githubusercontent.com), which host the open libretro-thumbnails picture collection. Like any web server, GitHub receives your device's IP address with the request; its handling is covered by the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub Privacy Statement</a>. We never receive the request or its details.</li>
+    <li><strong>What is kept:</strong> each picture is saved in the app's private storage so it downloads only once and your library works offline afterwards. "Clear cover cache" in Settings deletes them.</li>
+    <li><strong>Your own pictures win:</strong> games that already have a picture you chose, or one found in your own folders, are not looked up.</li>
+  </ul>
+  <p>Nothing else in the app uses the internet. Google Play's licence check is handled by the Play Store app, not by Den64.</p>
+  <h2>What stays on your device</h2>
+  <p>To work, the app keeps these on your device only:</p>
+  <ul>
+    <li><strong>Games you add.</strong> When you pick game files or a folder through Android's file picker, the app plays them where you keep them. Games inside an archive are unpacked into the app's private storage. The app can only see the files and folders you choose.</li>
+    <li><strong>Saves and settings.</strong> In-game saves, save states (with small preview pictures), cheats, ROM-hack patch files, cover pictures you choose or download, texture packs you import, button layouts, play time and your settings.</li>
+  </ul>
+  <p>Uninstalling the app deletes its private storage. Files you exported, such as backups, stay until you delete them. You can also remove games and save states at any time inside the app.</p>
+  <h2>Backups</h2>
+  <p>If you use the app's backup feature, it writes your saves, states, settings and button layouts to a file in a place you choose (for example your SD card or a cloud folder). Where that file goes is up to you; we never receive it.</p>
+  <p>If you have turned on backup in your Android settings, Android may also include the app's settings and saves in your device's backup to your Google account. This is done by Android and Google under your account, and we never receive or see that data. You can turn it off at any time in Android's settings.</p>
+  <h2>Links to our other apps</h2>
+  <p>The app may show our other Android apps. Tapping one opens that app if it's installed, or its Google Play page. Checking whether one of our apps is installed happens on your device only; nothing is sent to us.</p>
+  <h2>Purchases and free trial</h2>
+  <p>If you buy the app or use its free trial, Google Play handles it. We receive only the standard order information Google provides to developers (for example, that an order happened and its amount). We never see your payment card details. Google's handling of that information is covered by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>.</p>
+  <h2>Sharing</h2>
+  <p>We do not share, sell or rent any information.</p>
+  <h2>Children</h2>
+  <p>The app is not directed at children under 13, and it collects no information from anyone, including children.</p>
+  <h2>Changes</h2>
+  <p>If this policy changes, we will update this page and the date at the top. If a future version of the app ever collects information, this page will say so before that version is released.</p>
+  <h2>Contact</h2>
+  <p>Questions about privacy: <a href="mailto:support@quillandcell.com">support@quillandcell.com</a><br>Quill and Cell LLC, Fishers, Indiana, USA</p>
+</div></main>
+<footer><div class="wrap">&copy; 2026 Quill and Cell LLC &middot; Fishers, Indiana, USA &middot; <a href="/privacy/">Privacy</a> &middot; <a href="/terms/">Terms</a></div></footer>
 </body>
 </html>

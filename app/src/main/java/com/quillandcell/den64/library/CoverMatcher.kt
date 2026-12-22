@@ -4,7 +4,7 @@ package com.quillandcell.den64.library
  * Pairs games with cover pictures already on the player's device, by file name:
  * "Some Game (USA).z64" matches "Some Game (USA).png", and also "Some Game.jpg" (tags in
  * brackets ignored) or a picture named like the game's title. Works with ES-DE's
- * downloaded_media covers and with pictures kept next to the ROMs. Never downloads anything.
+ * downloaded_media covers and with pictures kept next to the ROMs. Local only (downloads live in OnlineCovers).
  */
 object CoverMatcher {
     val IMAGE_EXTENSIONS = setOf("png", "jpg", "jpeg", "webp")

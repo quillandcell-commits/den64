@@ -23,7 +23,7 @@ data class LibraryFolder(
 
 /**
  * One ROM file in the player's own storage. We store where it is and what its header
- * says, never the ROM itself. Box art is only ever a picture the player chooses.
+ * says, never the ROM itself. Box art is a picture the player chooses, or one downloaded on request.
  */
 @Entity(
     tableName = "games",

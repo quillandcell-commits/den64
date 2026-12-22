@@ -1,7 +1,7 @@
 # Den64 (working title): N64 emulator for Android
 
 Bring-your-own-file Nintendo 64 emulator built on the Mupen64Plus-Next libretro core
-with GLideN64 (OpenGL ES 3.0). No ROMs, BIOS files or box art are included.
+with GLideN64 (OpenGL ES 3.0). No ROMs, BIOS files or box art are included (cover art is downloaded only if the player allows it).
 
 * Architecture, licensing and the phased plan: [ARCHITECTURE.md](ARCHITECTURE.md)
 * Build: open this folder in Android Studio and run the `app` configuration.

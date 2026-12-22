@@ -87,6 +87,26 @@ class AppSettings(context: Context) {
         set(v) = prefs.edit { putBoolean(KEY_HIRES, v) }
 
     /** Folder of the player's own cover pictures (persisted tree URI), or null. */
+    /** Download missing covers from libretro-thumbnails (only game names are sent). */
+    var downloadCovers: Boolean
+        get() = prefs.getBoolean(KEY_DOWNLOAD_COVERS, true)
+        set(v) = prefs.edit { putBoolean(KEY_DOWNLOAD_COVERS, v) }
+
+    /** The one-time "Download cover art?" question has been answered. */
+    var coverPromptAnswered: Boolean
+        get() = prefs.getBoolean(KEY_COVER_PROMPT, false)
+        set(v) = prefs.edit { putBoolean(KEY_COVER_PROMPT, v) }
+
+    /** Library shown as a list (true) or a grid of cover tiles (false). */
+    var libraryListView: Boolean
+        get() = prefs.getBoolean(KEY_LIST_VIEW, false)
+        set(v) = prefs.edit { putBoolean(KEY_LIST_VIEW, v) }
+
+    /** Library sort order (SortOrder name). */
+    var librarySort: String?
+        get() = prefs.getString(KEY_SORT, null)
+        set(v) = prefs.edit { putString(KEY_SORT, v) }
+
     var coverFolderUri: String?
         get() = prefs.getString(KEY_COVER_FOLDER, null)
         set(v) = prefs.edit { putString(KEY_COVER_FOLDER, v) }
@@ -168,6 +188,10 @@ class AppSettings(context: Context) {
         private const val KEY_FILTER = "screen_filter"
         private const val KEY_HIRES = "hires_textures"
         private const val KEY_COVER_FOLDER = "cover_folder_uri"
+        private const val KEY_DOWNLOAD_COVERS = "download_covers"
+        private const val KEY_COVER_PROMPT = "cover_prompt_answered"
+        private const val KEY_LIST_VIEW = "library_list_view"
+        private const val KEY_SORT = "library_sort"
         private const val KEY_AUTO_BACKUP = "auto_backup_uri"
         private const val KEY_AUTO_BACKUP_AT = "auto_backup_at"
         private const val KEY_VOLUME = "game_volume"

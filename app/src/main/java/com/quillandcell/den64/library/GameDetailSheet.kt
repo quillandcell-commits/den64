@@ -241,10 +241,10 @@ fun GameDetailSheet(item: GameWithSettings, vm: LibraryViewModel, onPlay: () -> 
                 }
             }
 
-            Section("Cover", "Use any picture from your device, e.g. a photo of your own cartridge. Settings → Cover pictures can also match a whole folder automatically.") {
+            Section("Cover", "Use any picture from your device, e.g. a photo of your own cartridge. Settings → Cover pictures can also match a whole folder or download cover art automatically.") {
                 Row(horizontalArrangement = Arrangement.spacedBy(8.dp)) {
-                    TextButton(onClick = { coverPicker.launchSafely(arrayOf("image/*"), context) }) { Text("Choose image…") }
-                    if (game.customArtUri != null) TextButton(onClick = { vm.setCover(game, null) }) { Text("Remove chosen picture") }
+                    TextButton(onClick = { coverPicker.launchSafely(arrayOf("image/*"), context) }) { Text("Set cover…") }
+                    if (game.customArtUri != null) TextButton(onClick = { vm.setCover(game, null) }) { Text("Reset cover") }
                     TextButton(onClick = { renaming = true }) { Text("Rename") }
                 }
             }

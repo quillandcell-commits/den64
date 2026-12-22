@@ -25,8 +25,8 @@ android {
         minSdk = 26
         targetSdk = 36
         // Bump versionCode by 1 for every upload to Play; versionName is what players see.
-        versionCode = 3
-        versionName = "1.0.1"
+        versionCode = 4
+        versionName = "1.1.0"
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
         // Each instrumented test gets a fresh process (libretro cores are process-global).
         testInstrumentationRunnerArguments["clearPackageData"] = "true"
@@ -45,6 +45,12 @@ android {
     }
 
     buildTypes {
+        debug {
+            // Installs next to the Play Store copy ("Den64 (test)"), so testing on a real phone
+            // never replaces the purchased app or its saves.
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+        }
         release {
             isMinifyEnabled = true
             isShrinkResources = true

@@ -1,6 +1,7 @@
 package com.quillandcell.den64.library
 
 import android.net.Uri
+import android.text.format.DateUtils
 import com.quillandcell.den64.ui.launchSafely
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.rememberLauncherForActivityResult
@@ -27,12 +28,14 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
 import androidx.compose.foundation.layout.widthIn
+import androidx.compose.foundation.lazy.LazyColumn
 import androidx.compose.foundation.lazy.LazyRow
 import androidx.compose.foundation.lazy.grid.GridCells
 import androidx.compose.foundation.lazy.grid.GridItemSpan
 import androidx.compose.foundation.lazy.grid.LazyVerticalGrid
 import androidx.compose.foundation.lazy.grid.items
 import androidx.compose.foundation.lazy.items
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.Button
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
@@ -46,6 +49,7 @@ import androidx.compose.material3.Scaffold
 import androidx.compose.material3.SnackbarHost
 import androidx.compose.material3.SnackbarHostState
 import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
 import androidx.compose.material3.TextField
 import androidx.compose.material3.TextFieldDefaults
 import androidx.compose.material3.TopAppBar
@@ -77,6 +81,8 @@ import com.quillandcell.den64.data.GameWithSettings
 fun LibraryScreen(vm: LibraryViewModel, onPlay: (Long) -> Unit, onSettings: () -> Unit, onBack: () -> Unit) {
     val context = androidx.compose.ui.platform.LocalContext.current
     val state by vm.state.collectAsStateWithLifecycle()
+    val listView by vm.listView.collectAsStateWithLifecycle()
+    val askAboutCovers by vm.askAboutCovers.collectAsStateWithLifecycle()
     var searching by rememberSaveable { mutableStateOf(false) }
     var menuOpen by remember { mutableStateOf(false) }
     var sortOpen by remember { mutableStateOf(false) }
@@ -118,7 +124,7 @@ fun LibraryScreen(vm: LibraryViewModel, onPlay: (Long) -> Unit, onSettings: () -
                             modifier = Modifier.fillMaxWidth(),
                         )
                     } else {
-                        Text("My library")
+                        Text("My library", maxLines = 1, overflow = TextOverflow.Ellipsis)
                     }
                 },
                 actions = {
@@ -129,10 +135,10 @@ fun LibraryScreen(vm: LibraryViewModel, onPlay: (Long) -> Unit, onSettings: () -
                         Icon(painterResource(if (searching) R.drawable.ic_close else R.drawable.ic_search),
                             contentDescription = if (searching) "Close search" else "Search")
                     }
-                    IconButton(onClick = vm::toggleFavoritesOnly) {
+                    IconButton(onClick = { vm.setListView(!listView) }) {
                         Icon(
-                            painterResource(if (state.filters.favoritesOnly) R.drawable.ic_star else R.drawable.ic_star_border),
-                            contentDescription = "Favourites only",
+                            painterResource(if (listView) R.drawable.ic_grid_view else R.drawable.ic_view_list),
+                            contentDescription = if (listView) "Show as grid" else "Show as list",
                         )
                     }
                     Box {
@@ -155,6 +161,10 @@ fun LibraryScreen(vm: LibraryViewModel, onPlay: (Long) -> Unit, onSettings: () -
                         DropdownMenu(expanded = menuOpen, onDismissRequest = { menuOpen = false }) {
                             DropdownMenuItem(text = { Text("Add a ROM folder…") }, onClick = { menuOpen = false; folderPicker.launchSafely(null, context) })
                             DropdownMenuItem(text = { Text("Open a single file…") }, onClick = { menuOpen = false; filePicker.launchSafely(arrayOf("*/*"), context) })
+                            DropdownMenuItem(
+                                text = { Text((if (state.filters.favoritesOnly) "✓ " else "") + "Favourites only") },
+                                onClick = { menuOpen = false; vm.toggleFavoritesOnly() },
+                            )
                             DropdownMenuItem(text = { Text("Rescan folders") }, onClick = { menuOpen = false; vm.rescanAll() })
                             DropdownMenuItem(text = { Text("Settings") }, onClick = { menuOpen = false; onSettings() })
                         }
@@ -179,6 +189,13 @@ fun LibraryScreen(vm: LibraryViewModel, onPlay: (Long) -> Unit, onSettings: () -
                     onAddFolder = { folderPicker.launchSafely(null, context) },
                     onOpenFile = { filePicker.launchSafely(arrayOf("*/*"), context) },
                 )
+                listView -> GameList(
+                    games = state.games,
+                    onPlay = { onPlay(it.id) },
+                    onDetails = { detailsFor = it.id },
+                    onFavorite = vm::toggleFavorite,
+                    emptyMessage = if (state.filters.favoritesOnly) "No favourites yet: tap ☆ on a game" else "No games match",
+                )
                 else -> GameGrid(
                     games = state.games,
                     recent = if (state.filters.query.isBlank() && !state.filters.favoritesOnly) state.recent else emptyList(),
@@ -199,6 +216,83 @@ fun LibraryScreen(vm: LibraryViewModel, onPlay: (Long) -> Unit, onSettings: () -
             LaunchedEffect(id) { detailsFor = null } // game vanished (folder removed)
         }
     }
+
+    // One-time question, asked once there are games to show covers for. Default = Yes.
+    if (askAboutCovers && state.loaded && state.totalGames > 0) {
+        AlertDialog(
+            onDismissRequest = {},
+            title = { Text("Download cover art?") },
+            text = {
+                Text("Download cover art for your games? Only game names are sent, to fetch images. " +
+                    "No accounts or tracking. You can change this any time in Settings.")
+            },
+            confirmButton = { Button(onClick = { vm.answerCoverPrompt(true) }) { Text("Yes, download covers") } },
+            dismissButton = { TextButton(onClick = { vm.answerCoverPrompt(false) }) { Text("No thanks") } },
+        )
+    }
+}
+
+/** List view: small cover, title, format and when it was last played. */
+@OptIn(ExperimentalFoundationApi::class)
+@Composable
+private fun GameList(
+    games: List<GameWithSettings>,
+    onPlay: (Game) -> Unit,
+    onDetails: (Game) -> Unit,
+    onFavorite: (Game) -> Unit,
+    emptyMessage: String,
+) {
+    LazyColumn(
+        contentPadding = PaddingValues(horizontal = 12.dp, vertical = 8.dp),
+        verticalArrangement = Arrangement.spacedBy(6.dp),
+        modifier = Modifier.fillMaxSize(),
+    ) {
+        if (games.isEmpty()) {
+            item { Text(emptyMessage, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth().padding(32.dp)) }
+        }
+        items(games, key = { it.game.id }) { g ->
+            var focused by remember { mutableStateOf(false) }
+            Row(
+                Modifier
+                    .fillMaxWidth()
+                    .controllerFriendly(onDetails = { onDetails(g.game) }) { focused = it }
+                    .then(if (focused) Modifier.border(3.dp, MaterialTheme.colorScheme.primary, RoundedCornerShape(12.dp)) else Modifier)
+                    .combinedClickable(onClick = { onPlay(g.game) }, onLongClick = { onDetails(g.game) })
+                    .padding(4.dp),
+                verticalAlignment = Alignment.CenterVertically,
+                horizontalArrangement = Arrangement.spacedBy(12.dp),
+            ) {
+                GameCover(g.game, titleSize = 9, showBadge = false, modifier = Modifier.width(88.dp).aspectRatio(4f / 3f))
+                Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(2.dp)) {
+                    Text(g.game.displayTitle, maxLines = 2, overflow = TextOverflow.Ellipsis,
+                        style = MaterialTheme.typography.titleSmall)
+                    Text(listSubtitle(g.game), maxLines = 2, overflow = TextOverflow.Ellipsis,
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
+                }
+                IconButton(onClick = { onFavorite(g.game) }, modifier = Modifier.size(36.dp)) {
+                    Icon(
+                        painterResource(if (g.game.isFavorite) R.drawable.ic_star else R.drawable.ic_star_border),
+                        contentDescription = if (g.game.isFavorite) "Unfavourite" else "Favourite",
+                        tint = if (g.game.isFavorite) MaterialTheme.colorScheme.primary else MaterialTheme.colorScheme.onSurfaceVariant,
+                    )
+                }
+                IconButton(onClick = { onDetails(g.game) }, modifier = Modifier.size(36.dp)) {
+                    Icon(painterResource(R.drawable.ic_more_vert), contentDescription = "Details")
+                }
+            }
+        }
+    }
+}
+
+/** "N64 · Z64 · Played 2 days ago" */
+private fun listSubtitle(game: Game): String {
+    val ext = game.fileName.substringAfterLast('.', "").uppercase().ifBlank { "ROM" }
+    val format = if (game.zipEntry.isNotEmpty()) "${game.zipEntry.substringAfterLast('.', "").uppercase()} in ZIP" else ext
+    val played = game.lastPlayedAt?.let {
+        "Played " + DateUtils.getRelativeTimeSpanString(it, System.currentTimeMillis(), DateUtils.MINUTE_IN_MILLIS)
+            .toString().replaceFirstChar { c -> c.lowercase() }
+    } ?: "Not played yet"
+    return "N64 · $format\n$played"
 }
 
 @OptIn(ExperimentalFoundationApi::class)
@@ -292,7 +386,7 @@ private fun EmptyLibrary(hasFolders: Boolean, onAddFolder: () -> Unit, onOpenFil
             Text(
                 "Point Den64 at the folder where you keep your own cartridge backups " +
                     "(.z64, .v64, .n64 or .zip). Den64 doesn't include or download any games, " +
-                    "and nothing ever leaves your device.",
+                    "and your games and saves never leave your device.",
                 textAlign = TextAlign.Center, style = MaterialTheme.typography.bodyMedium,
             )
             Button(onClick = onAddFolder, modifier = Modifier.fillMaxWidth()) {

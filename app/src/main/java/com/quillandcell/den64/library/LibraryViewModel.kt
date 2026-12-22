@@ -24,6 +24,8 @@ import com.quillandcell.den64.rom.RomPatches
 import com.quillandcell.den64.saves.BackupArchive
 import com.quillandcell.den64.data.crcKey
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.Job
+import kotlinx.coroutines.isActive
 import kotlinx.coroutines.flow.MutableStateFlow
 import kotlinx.coroutines.flow.SharingStarted
 import kotlinx.coroutines.flow.StateFlow
@@ -35,7 +37,9 @@ import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 
-enum class SortOrder(val label: String) { TITLE("A–Z"), RECENT("Recently played"), ADDED("Recently added") }
+enum class SortOrder(val label: String) {
+    TITLE("A–Z"), RECENT("Recently played"), MOST_PLAYED("Most played"), ADDED("Recently added")
+}
 
 data class LibraryFilters(val query: String = "", val sort: SortOrder = SortOrder.TITLE, val favoritesOnly: Boolean = false)
 
@@ -70,7 +74,18 @@ class LibraryViewModel(app: Application) : AndroidViewModel(app) {
     /** Bumped whenever a Transfer Pak file changes, so the game sheet re-reads them. */
     val transferVersion = MutableStateFlow(0)
 
-    private val filters = MutableStateFlow(LibraryFilters())
+    private val filters = MutableStateFlow(
+        LibraryFilters(sort = SortOrder.entries.firstOrNull { it.name == settings.librarySort } ?: SortOrder.TITLE)
+    )
+
+    /** Grid of cover tiles (false) or list (true); remembered. */
+    val listView = MutableStateFlow(settings.libraryListView)
+    /** The one-time "Download cover art?" question should be shown. */
+    val askAboutCovers = MutableStateFlow(!settings.coverPromptAnswered)
+    /** Settings → Cover art: download covers on/off. */
+    val downloadCovers = MutableStateFlow(settings.downloadCovers)
+    private val coverLock = Mutex()
+    private var coverJob: Job? = null
     private val status = MutableStateFlow(LibraryStatus())
 
     val state: StateFlow<LibraryUiState> = combine(
@@ -91,6 +106,8 @@ class LibraryViewModel(app: Application) : AndroidViewModel(app) {
                 when (f.sort) {
                     SortOrder.TITLE -> seq.sortedBy { it.game.displayTitle.lowercase() }
                     SortOrder.RECENT -> seq.sortedByDescending { it.game.lastPlayedAt ?: 0L }
+                    SortOrder.MOST_PLAYED -> seq.sortedWith(compareByDescending<GameWithSettings> { it.game.playTimeSeconds }
+                        .thenBy { it.game.displayTitle.lowercase() })
                     SortOrder.ADDED -> seq.sortedByDescending { it.game.addedAt }
                 }
             }.toList()
@@ -104,7 +121,51 @@ class LibraryViewModel(app: Application) : AndroidViewModel(app) {
     }
 
     fun setQuery(q: String) = filters.update { it.copy(query = q) }
-    fun setSort(s: SortOrder) = filters.update { it.copy(sort = s) }
+    fun setSort(s: SortOrder) { settings.librarySort = s.name; filters.update { it.copy(sort = s) } }
+    fun setListView(list: Boolean) { settings.libraryListView = list; listView.value = list }
+
+    // ------------------------------------------------------------ online covers
+    /** Answer to the one-time question. */
+    fun answerCoverPrompt(download: Boolean) {
+        settings.coverPromptAnswered = true
+        askAboutCovers.value = false
+        setDownloadCovers(download)
+    }
+
+    fun setDownloadCovers(on: Boolean) {
+        settings.coverPromptAnswered = true
+        askAboutCovers.value = false
+        settings.downloadCovers = on
+        downloadCovers.value = on
+        if (on) fetchCovers() else coverJob?.cancel()
+    }
+
+    /** Downloads covers for games without one, in the background. [force] retries earlier misses. */
+    fun fetchCovers(force: Boolean = false, report: Boolean = false) {
+        if (!settings.downloadCovers || !settings.coverPromptAnswered) return
+        if (coverJob?.isActive == true && !force) return
+        if (force) coverJob?.cancel()
+        coverJob = viewModelScope.launch(Dispatchers.IO) {
+            coverLock.withLock {
+                if (!settings.downloadCovers) return@withLock
+                val app = getApplication<Application>()
+                if (report && !OnlineCovers.networkOk(app)) {
+                    status.update { it.copy(message = "No connection right now. Covers will download next time you're online.") }
+                    return@withLock
+                }
+                val n = OnlineCovers.downloadMissing(app, db.games().observeLibraryOnce(), force) { isActive && settings.downloadCovers }
+                if (report && isActive) status.update {
+                    it.copy(message = if (n == 0) "Covers are up to date" else "Downloaded $n cover${if (n == 1) "" else "s"}")
+                }
+            }
+        }
+    }
+
+    fun clearCoverCache() = viewModelScope.launch(Dispatchers.IO) {
+        coverJob?.cancel()
+        val n = coverLock.withLock { OnlineCovers.clear(getApplication()) }
+        status.update { it.copy(message = "Removed $n downloaded cover${if (n == 1) "" else "s"}") }
+    }
     fun toggleFavoritesOnly() = filters.update { it.copy(favoritesOnly = !it.favoritesOnly) }
     fun consumeMessage() = status.update { it.copy(message = null) }
     fun showMessage(msg: String) = status.update { it.copy(message = msg) }
@@ -142,6 +203,7 @@ class LibraryViewModel(app: Application) : AndroidViewModel(app) {
         }
         status.update { LibraryStatus(scanning = null, message = msg ?: it.message) }
         matchCovers()
+        fetchCovers()
     }
 
     // ------------------------------------------------------------------ covers

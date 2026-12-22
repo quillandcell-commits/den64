@@ -49,6 +49,14 @@ object OpenSourceLicenses {
             licenseAsset = "licenses/LZMA-SDK.txt",
         ),
         Component(
+            name = "Cover art: libretro-thumbnails and libretro-database",
+            license = "Downloaded on request, not bundled",
+            url = "https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64",
+            note = "Optional box art downloads (Settings → Cover pictures) and the No-Intro game name " +
+                "list used to match them. No cover art ships inside Den64.",
+            licenseAsset = "licenses/cover-art-NOTICE.txt",
+        ),
+        Component(
             name = "Oboe",
             license = "Apache License 2.0",
             url = "https://github.com/google/oboe",

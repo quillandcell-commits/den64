@@ -1,0 +1,39 @@
+<en-US>
+New: grid and list library views, search, sorting (including Most played) and automatic cover art. Covers are optional: only game names are sent, to fetch pictures, and you can turn it off in Settings.
+</en-US>
+<es-ES>
+Novedades: biblioteca en cuadrícula o lista, búsqueda, orden (incluido Más jugados) y portadas automáticas. Las portadas son opcionales: solo se envía el nombre del juego para obtener la imagen y puedes desactivarlo en Ajustes.
+</es-ES>
+<es-419>
+Novedades: biblioteca en cuadrícula o lista, búsqueda, orden (incluido Más jugados) y portadas automáticas. Las portadas son opcionales: solo se envía el nombre del juego para obtener la imagen y puedes desactivarlo en Ajustes.
+</es-419>
+<es-US>
+Novedades: biblioteca en cuadrícula o lista, búsqueda, orden (incluido Más jugados) y portadas automáticas. Las portadas son opcionales: solo se envía el nombre del juego para obtener la imagen y puedes desactivarlo en Ajustes.
+</es-US>
+<pt-BR>
+Novidades: biblioteca em grade ou lista, busca, ordenação (incluindo Mais jogados) e capas automáticas. As capas são opcionais: só o nome do jogo é enviado para buscar a imagem, e você pode desativar nas Configurações.
+</pt-BR>
+<fr-FR>
+Nouveau : bibliothèque en grille ou en liste, recherche, tri (dont « Les plus joués ») et jaquettes automatiques. Les jaquettes sont facultatives : seul le nom du jeu est envoyé pour récupérer l'image, désactivable dans les Réglages.
+</fr-FR>
+<de-DE>
+Neu: Bibliothek als Raster oder Liste, Suche, Sortierung (auch „Meistgespielt“) und automatische Cover. Cover sind optional: Nur der Spielname wird gesendet, um das Bild zu laden, und du kannst es in den Einstellungen abschalten.
+</de-DE>
+<it-IT>
+Novità: libreria a griglia o a elenco, ricerca, ordinamento (anche Più giocati) e copertine automatiche. Le copertine sono facoltative: viene inviato solo il nome del gioco per scaricare l'immagine, e puoi disattivarle nelle Impostazioni.
+</it-IT>
+<ja-JP>
+新機能：グリッド／リスト表示、検索、並べ替え（プレイ時間順を含む）、カバーアートの自動取得。カバーは任意で、画像の取得にはゲーム名だけが送信されます。設定でオフにできます。
+</ja-JP>
+<ko-KR>
+새 기능: 격자/목록 보기, 검색, 정렬(가장 많이 플레이 포함), 자동 커버 아트. 커버는 선택 사항이며 이미지를 가져오기 위해 게임 이름만 전송됩니다. 설정에서 끌 수 있습니다.
+</ko-KR>
+<id>
+Baru: tampilan pustaka kisi dan daftar, pencarian, pengurutan (termasuk Paling sering dimainkan) dan sampul otomatis. Sampul bersifat opsional: hanya nama game yang dikirim untuk mengambil gambar, dan bisa dimatikan di Setelan.
+</id>
+<tr-TR>
+Yeni: ızgara ve liste kitaplık görünümü, arama, sıralama (En çok oynananlar dahil) ve otomatik kapak görselleri. Kapaklar isteğe bağlıdır: görseli almak için yalnızca oyun adı gönderilir ve Ayarlar'dan kapatılabilir.
+</tr-TR>
+<pl-PL>
+Nowość: biblioteka w widoku siatki i listy, wyszukiwanie, sortowanie (także Najczęściej grane) i automatyczne okładki. Okładki są opcjonalne: wysyłana jest tylko nazwa gry, by pobrać obraz, a funkcję można wyłączyć w Ustawieniach.
+</pl-PL>

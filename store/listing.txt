@@ -3,15 +3,15 @@ Trademark rules: no "N64", "Nintendo", console names, game names, logos or scree
 of commercial games anywhere in the listing (title, text, graphics, screenshots, video).
 
 ==== App name (max 30) ====
-Den64 - Retro Console Emulator
+Den64: N64 Emulator
 
 ==== Short description (max 80) ====
-Play your own 64-bit cartridge backups in HD. No ads, no tracking, no accounts.
+Play your own 64-bit cartridge backups in HD, with controls set up your way.
 
 ==== Full description (max 4000) ====
 Den64 is a fast, modern emulator for the classic 64-bit cartridge console era, made for people who want to play their own game backups on their phone, tablet or Android handheld without fiddling with settings.
 
-Pick a folder, press Play. Den64 does the rest.
+Pick a folder, press Play. Den64 does the rest. Try it free for 90 minutes before you buy.
 
 ZERO-CONFIG
 • Point Den64 at the folder with your game files (.z64, .n64, .v64, .zip or .7z) and it builds your library automatically, including archives that hold several versions of a game
@@ -27,7 +27,7 @@ SHARPER THAN EVER
 • Settings are saved per game, and changes apply with one tap (you pick up exactly where you were)
 
 SAVE ANYWHERE
-• Save states with thumbnails: Auto, Quick and 8 manual slots
+• 11 save-state slots with thumbnails: Auto, Quick, Recovery and 8 of your own
 • Quick save / quick load from the menu or a controller shortcut
 • Auto-save when you leave and auto-resume when you come back
 • Battery saves written automatically, plus a Recovery state every few minutes in case a game freezes
@@ -49,12 +49,13 @@ PLAY YOUR WAY
 • Fast-forward 2×–4×
 • Cheat codes, saved per game
 • Expansion Pak and Transfer Pak support
-• Your own cover pictures matched to your games automatically
+• Grid or list library with search and sorting (A–Z, recently played, most played, recently added)
+• Automatic cover art (optional), or your own cover pictures matched to your games
 
 RESPECTS YOU
 • One price, everything included: no ads, no subscriptions, no in-app purchases
 • No notification permission required, no "rate this app" pop-ups, no online check-ins
-• No internet permission: Den64 cannot send anything anywhere
+• Optional cover art download: only game names are sent, to fetch pictures, and you can turn it off
 • No accounts, no analytics, no tracking
 
 OPEN SOURCE
@@ -86,9 +87,11 @@ showing ONLY homebrew / the built-in test ROM:
   5. Touch-control edit mode
   6. Settings → Saves (backup / restore)
 
-==== Data safety form ====
+==== Data safety form (from v1.1.0) ====
 Does your app collect or share any of the required user data types?  → No
-(Data collected: none. Data shared: none. The app has no INTERNET permission.)
+(Data collected: none. Data shared: none. Since v1.1.0 the app has the INTERNET permission, used only for
+optional cover art: it requests a picture by game name over HTTPS from GitHub. The game name is not user
+data, nothing is stored about the user, and no identifiers, accounts or analytics are involved.)
 Is all of the user data collected by your app encrypted in transit? → not applicable (none collected)
 Do you provide a way for users to request that their data is deleted? → not applicable (none collected)
 

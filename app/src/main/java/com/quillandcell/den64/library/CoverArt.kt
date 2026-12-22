@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.produceState
 import androidx.compose.ui.Alignment
@@ -28,6 +29,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.sp
 import com.quillandcell.den64.data.Game
+import com.quillandcell.den64.data.crcKey
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.withContext
 
@@ -44,18 +46,22 @@ fun regionBadge(code: String): String = when (code.firstOrNull()) {
 }
 
 /**
- * A game's cover: the picture the player chose (or one of their own pictures matched by file
- * name, see CoverMatcher), or an original generated tile (colours
- * derived from the ROM's CRC, so every game gets its own stable look). We never download
- * or ship box art.
+ * A game's cover: the picture the player chose, one of their own pictures matched by file
+ * name (see CoverMatcher), a cover downloaded on request (see OnlineCovers), or an original
+ * generated tile (colours derived from the ROM's CRC, so every game gets its own stable look).
+ * We never ship box art inside the app.
  */
 @Composable
-fun GameCover(game: Game, modifier: Modifier = Modifier, titleSize: Int = 16) {
+fun GameCover(game: Game, modifier: Modifier = Modifier, titleSize: Int = 16, showBadge: Boolean = true) {
     val context = LocalContext.current
-    // The picture the player chose wins; else one found in their cover folder / next to the ROM.
-    val artUri = game.customArtUri ?: game.autoArtUri
-    val art by produceState<Bitmap?>(null, artUri) {
-        value = artUri?.let { uri -> withContext(Dispatchers.IO) { loadScaled(context, Uri.parse(uri), 600) } }
+    // The picture the player chose wins; else one found in their cover folder / next to the ROM;
+    // else a cover downloaded from libretro-thumbnails (if "Download cover art" is on).
+    val coverVersion by OnlineCovers.version.collectAsState()
+    val art by produceState<Bitmap?>(null, game.customArtUri, game.autoArtUri, game.crcKey, coverVersion) {
+        value = withContext(Dispatchers.IO) {
+            val uri = game.customArtUri ?: game.autoArtUri ?: OnlineCovers.uriFor(context, game)
+            uri?.let { loadScaled(context, Uri.parse(it), 600) }
+        }
     }
     Box(modifier.clip(RoundedCornerShape(12.dp))) {
         val bmp = art
@@ -79,7 +85,7 @@ fun GameCover(game: Game, modifier: Modifier = Modifier, titleSize: Int = 16) {
             }
         }
         val badge = regionBadge(game.regionCode)
-        if (badge.isNotEmpty()) {
+        if (showBadge && badge.isNotEmpty()) {
             Text(
                 badge, color = Color.White, fontSize = 10.sp, fontWeight = FontWeight.Bold,
                 modifier = Modifier.align(Alignment.TopEnd).padding(6.dp)

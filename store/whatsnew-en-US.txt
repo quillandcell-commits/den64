@@ -1,1 +1,1 @@
-More from the Den now includes 8-Bit Den, 16-Bit Den, Mega Den and Disc Den.
+New: grid and list library views, search, sorting (including Most played) and automatic cover art. Covers are optional: only game names are sent, to fetch pictures, and you can turn it off in Settings.

@@ -1,0 +1,20 @@
+Cover art (optional download)
+
+When "Download cover art" is on (Settings > Cover pictures), Den64 fetches box art
+pictures from the libretro-thumbnails collection:
+  https://github.com/libretro-thumbnails/Nintendo_-_Nintendo_64
+
+No cover art is included in the app. Pictures are downloaded only at the player's
+request, stored on the device for the player's own library view, and can be removed
+at any time with "Clear cover cache". Box art remains the property of its respective
+owners.
+
+Games are matched to picture names using the No-Intro name list published in
+libretro-database:
+  https://github.com/libretro/libretro-database
+(metadat/no-intro/Nintendo - Nintendo 64.dat), converted to assets/covernames.tsv
+by tools/gen_covernames.py.
+
+What is sent: the game's name, inside an HTTPS request for that picture on GitHub's
+servers (raw.githubusercontent.com). Nothing personal, no account, no device ID,
+no analytics.

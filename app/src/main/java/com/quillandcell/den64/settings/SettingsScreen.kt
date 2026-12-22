@@ -75,6 +75,7 @@ fun SettingsScreen(vm: LibraryViewModel, onLicenses: () -> Unit, onBack: () -> U
     var coverFolder by remember { mutableStateOf(settings.coverFolderUri) }
     var autoBackup by remember { mutableStateOf(settings.autoBackupUri) }
     val textures by vm.textures.collectAsStateWithLifecycle()
+    val downloadCovers by vm.downloadCovers.collectAsStateWithLifecycle()
     LaunchedEffect(Unit) { vm.refreshTextures() }
     val coverFolderPicker = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocumentTree()) { uri ->
         uri?.let { coverFolder = it.toString(); vm.setCoverFolder(it) }
@@ -163,8 +164,19 @@ fun SettingsScreen(vm: LibraryViewModel, onLicenses: () -> Unit, onBack: () -> U
 
                 HorizontalDivider()
                 Header("Cover pictures")
-                Text("Pick a folder of your own cover pictures (for example ES-DE's downloaded_media/n64/covers). " +
-                    "Pictures named like a game file are used automatically; pictures next to your ROMs work too.",
+                Toggle("Download cover art", downloadCovers) { vm.setDownloadCovers(it) }
+                Text("Fetches box art for games that don't have a picture yet, from the open libretro-thumbnails " +
+                    "collection on GitHub. Only game names are sent, to fetch images. No accounts or tracking. " +
+                    "Each cover downloads once and stays on your device.",
+                    style = MaterialTheme.typography.bodySmall)
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+                    TextButton(onClick = { vm.fetchCovers(force = true, report = true) }, enabled = downloadCovers) {
+                        Text("Refresh covers")
+                    }
+                    TextButton(onClick = { vm.clearCoverCache() }) { Text("Clear cover cache") }
+                }
+                Text("Your own pictures always win. Pick a folder of cover pictures (for example ES-DE's downloaded_media/n64/covers): " +
+                    "pictures named like a game file are used automatically; pictures next to your ROMs work too.",
                     style = MaterialTheme.typography.bodySmall)
                 Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(8.dp)) {
                     TextButton(onClick = { coverFolderPicker.launchSafely(null, context) }) {
@@ -263,7 +275,7 @@ fun SettingsScreen(vm: LibraryViewModel, onLicenses: () -> Unit, onBack: () -> U
 
                 HorizontalDivider()
                 Header("About")
-                Text("Den64 · zero ads · no tracking · no accounts · works offline", style = MaterialTheme.typography.bodySmall)
+                Text("Den64 · zero ads · no tracking · no accounts · plays offline", style = MaterialTheme.typography.bodySmall)
                 TextButton(onClick = onLicenses) { Text("Open source licenses") }
             }
         }

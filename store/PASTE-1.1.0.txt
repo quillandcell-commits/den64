@@ -1,0 +1,131 @@
+DEN64 1.1.0: EVERYTHING TO PASTE IN PLAY CONSOLE
+(versionCode 4, versionName 1.1.0)
+
+------------------------------------------------------------------
+1) RELEASE NOTES (Production > Create new release > paste this whole block)
+------------------------------------------------------------------
+<en-US>
+New: grid and list library views, search, sorting (including Most played) and automatic cover art. Covers are optional: only game names are sent, to fetch pictures, and you can turn it off in Settings.
+</en-US>
+<es-ES>
+Novedades: biblioteca en cuadrícula o lista, búsqueda, orden (incluido Más jugados) y portadas automáticas. Las portadas son opcionales: solo se envía el nombre del juego para obtener la imagen y puedes desactivarlo en Ajustes.
+</es-ES>
+<es-419>
+Novedades: biblioteca en cuadrícula o lista, búsqueda, orden (incluido Más jugados) y portadas automáticas. Las portadas son opcionales: solo se envía el nombre del juego para obtener la imagen y puedes desactivarlo en Ajustes.
+</es-419>
+<es-US>
+Novedades: biblioteca en cuadrícula o lista, búsqueda, orden (incluido Más jugados) y portadas automáticas. Las portadas son opcionales: solo se envía el nombre del juego para obtener la imagen y puedes desactivarlo en Ajustes.
+</es-US>
+<pt-BR>
+Novidades: biblioteca em grade ou lista, busca, ordenação (incluindo Mais jogados) e capas automáticas. As capas são opcionais: só o nome do jogo é enviado para buscar a imagem, e você pode desativar nas Configurações.
+</pt-BR>
+<fr-FR>
+Nouveau : bibliothèque en grille ou en liste, recherche, tri (dont « Les plus joués ») et jaquettes automatiques. Les jaquettes sont facultatives : seul le nom du jeu est envoyé pour récupérer l'image, désactivable dans les Réglages.
+</fr-FR>
+<de-DE>
+Neu: Bibliothek als Raster oder Liste, Suche, Sortierung (auch „Meistgespielt“) und automatische Cover. Cover sind optional: Nur der Spielname wird gesendet, um das Bild zu laden, und du kannst es in den Einstellungen abschalten.
+</de-DE>
+<it-IT>
+Novità: libreria a griglia o a elenco, ricerca, ordinamento (anche Più giocati) e copertine automatiche. Le copertine sono facoltative: viene inviato solo il nome del gioco per scaricare l'immagine, e puoi disattivarle nelle Impostazioni.
+</it-IT>
+<ja-JP>
+新機能：グリッド／リスト表示、検索、並べ替え（プレイ時間順を含む）、カバーアートの自動取得。カバーは任意で、画像の取得にはゲーム名だけが送信されます。設定でオフにできます。
+</ja-JP>
+<ko-KR>
+새 기능: 격자/목록 보기, 검색, 정렬(가장 많이 플레이 포함), 자동 커버 아트. 커버는 선택 사항이며 이미지를 가져오기 위해 게임 이름만 전송됩니다. 설정에서 끌 수 있습니다.
+</ko-KR>
+<id>
+Baru: tampilan pustaka kisi dan daftar, pencarian, pengurutan (termasuk Paling sering dimainkan) dan sampul otomatis. Sampul bersifat opsional: hanya nama game yang dikirim untuk mengambil gambar, dan bisa dimatikan di Setelan.
+</id>
+<tr-TR>
+Yeni: ızgara ve liste kitaplık görünümü, arama, sıralama (En çok oynananlar dahil) ve otomatik kapak görselleri. Kapaklar isteğe bağlıdır: görseli almak için yalnızca oyun adı gönderilir ve Ayarlar'dan kapatılabilir.
+</tr-TR>
+<pl-PL>
+Nowość: biblioteka w widoku siatki i listy, wyszukiwanie, sortowanie (także Najczęściej grane) i automatyczne okładki. Okładki są opcjonalne: wysyłana jest tylko nazwa gry, by pobrać obraz, a funkcję można wyłączyć w Ustawieniach.
+</pl-PL>
+
+------------------------------------------------------------------
+2) ENGLISH FULL DESCRIPTION (Store presence > Main store listing)
+   App name and short description stay exactly as they are.
+   Changes: two new library bullets, and the "No internet permission" bullet is replaced.
+------------------------------------------------------------------
+Den64 is a fast, modern emulator for the classic 64-bit cartridge console era, made for people who want to play their own game backups on their phone, tablet or Android handheld without fiddling with settings.
+
+Pick a folder, press Play. Den64 does the rest. Try it free for 90 minutes before you buy.
+
+ZERO-CONFIG
+• Point Den64 at the folder with your game files (.z64, .n64, .v64, .zip or .7z) and it builds your library automatically, including archives that hold several versions of a game
+• ROM hack and translation patches (.bps / .ips) applied automatically, without touching your files
+• Smart per-game defaults: Den64 knows which games save to a memory card and which support rumble, and sets each one up for you
+• Three simple graphics presets (Accurate, HD, Performance) instead of dozens of plugin options
+
+SHARPER THAN EVER
+• 2× and 3× HD upscaling for crisp 3D
+• Optional 16:9 widescreen
+• Scanline and CRT screen filters
+• High-resolution texture packs you already own, imported in a tap
+• Settings are saved per game, and changes apply with one tap (you pick up exactly where you were)
+
+SAVE ANYWHERE
+• 11 save-state slots with thumbnails: Auto, Quick, Recovery and 8 of your own
+• Quick save / quick load from the menu or a controller shortcut
+• Auto-save when you leave and auto-resume when you come back
+• Battery saves written automatically, plus a Recovery state every few minutes in case a game freezes
+• Back up all your saves, states, settings and button layouts to a single file (Drive, SD card, PC) and restore them on a new phone
+• Automatic backup after every session to a file you choose (put it in your cloud folder)
+• Undo an accidental state load
+
+PLAY YOUR WAY
+• Portrait mode: the game on top, controls underneath, so your thumbs never cover the action
+• Smart touch controls you can move, resize and hide, which hide automatically when a controller is in use
+• Combo buttons: one touch presses two buttons at once (perfect for long jumps and lock-on attacks)
+• Most Bluetooth and USB gamepads and Android gaming handhelds work out of the box
+• Full button remapping, saved per controller or per game
+• Launch games straight from frontends like ES-DE, Daijisho and Beacon
+• Up to 4 players with 4 controllers: pick who is Player 1-4, and Den64 remembers it after a reconnect
+• Rumble on your phone or controller
+• Adjustable stick deadzone and range, for controllers and the on-screen stick
+• Game volume control, and your music or podcast keeps playing alongside the game
+• Fast-forward 2×–4×
+• Cheat codes, saved per game
+• Expansion Pak and Transfer Pak support
+• Grid or list library with search and sorting (A–Z, recently played, most played, recently added)
+• Automatic cover art (optional), or your own cover pictures matched to your games
+
+RESPECTS YOU
+• One price, everything included: no ads, no subscriptions, no in-app purchases
+• No notification permission required, no "rate this app" pop-ups, no online check-ins
+• Optional cover art download: only game names are sent, to fetch pictures, and you can turn it off
+• No accounts, no analytics, no tracking
+
+OPEN SOURCE
+Den64 is free software under the GNU GPL v2, built on the open-source Mupen64Plus-Next emulation core with the GLideN64 renderer. The complete source code is available at github.com/quillandcell-commits/den64. Buying Den64 on Google Play supports its development and gets you automatic updates.
+
+IMPORTANT
+Den64 does not include any games, BIOS files or box art. You must supply your own legally obtained game files. Den64 is an independent project and is not affiliated with, endorsed by or sponsored by any console manufacturer or game publisher.
+
+Works on phones, tablets, Android handhelds and Android TV / Google TV. Requires a device with OpenGL ES 3.0. A recent mid-range phone or better is recommended for HD upscaling.
+
+------------------------------------------------------------------
+3) OTHER LANGUAGES
+------------------------------------------------------------------
+Main store listing > Manage translations > Import translations with AI / Import a file:
+store\den64_translations.txt  (12 languages, including es-419 and es-US). Choose "Overwrite".
+
+------------------------------------------------------------------
+4) DATA SAFETY: what changes
+------------------------------------------------------------------
+Nothing in your answers changes. Keep:
+  - Does your app collect or share any of the required user data types? -> No
+  - (Encryption in transit / deletion requests -> not asked once you answer No)
+Why: the only network use is fetching a public picture by game name. A game name isn't one of
+Google's user data types, nothing about the user is stored or sent to us, and there are no
+identifiers, accounts or analytics. If Play Console asks you to re-confirm Data safety because the
+INTERNET permission is new, just re-submit the same "No" answers.
+
+------------------------------------------------------------------
+5) PRIVACY POLICY
+------------------------------------------------------------------
+Updated page queued in the website folder: quillandcell-site\den64\privacy\index.html
+(plus a small wording update on quillandcell-site\den64\index.html). The URL in Play Console
+doesn't change. Deploy the site when you're ready so the page matches the release.
