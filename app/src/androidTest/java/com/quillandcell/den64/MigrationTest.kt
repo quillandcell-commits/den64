@@ -14,7 +14,7 @@ import org.junit.Test
 import org.junit.runner.RunWith
 
 /**
- * A 1.0 install upgraded to 1.1 keeps its library: database v1 -> v2 (AutoMigration).
+ * A 1.0 install upgraded to the current version keeps its library: database v1 -> v2 -> v3 (AutoMigrations).
  *
  * Builds a real v1 database with plain SQLite (the exact v1 schema from
  * app/schemas/.../1.json, embedded below), then opens it with the current AppDatabase. Room runs
@@ -62,7 +62,12 @@ class MigrationTest {
             assertNull(settings?.expansionPak)
             assertNull(settings?.buttonMap)
             assertEquals(0, room.cheats().forGame(7).size)
-            assertEquals(2, room.openHelper.readableDatabase.version)
+            assertNull(settings?.orientation)
+            assertNull(settings?.screenFilter)
+            assertNull(settings?.fastForwardSpeed)
+            assertNull(settings?.autoResume)
+            assertNull(settings?.hiResTextures)
+            assertEquals(3, room.openHelper.readableDatabase.version)
         } finally {
             room.close()
         }

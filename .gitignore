@@ -25,3 +25,11 @@ test-files/
 
 # Kotlin compiler cache
 .kotlin/
+
+# Local test-run output from tools\*.bat
+tools/build_log.txt
+tools/emu_cmds.txt
+tools/emu_install.txt
+tools/emu_run.txt
+tools/emu_status.txt
+tools/emu_shot.png

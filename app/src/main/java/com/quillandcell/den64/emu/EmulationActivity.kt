@@ -34,6 +34,7 @@ import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.Row
+import androidx.compose.material3.AlertDialog
 import androidx.compose.material3.TextButton
 import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.material3.Button
@@ -63,7 +64,15 @@ import com.quillandcell.den64.data.Game
 import com.quillandcell.den64.data.GameSettings
 import com.quillandcell.den64.data.ProfileRepository
 import com.quillandcell.den64.data.TouchVisibility
+import com.quillandcell.den64.data.autoResumeFor
 import com.quillandcell.den64.data.crcKey
+import com.quillandcell.den64.data.fastForwardSpeedFor
+import com.quillandcell.den64.data.hiResTexturesFor
+import com.quillandcell.den64.data.orientationFor
+import com.quillandcell.den64.data.ownCount
+import com.quillandcell.den64.data.presetFor
+import com.quillandcell.den64.data.screenFilterFor
+import com.quillandcell.den64.ui.GameSettingsSheet
 import com.quillandcell.den64.input.GamepadInput
 import com.quillandcell.den64.input.GamepadProfile
 import com.quillandcell.den64.input.KeyResult
@@ -148,7 +157,13 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
     private var resumedFromAuto = false
     private var toastJob: Job? = null
     private var game: Game? = null
-    private var gameSettings: GameSettings? = null
+    /** This game's own settings row (Compose-observed: the Game settings sheet shows it). */
+    private var gameSettings by mutableStateOf<GameSettings?>(null)
+    /** Game settings sheet open from the pause menu (the game stays paused). */
+    private var gameSettingsOpen by mutableStateOf(false)
+    /** Orientation picked in the pause menu, waiting for "This game only" / "All games". */
+    private var orientationScope by mutableStateOf<ScreenOrientation?>(null)
+    private var runningHiRes = false
     private var preset = GraphicsPreset.HD_2X
     private var pak = PakType.MEMORY
     private var pakIsAuto = true
@@ -238,6 +253,7 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
 
         onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
             override fun handleOnBackPressed() = when {
+                gameSettingsOpen -> closeGameSettings()
                 editingLayout -> finishEditing()
                 capturing != null -> cancelCapture()
                 remapping -> closeRemap()
@@ -279,7 +295,9 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
         val gs = db.gameSettings().get(gameId)
         game = g
         gameSettings = gs
-        preset = gs?.graphicsPreset ?: settings.defaultPreset
+        // This game's own orientation (Game settings) wins over the all-games one.
+        settings.orientationFor(gs).activityInfo().let { o -> runOnUiThread { requestedOrientation = o } }
+        preset = settings.presetFor(gs)
         // Smart default: memory-card-only games get a Memory Pak, cartridge-save games with
         // rumble get a Rumble Pak (GameDb). The player's own choice always wins.
         val db64 = GameDb.load(this)
@@ -290,6 +308,7 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
         expansionPak = db64.expansionPakFor(g.crcKey, gs?.expansionPak)
         runningExpansion = expansionPak
         runningVideo = wantedVideo()
+        runningHiRes = hiResActive()
         gameButtons = gs?.buttonMap?.let { GamepadProfile.decode(it) }
         layoutLandscape = profiles.touchLayout(portrait = false)
         layoutPortrait = profiles.touchLayout(portrait = true)
@@ -326,12 +345,12 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
         // With a Game Boy game set up, the core finds it (and its save) next to this path.
         val virtualPath = if (transferReady) TransferPak.virtualPath(filesDir, g.crcKey) else rom.displayName
         NativeBridge.loadGameDirect(rom.buffer, rom.size, virtualPath, sram)?.let { return it }
-        NativeBridge.setScreenFilter(settings.screenFilter.nativeId)
+        NativeBridge.setScreenFilter(settings.screenFilterFor(gs).nativeId)
         NativeBridge.setVolume(settings.gameVolume / 100f)
         cheats = db.cheats().forGame(g.id)
         applyCheats()
         // Lemuroid-style pick-up-and-play: continue from the Auto slot (with "Start fresh").
-        if ((forcedResume || settings.autoResume) && saveStates.has(g, SaveSlots.AUTO)) {
+        if ((forcedResume || settings.autoResumeFor(gs)) && saveStates.has(g, SaveSlots.AUTO)) {
             resumedFromAuto = saveStates.load(g, SaveSlots.AUTO)
         }
         return null
@@ -345,7 +364,7 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
         (if (v.factor == 0) "Performance" else "${v.factor}×") + if (v.widescreen) " · 16:9" else " · 4:3"
 
     private fun currentCoreOptions(): Map<String, String> {
-        val hiRes = settings.hiResTextures && TexturePacks.hasAny(filesDir)
+        val hiRes = hiResActive()
         return if (settings.softwareRenderer) {
             softwareRendererOptions(dynarecAvailable) + pak.coreOptions() + extrasOptions(expansionPak, false)
         } else {
@@ -358,6 +377,13 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
             )
         }
     }
+
+    private fun hiResActive() = settings.hiResTexturesFor(gameSettings) && TexturePacks.hasAny(filesDir)
+
+    /** Resolution, aspect, Expansion Pak or texture packs differ from what the game was started with. */
+    private fun needsRestart() =
+        (!settings.softwareRenderer && (wantedVideo() != runningVideo || hiResActive() != runningHiRes)) ||
+            expansionPak != runningExpansion
 
     /** Sends the enabled cheats to the core (call off the main thread). */
     private fun applyCheats() {
@@ -460,7 +486,7 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
         }
     }
 
-    private fun isRunning() = gameLoaded && resumed && surfaceReady && !menuOpen && !editingLayout
+    private fun isRunning() = gameLoaded && resumed && surfaceReady && !menuOpen && !editingLayout && !gameSettingsOpen
 
     private fun updateRunning() {
         if (!gameLoaded) return
@@ -614,6 +640,29 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
                                 .padding(horizontal = 16.dp, vertical = 8.dp))
                     }
                     if (menuOpen) menuModel?.let { PauseMenu(it, this@EmulationActivity) }
+                    if (gameSettingsOpen) game?.let { g ->
+                        GameSettingsSheet(
+                            gameTitle = g.displayTitle,
+                            own = gameSettings ?: GameSettings(g.id),
+                            all = settings,
+                            onChange = ::applyGameSettings,
+                            onDismiss = ::closeGameSettings,
+                            note = "Changes apply straight away. Resolution, aspect ratio and texture packs restart the game where you left off when you close this.",
+                        )
+                    }
+                    orientationScope?.let { o ->
+                        AlertDialog(
+                            onDismissRequest = { orientationScope = null },
+                            title = { Text("${o.label} for…") },
+                            text = { Text("Use ${o.label.lowercase()} just for this game, or for all games? You can change it later in Game settings.") },
+                            confirmButton = {
+                                TextButton(onClick = { orientationScope = null; applyOrientation(o, thisGameOnly = true) }) { Text("This game only") }
+                            },
+                            dismissButton = {
+                                TextButton(onClick = { orientationScope = null; applyOrientation(o, thisGameOnly = false) }) { Text("All games") }
+                            },
+                        )
+                    }
                 }
             }
         }
@@ -643,7 +692,7 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
             remapForGame = remapForGame,
             hasGameLayout = gameButtons != null,
             fastForward = ffSpeed,
-            fastForwardSpeed = settings.fastForwardSpeed,
+            fastForwardSpeed = settings.fastForwardSpeedFor(gameSettings),
             slots = slots,
             hasQuickSave = slots.any { it.slot == SaveSlots.QUICK },
             pakIsAuto = pakIsAuto,
@@ -651,12 +700,13 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
             upscale = gameSettings?.upscaleFactor,
             presetFactor = preset.renderFactor(null),
             widescreen = gameSettings?.widescreen == true,
-            needsRestart = (!settings.softwareRenderer && wantedVideo() != runningVideo) || expansionPak != runningExpansion,
+            needsRestart = needsRestart(),
             softwareRenderer = settings.softwareRenderer,
             remapping = remapping && pad != null,
             capturing = capturing,
-            orientation = settings.orientation,
-            screenFilter = settings.screenFilter,
+            orientation = settings.orientationFor(gameSettings),
+            screenFilter = settings.screenFilterFor(gameSettings),
+            ownSettings = gameSettings.ownCount(),
             cheatsOpen = cheatsOpen,
             cheats = cheats,
             cheatsSupported = cheatsSupported,
@@ -757,12 +807,16 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
     // ---- fast-forward
     override fun setFastForward(speed: Int) {
         ffSpeed = speed.coerceIn(1, 4)
-        if (ffSpeed > 1) settings.fastForwardSpeed = ffSpeed
+        if (ffSpeed > 1) {
+            // Updates this game's own speed if it has one, else the all-games speed.
+            if (gameSettings?.fastForwardSpeed != null) saveGameSettings { it.copy(fastForwardSpeed = ffSpeed) }
+            else settings.fastForwardSpeed = ffSpeed
+        }
         NativeBridge.setFastForward(ffSpeed)
         if (menuOpen) refreshMenuModel()
     }
 
-    private fun toggleFastForward() = setFastForward(if (ffSpeed > 1) 1 else settings.fastForwardSpeed)
+    private fun toggleFastForward() = setFastForward(if (ffSpeed > 1) 1 else settings.fastForwardSpeedFor(gameSettings))
 
     override fun resume() {
         captureJob?.cancel()
@@ -804,16 +858,53 @@ class EmulationActivity : ComponentActivity(), SurfaceHolder.Callback, PauseMenu
         refreshMenuModel()
     }
 
+    /**
+     * Pause-menu orientation: a game with its own orientation just gets it updated; otherwise
+     * the player is asked whether the choice is for this game only or for all games.
+     */
     override fun setOrientation(o: ScreenOrientation) {
-        settings.orientation = o
-        requestedOrientation = o.activityInfo()
+        if (o == settings.orientationFor(gameSettings)) return
+        if (gameSettings?.orientation != null) applyOrientation(o, thisGameOnly = true)
+        else orientationScope = o
+    }
+
+    private fun applyOrientation(o: ScreenOrientation, thisGameOnly: Boolean) {
+        if (thisGameOnly) saveGameSettings { it.copy(orientation = o) } else settings.orientation = o
+        requestedOrientation = settings.orientationFor(gameSettings).activityInfo()
         refreshMenuModel()
     }
 
+    /** Updates this game's own filter if it has one, else the all-games filter. */
     override fun setScreenFilter(f: ScreenFilter) {
-        settings.screenFilter = f
-        NativeBridge.setScreenFilter(f.nativeId)
+        if (gameSettings?.screenFilter != null) saveGameSettings { it.copy(screenFilter = f) } else settings.screenFilter = f
+        NativeBridge.setScreenFilter(settings.screenFilterFor(gameSettings).nativeId)
         refreshMenuModel()
+    }
+
+    // ---- Game settings (pause menu → Game settings): the game stays paused while it's open
+    override fun openGameSettings() {
+        menuOpen = false
+        gameSettingsOpen = true
+        updateRunning()
+    }
+
+    /** Saves the sheet's change and applies it straight away. */
+    private fun applyGameSettings(updated: GameSettings) {
+        saveGameSettings { updated }
+        preset = settings.presetFor(updated)
+        if (!settings.softwareRenderer) NativeBridge.setOptions(currentCoreOptions())
+        requestedOrientation = settings.orientationFor(updated).activityInfo()
+        NativeBridge.setScreenFilter(settings.screenFilterFor(updated).nativeId)
+        if (ffSpeed > 1) {
+            ffSpeed = settings.fastForwardSpeedFor(updated)
+            NativeBridge.setFastForward(ffSpeed)
+        }
+    }
+
+    /** Back to the game; resolution, aspect and texture-pack changes restart it where it was. */
+    private fun closeGameSettings() {
+        gameSettingsOpen = false
+        if (needsRestart()) restartToApply() else updateRunning()
     }
 
     // ---- cheats

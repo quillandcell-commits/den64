@@ -485,6 +485,11 @@ class LibraryViewModel(app: Application) : AndroidViewModel(app) {
     fun setWidescreen(gameId: Long, on: Boolean) = updateSettings(gameId) { it.copy(widescreen = on) }
     fun setExpansionPak(gameId: Long, on: Boolean?) = updateSettings(gameId) { it.copy(expansionPak = on) }
 
+    /** Game settings sheet: saves this game's whole settings row. */
+    fun saveGameSettings(settings: GameSettings) = viewModelScope.launch(Dispatchers.IO) {
+        db.gameSettings().upsert(settings)
+    }
+
     private fun updateSettings(gameId: Long, change: (GameSettings) -> GameSettings) =
         viewModelScope.launch(Dispatchers.IO) {
             val dao = db.gameSettings()

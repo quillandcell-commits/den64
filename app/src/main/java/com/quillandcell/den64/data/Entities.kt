@@ -94,6 +94,12 @@ data class GameSettings(
     @ColumnInfo(name = "expansion_pak") val expansionPak: Boolean? = null,
     /** Button layout for this game only (GamepadProfile.encodeButtons), else per controller. v2. */
     @ColumnInfo(name = "button_map") val buttonMap: String? = null,
+    // v3 (1.2), "Game settings": this game's own value, or null = same as all games (Settings).
+    @ColumnInfo(name = "orientation") val orientation: ScreenOrientation? = null,
+    @ColumnInfo(name = "screen_filter") val screenFilter: ScreenFilter? = null,
+    @ColumnInfo(name = "hires_textures") val hiResTextures: Boolean? = null,
+    @ColumnInfo(name = "fast_forward_speed") val fastForwardSpeed: Int? = null,
+    @ColumnInfo(name = "auto_resume") val autoResume: Boolean? = null,
 )
 
 /** A cheat code for one game (GameShark format, one "XXXXXXXX YYYY" per line). v2. */

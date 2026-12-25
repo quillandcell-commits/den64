@@ -23,10 +23,10 @@ import androidx.compose.material3.FilterChip
 import androidx.compose.material3.Icon
 import androidx.compose.material3.MaterialTheme
 import androidx.compose.material3.ModalBottomSheet
+import androidx.compose.material3.OutlinedButton
 import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
-import androidx.compose.material3.Switch
 import androidx.compose.material3.rememberModalBottomSheetState
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.collectAsState
@@ -42,11 +42,14 @@ import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.unit.dp
 import com.quillandcell.den64.R
 import com.quillandcell.den64.data.AppSettings
+import com.quillandcell.den64.data.GameSettings
 import com.quillandcell.den64.data.GameWithSettings
+import com.quillandcell.den64.data.ownCount
+import com.quillandcell.den64.data.ownCountText
+import com.quillandcell.den64.ui.GameSettingsSheet
 import com.quillandcell.den64.data.crcKey
 import com.quillandcell.den64.emu.GameDb
 import com.quillandcell.den64.emu.load
-import com.quillandcell.den64.emu.GraphicsPreset
 import com.quillandcell.den64.emu.PakType
 import com.quillandcell.den64.emu.TransferPak
 import com.quillandcell.den64.rom.RomPatches
@@ -60,7 +63,8 @@ fun GameDetailSheet(item: GameWithSettings, vm: LibraryViewModel, onPlay: () -> 
     val game = item.game
     val settings = item.settings
     val context = LocalContext.current
-    val appDefault = remember { AppSettings(context).defaultPreset }
+    val allGames = remember { AppSettings(context) }
+    var showGameSettings by remember { mutableStateOf(false) }
     val info = remember(game.crc1, game.crc2) { GameDb.load(context)[game.crcKey] }
     val autoPak = info?.recommendedPak ?: PakType.MEMORY
     val transferVersion by vm.transferVersion.collectAsState()
@@ -130,36 +134,11 @@ fun GameDetailSheet(item: GameWithSettings, vm: LibraryViewModel, onPlay: () -> 
                 }
             }
 
-            Section("Graphics", "Applies to this game only. “Default” follows Settings.") {
-                Chips {
-                    FilterChip(
-                        selected = settings?.graphicsPreset == null,
-                        onClick = { vm.setPreset(game.id, null) },
-                        label = { Text("Default (${appDefault.label})") },
-                    )
-                    GraphicsPreset.entries.forEach { p ->
-                        FilterChip(selected = settings?.graphicsPreset == p, onClick = { vm.setPreset(game.id, p) }, label = { Text(p.label) })
-                    }
-                }
-                Text("Resolution", style = MaterialTheme.typography.bodyMedium)
-                Chips {
-                    val upscale = settings?.upscaleFactor
-                    FilterChip(selected = upscale == null, onClick = { vm.setUpscale(game.id, null) }, label = { Text("From preset") })
-                    listOf(1 to "1× native", 2 to "2×", 3 to "3×").forEach { (f, l) ->
-                        FilterChip(selected = upscale == f, onClick = { vm.setUpscale(game.id, f) }, label = { Text(l) })
-                    }
-                }
-                if (settings?.upscaleFactor == 3) {
-                    Text("3× needs a recent high-end phone. Drop to 2× if the game slows down.",
-                        style = MaterialTheme.typography.bodySmall)
-                }
-                Row(verticalAlignment = Alignment.CenterVertically) {
-                    Column(Modifier.weight(1f)) {
-                        Text("Widescreen 16:9")
-                        Text("Shows more of the 3D world at the sides. Some games pop objects in at the edges or stretch menus.",
-                            style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
-                    }
-                    Switch(checked = settings?.widescreen == true, onCheckedChange = { vm.setWidescreen(game.id, it) })
+            Section("Game settings", "Screen orientation, filter, aspect ratio, graphics, fast-forward and resume for this game only. Anything you don't change follows Settings.") {
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    OutlinedButton(onClick = { showGameSettings = true }) { Text("Game settings…") }
+                    Text(ownCountText(settings.ownCount()) ?: "Same as all games",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
             }
 
@@ -262,6 +241,16 @@ fun GameDetailSheet(item: GameWithSettings, vm: LibraryViewModel, onPlay: () -> 
             }
             Text("")
         }
+    }
+
+    if (showGameSettings) {
+        GameSettingsSheet(
+            gameTitle = game.displayTitle,
+            own = settings ?: GameSettings(game.id),
+            all = allGames,
+            onChange = { vm.saveGameSettings(it) },
+            onDismiss = { showGameSettings = false },
+        )
     }
 
     if (renaming) {

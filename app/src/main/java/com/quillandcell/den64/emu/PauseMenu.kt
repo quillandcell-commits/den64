@@ -110,6 +110,8 @@ data class PauseMenuModel(
     val controllers: List<ControllerInfo> = emptyList(),
     val gameVolume: Int = 100,
     val recoveryMinutes: Int = 5,
+    /** How many settings this game has its own value for (Game settings). */
+    val ownSettings: Int = 0,
 )
 
 interface PauseMenuActions {
@@ -152,6 +154,8 @@ interface PauseMenuActions {
     fun setControllerPort(deviceId: Int, port: Int)
     fun setGameVolume(percent: Int)
     fun setRecoveryMinutes(minutes: Int)
+    /** Opens this game's Game settings (the game stays paused). */
+    fun openGameSettings()
 }
 
 /** Works with touch and with a controller (D-pad to move, A to select, B to resume). */
@@ -229,6 +233,14 @@ fun PauseMenu(model: PauseMenuModel, actions: PauseMenuActions) {
                     style = MaterialTheme.typography.bodySmall)
 
                 HorizontalDivider()
+                Row(verticalAlignment = Alignment.CenterVertically, horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+                    FilledTonalButton(onClick = actions::openGameSettings) { Text("Game settings") }
+                    Text(
+                        com.quillandcell.den64.data.ownCountText(model.ownSettings) ?: "Same as all games",
+                        style = MaterialTheme.typography.bodySmall, color = MaterialTheme.colorScheme.onSurfaceVariant,
+                        modifier = Modifier.weight(1f),
+                    )
+                }
                 Text("Graphics", style = MaterialTheme.typography.titleMedium)
                 if (model.softwareRenderer) {
                     Text("The software renderer is on (Settings), so these don't apply.",
@@ -290,7 +302,7 @@ fun PauseMenu(model: PauseMenuModel, actions: PauseMenuActions) {
                     Text("Your progress is kept: Den64 saves to the Auto slot and picks up right there.",
                         style = MaterialTheme.typography.bodySmall)
                 } else {
-                    Text("Saved for this game.", style = MaterialTheme.typography.bodySmall)
+                    Text("Preset, resolution and widescreen are saved for this game.", style = MaterialTheme.typography.bodySmall)
                 }
 
                 Text("Controller Pak (all players)", style = MaterialTheme.typography.titleMedium)

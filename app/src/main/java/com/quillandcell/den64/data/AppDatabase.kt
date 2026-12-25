@@ -11,11 +11,13 @@ import androidx.room.RoomDatabase
         LibraryFolder::class, Game::class, GameSettings::class, SaveStateSlot::class, ControllerProfile::class,
         Cheat::class,
     ],
-    version = 2,
+    version = 3,
     exportSchema = true,
     // v2 (1.1): cheats table, games.auto_art_uri, game_settings.expansion_pak / button_map.
     // Only additions, so Room generates the migration; MigrationTest checks it on a device.
-    autoMigrations = [AutoMigration(from = 1, to = 2)],
+    // v3 (1.2): game_settings.orientation / screen_filter / hires_textures / fast_forward_speed /
+    // auto_resume for per-game settings. Additions only again.
+    autoMigrations = [AutoMigration(from = 1, to = 2), AutoMigration(from = 2, to = 3)],
 )
 abstract class AppDatabase : RoomDatabase() {
     abstract fun folders(): LibraryFolderDao

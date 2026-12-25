@@ -1,0 +1,39 @@
+<en-US>
+New: Game settings. Give any game its own screen orientation, screen filter, aspect ratio, graphics preset, resolution, texture packs, fast-forward speed and resume choice. Long-press a game and tap Game settings, or open it from the pause menu. Anything you don't change follows your all-games Settings.
+</en-US>
+<es-ES>
+Novedad: Ajustes del juego. Dale a cada juego su propia orientación, filtro de pantalla, relación de aspecto, preajuste gráfico, resolución, packs de texturas, velocidad de avance rápido y opción de continuar. Mantén pulsado un juego y toca Ajustes del juego, o ábrelo desde el menú de pausa. Lo que no cambies sigue los Ajustes generales.
+</es-ES>
+<es-419>
+Novedad: Ajustes del juego. Dale a cada juego su propia orientación, filtro de pantalla, relación de aspecto, ajuste gráfico, resolución, paquetes de texturas, velocidad de avance rápido y opción de continuar. Mantén presionado un juego y toca Ajustes del juego, o ábrelo desde el menú de pausa. Lo que no cambies sigue los Ajustes generales.
+</es-419>
+<es-US>
+Novedad: Ajustes del juego. Dale a cada juego su propia orientación, filtro de pantalla, relación de aspecto, ajuste gráfico, resolución, paquetes de texturas, velocidad de avance rápido y opción de continuar. Mantén presionado un juego y toca Ajustes del juego, o ábrelo desde el menú de pausa. Lo que no cambies sigue los Ajustes generales.
+</es-US>
+<pt-BR>
+Novidade: Configurações do jogo. Dê a cada jogo sua própria orientação, filtro de tela, proporção, predefinição gráfica, resolução, pacotes de texturas, velocidade de avanço rápido e opção de continuar. Toque e segure um jogo e toque em Configurações do jogo, ou abra pelo menu de pausa. O que você não mudar segue as Configurações gerais.
+</pt-BR>
+<fr-FR>
+Nouveau : Réglages du jeu. Donnez à chaque jeu sa propre orientation, son filtre d'écran, son format d'image, son préréglage graphique, sa résolution, ses packs de textures, sa vitesse d'avance rapide et son choix de reprise. Appui long sur un jeu puis Réglages du jeu, ou depuis le menu pause. Le reste suit vos Réglages généraux.
+</fr-FR>
+<de-DE>
+Neu: Spieleinstellungen. Gib jedem Spiel eigene Ausrichtung, Bildschirmfilter, Seitenverhältnis, Grafikvorgabe, Auflösung, Texturpakete, Vorspulgeschwindigkeit und Fortsetzen-Option. Halte ein Spiel gedrückt und tippe auf Spieleinstellungen oder öffne sie im Pausemenü. Alles, was du nicht änderst, folgt den allgemeinen Einstellungen.
+</de-DE>
+<it-IT>
+Novità: Impostazioni del gioco. Dai a ogni gioco orientamento, filtro schermo, proporzioni, preset grafico, risoluzione, pacchetti di texture, velocità di avanzamento rapido e ripresa tutti suoi. Tieni premuto un gioco e tocca Impostazioni del gioco, oppure aprile dal menu di pausa. Ciò che non cambi segue le Impostazioni generali.
+</it-IT>
+<ja-JP>
+新機能：ゲームごとの設定。画面の向き、画面フィルター、アスペクト比、グラフィックプリセット、解像度、テクスチャパック、早送り速度、続きから再開を、ゲームごとに設定できます。ゲームを長押しして「ゲーム設定」を開くか、ポーズメニューから開いてください。変更しない項目は全体の設定に従います。
+</ja-JP>
+<ko-KR>
+새 기능: 게임별 설정. 게임마다 화면 방향, 화면 필터, 화면 비율, 그래픽 프리셋, 해상도, 텍스처 팩, 빨리 감기 속도, 이어서 하기를 따로 정할 수 있습니다. 게임을 길게 눌러 게임 설정을 누르거나 일시정지 메뉴에서 여세요. 바꾸지 않은 항목은 전체 설정을 따릅니다.
+</ko-KR>
+<pl-PL>
+Nowość: Ustawienia gry. Każda gra może mieć własną orientację, filtr ekranu, proporcje obrazu, profil grafiki, rozdzielczość, paczki tekstur, szybkość przewijania i wznawianie. Przytrzymaj grę i stuknij Ustawienia gry albo otwórz je z menu pauzy. Wszystko, czego nie zmienisz, działa według ustawień ogólnych.
+</pl-PL>
+<tr-TR>
+Yeni: Oyun ayarları. Her oyuna kendi ekran yönünü, ekran filtresini, en-boy oranını, grafik ön ayarını, çözünürlüğü, doku paketlerini, hızlı ileri sarma hızını ve kaldığın yerden devam seçeneğini ver. Bir oyuna uzun bas ve Oyun ayarları'na dokun ya da duraklatma menüsünden aç. Değiştirmediğin her şey genel Ayarlar'ı izler.
+</tr-TR>
+<id>
+Baru: Setelan game. Beri setiap game orientasi layar, filter layar, rasio aspek, preset grafis, resolusi, paket tekstur, kecepatan maju cepat, dan pilihan lanjutkan sendiri. Tekan lama sebuah game lalu ketuk Setelan game, atau buka dari menu jeda. Yang tidak kamu ubah mengikuti Setelan untuk semua game.
+</id>
