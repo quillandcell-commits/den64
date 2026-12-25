@@ -107,6 +107,16 @@ class AppSettings(context: Context) {
         get() = prefs.getString(KEY_SORT, null)
         set(v) = prefs.edit { putString(KEY_SORT, v) }
 
+    /** The "Enjoying Den64?" rating card was answered (rated or "No thanks"): never shown again. */
+    var rateCardDone: Boolean
+        get() = prefs.getBoolean(KEY_RATE_DONE, false)
+        set(v) = prefs.edit { putBoolean(KEY_RATE_DONE, v) }
+
+    /** "Later" on the rating card: total play time (seconds) before it may show again. */
+    var rateCardAfterSeconds: Long
+        get() = prefs.getLong(KEY_RATE_AFTER, RATE_FIRST_AFTER_SECONDS)
+        set(v) = prefs.edit { putLong(KEY_RATE_AFTER, v) }
+
     var coverFolderUri: String?
         get() = prefs.getString(KEY_COVER_FOLDER, null)
         set(v) = prefs.edit { putString(KEY_COVER_FOLDER, v) }
@@ -197,6 +207,12 @@ class AppSettings(context: Context) {
         private const val KEY_VOLUME = "game_volume"
         private const val KEY_PORTS = "controller_ports"
         private const val KEY_RECOVERY = "recovery_minutes"
+        private const val KEY_RATE_DONE = "rate_card_done"
+        private const val KEY_RATE_AFTER = "rate_card_after_seconds"
+
+        /** The rating card first shows after 30 minutes of play in total; "Later" waits 3 more hours. */
+        const val RATE_FIRST_AFTER_SECONDS = 30L * 60
+        const val RATE_LATER_SECONDS = 3L * 60 * 60
 
         val RECOVERY_CHOICES = listOf(0, 2, 5, 10)
 

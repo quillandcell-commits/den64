@@ -18,7 +18,9 @@ import androidx.compose.ui.input.key.onPreviewKeyEvent
 import androidx.compose.ui.input.key.type
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.horizontalScroll
 import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.rememberScrollState
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.aspectRatio
@@ -182,6 +184,7 @@ fun LibraryScreen(vm: LibraryViewModel, onPlay: (Long) -> Unit, onSettings: () -
                     modifier = Modifier.padding(horizontal = 16.dp, vertical = 4.dp),
                 )
             }
+            if (state.loaded && state.totalGames > 0 && !searching) RateCard(state.games)
             when {
                 !state.loaded -> Unit
                 state.totalGames == 0 -> EmptyLibrary(
@@ -411,3 +414,56 @@ private fun Modifier.controllerFriendly(onDetails: () -> Unit, onFocus: (Boolean
             if (detailsKey && e.type == KeyEventType.KeyUp) onDetails()
             detailsKey
         }
+
+
+/**
+ * "Enjoying Den64?": one gentle card in the library, never during play, after 30 minutes of
+ * play in total. Rating or "No thanks" hides it for good; "Later" waits 3 more hours of play.
+ * It only opens the Play Store page (no Google libraries: Den64 stays fully open source).
+ */
+@Composable
+private fun RateCard(games: List<com.quillandcell.den64.data.GameWithSettings>) {
+    val context = androidx.compose.ui.platform.LocalContext.current
+    val settings = remember { com.quillandcell.den64.data.AppSettings(context) }
+    val played = games.sumOf { it.game.playTimeSeconds }
+    var done by remember { mutableStateOf(settings.rateCardDone) }
+    var after by remember { mutableStateOf(settings.rateCardAfterSeconds) }
+    if (done || played < after) return
+    androidx.compose.material3.Card(Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp)) {
+        Column(Modifier.padding(16.dp), verticalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(6.dp)) {
+            Text("Enjoying Den64?", style = MaterialTheme.typography.titleMedium)
+            Text(
+                "A quick rating on Google Play helps other players find it. Den64 won't ask again once you rate it or tap No thanks.",
+                style = MaterialTheme.typography.bodyMedium,
+            )
+            androidx.compose.foundation.layout.Row(
+                Modifier.fillMaxWidth().horizontalScroll(rememberScrollState()),
+                horizontalArrangement = androidx.compose.foundation.layout.Arrangement.spacedBy(8.dp),
+            ) {
+                androidx.compose.material3.Button(onClick = {
+                    settings.rateCardDone = true; done = true
+                    openPlayPage(context)
+                }) { Text("Rate on Google Play") }
+                androidx.compose.material3.TextButton(onClick = {
+                    val next = played + com.quillandcell.den64.data.AppSettings.RATE_LATER_SECONDS
+                    settings.rateCardAfterSeconds = next; after = next
+                }) { Text("Later") }
+                androidx.compose.material3.TextButton(onClick = { settings.rateCardDone = true; done = true }) { Text("No thanks") }
+            }
+        }
+    }
+}
+
+private fun openPlayPage(context: android.content.Context) {
+    val id = "com.quillandcell.den64" // the Play version, also from the debug build
+    val market = android.content.Intent(android.content.Intent.ACTION_VIEW, Uri.parse("market://details?id=$id"))
+        .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK)
+    try {
+        context.startActivity(market)
+    } catch (e: android.content.ActivityNotFoundException) {
+        runCatching {
+            context.startActivity(android.content.Intent(android.content.Intent.ACTION_VIEW,
+                Uri.parse("https://play.google.com/store/apps/details?id=$id")).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK))
+        }
+    }
+}

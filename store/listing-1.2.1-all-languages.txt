@@ -1,0 +1,1035 @@
+==== en-US ====
+Title: Den64: Retro N64 Emulator
+Short: N64 emulator for your own games: HD, save states, any controller. No ads, ever.
+
+Den64 is a fast, modern N64 emulator for Android, built on the open-source Mupen64Plus-Next core with the GLideN64 renderer. Play your own game files on your phone, tablet, Android handheld or Android TV, without fiddling with settings.
+Try it free for 90 minutes before you buy. Pick a folder, press Play: Den64 does the rest.
+
+ZERO-CONFIG
+• Point Den64 at the folder with your own game files (.z64, .n64, .v64, .zip or .7z) and it builds your library automatically, including archives that hold several versions of a game
+• ROM hack and translation patches (.bps / .ips) applied automatically, without touching your files
+• Smart per-game defaults: Den64 knows which games save to a memory card and which support rumble, and sets each one up for you
+• Three simple graphics presets (Accurate, HD, Performance) instead of dozens of plugin options
+
+SHARPER THAN EVER
+• 2× and 3× HD upscaling for crisp 3D
+• Optional 16:9 widescreen
+• Scanline and CRT screen filters
+• High-resolution texture packs you already own, imported in a tap
+• Game settings: give any game its own orientation, screen filter, aspect ratio, graphics and fast-forward speed
+
+SAVE ANYWHERE
+• 11 save-state slots with thumbnails: Auto, Quick, Recovery and 8 of your own
+• Quick save / quick load from the menu or a controller shortcut
+• Auto-save when you leave and auto-resume when you come back
+• Battery saves written automatically, plus a Recovery state every few minutes in case a game freezes
+• Back up all your saves, states, settings and button layouts to one file and restore them on a new phone
+• Automatic backup after every session to a file you choose (put it in your cloud folder)
+• Undo an accidental state load
+
+PLAY YOUR WAY
+• Portrait mode: the game on top, controls underneath, so your thumbs never cover the action
+• Smart touch controls you can move, resize and hide, which hide automatically when a controller is in use
+• Combo buttons: one touch presses two buttons at once
+• Most Bluetooth and USB gamepads and Android gaming handhelds work out of the box
+• Android TV and Google TV: play on the big screen with a controller
+• Full button remapping, saved per controller or per game
+• Launch games straight from frontends like ES-DE, Daijisho and Beacon
+• Up to 4 players with 4 controllers, and Den64 remembers who is who after a reconnect
+• Rumble on your phone or controller
+• Adjustable stick deadzone and range
+• Game volume control, and your music or podcast keeps playing alongside the game
+• Fast-forward 2×–4×
+• Cheat codes, saved per game
+• Expansion Pak and Transfer Pak support
+• Grid or list library with search and sorting (A–Z, recently played, most played, recently added)
+• Automatic cover art (optional), or your own cover pictures matched to your games
+
+RESPECTS YOU
+• One price, everything included: no ads, no subscriptions, no in-app purchases
+• No nagging: at most one small rating card in your library, never during play
+• No notification permission required, no online check-ins
+• Optional cover art download: only game names are sent, to fetch pictures, and you can turn it off
+• No accounts, no analytics, no tracking
+
+OPEN SOURCE
+Den64 is free software under the GNU GPL v2. The complete source code is available at github.com/quillandcell-commits/den64. Buying Den64 on Google Play supports its development and gets you automatic updates.
+
+IMPORTANT
+Den64 does not include any games, BIOS files or box art. You must supply your own legally obtained game files. Den64 is an independent project and is not affiliated with, endorsed by or sponsored by any console manufacturer or game publisher.
+
+Requires a device with OpenGL ES 3.0. A recent mid-range phone or better is recommended for HD upscaling.
+
+==== ar ====
+Title: Den64: محاكي N64 كلاسيكي
+Short: محاكي N64 لألعابك الخاصة: دقة HD، حفظ الحالة، أي يد تحكم، بلا إعلانات.
+
+Den64 محاكي N64 سريع وحديث لنظام Android، مبني على نواة Mupen64Plus-Next مفتوحة المصدر مع محرك العرض GLideN64. العب ملفات ألعابك الخاصة على هاتفك أو جهازك اللوحي أو جهاز ألعاب Android المحمول أو Android TV، دون عناء الإعدادات.
+جرّبه مجانًا لمدة 90 دقيقة قبل الشراء. اختر مجلدًا واضغط تشغيل، وDen64 يتولى الباقي.
+
+بلا إعداد
+• وجّه Den64 إلى المجلد الذي يحتوي ملفات ألعابك (.z64 أو .n64 أو .v64 أو .zip أو .7z) وستُنشأ مكتبتك تلقائيًا، بما في ذلك الأرشيفات التي تضم عدة إصدارات من اللعبة
+• تُطبَّق رقع تعديلات ROM والترجمة (.bps / .ips) تلقائيًا دون المساس بملفاتك
+• إعدادات افتراضية ذكية لكل لعبة: يعرف Den64 الألعاب التي تحفظ على بطاقة الذاكرة وتلك التي تدعم الاهتزاز، ويضبط كلًا منها لك
+• ثلاثة إعدادات رسومية بسيطة (دقيق، HD، أداء) بدلًا من عشرات خيارات الإضافات
+
+أوضح من أي وقت مضى
+• رفع الدقة HD بمقدار 2× و3× لرسوم ثلاثية الأبعاد حادة
+• شاشة عريضة 16:9 اختيارية
+• مرشحات شاشة بخطوط المسح وCRT
+• حزم نسيج عالية الدقة تملكها بالفعل، تُستورد بنقرة واحدة
+• إعدادات اللعبة: امنح كل لعبة اتجاه الشاشة والمرشح ونسبة العرض والرسومات وسرعة التقديم السريع الخاصة بها
+
+احفظ في أي مكان
+• 11 خانة لحفظ الحالة مع صور مصغرة: تلقائي، سريع، استرداد، و8 خانات خاصة بك
+• حفظ وتحميل سريع من القائمة أو باختصار في يد التحكم
+• حفظ تلقائي عند الخروج واستئناف تلقائي عند العودة
+• كتابة حفظ اللعبة تلقائيًا، مع حالة استرداد كل بضع دقائق تحسبًا لتجمد اللعبة
+• انسخ احتياطيًا كل ملفات الحفظ والحالات والإعدادات وتخطيطات الأزرار في ملف واحد واستعدها على هاتف جديد
+• نسخ احتياطي تلقائي بعد كل جلسة إلى ملف تختاره (ضعه في مجلد السحابة)
+• تراجع عن تحميل حالة عن طريق الخطأ
+
+العب على طريقتك
+• الوضع الرأسي: اللعبة في الأعلى وعناصر التحكم في الأسفل، فلا تغطي إبهاماك الأحداث
+• أزرار لمس ذكية يمكنك تحريكها وتغيير حجمها وإخفاؤها، وتختفي تلقائيًا عند استخدام يد تحكم
+• أزرار مركبة: لمسة واحدة تضغط زرين معًا
+• تعمل معظم أذرع التحكم عبر Bluetooth وUSB وأجهزة ألعاب Android المحمولة فورًا
+• Android TV وGoogle TV: العب على الشاشة الكبيرة بيد تحكم
+• إعادة تعيين كاملة للأزرار، تُحفظ لكل يد تحكم أو لكل لعبة
+• شغّل الألعاب مباشرة من واجهات مثل ES-DE وDaijisho وBeacon
+• حتى 4 لاعبين بأربع أذرع تحكم، ويتذكر Den64 من هو كل لاعب بعد إعادة الاتصال
+• اهتزاز على الهاتف أو يد التحكم
+• منطقة ميتة ومدى قابلان للضبط لعصا التحكم
+• التحكم في صوت اللعبة، مع استمرار تشغيل موسيقاك أو البودكاست
+• تقديم سريع 2×–4×
+• أكواد الغش، تُحفظ لكل لعبة
+• دعم Expansion Pak وTransfer Pak
+• مكتبة بشبكة أو قائمة مع بحث وفرز (أبجدي، لُعبت مؤخرًا، الأكثر لعبًا، أُضيفت مؤخرًا)
+• صور أغلفة تلقائية (اختيارية) أو صور أغلفة خاصة بك
+
+يحترمك
+• سعر واحد يشمل كل شيء: بلا إعلانات، بلا اشتراكات، بلا مشتريات داخل التطبيق
+• بلا إزعاج: بطاقة تقييم صغيرة واحدة على الأكثر في مكتبتك، ولا تظهر أثناء اللعب أبدًا
+• لا يتطلب إذن الإشعارات، ولا عمليات تحقق عبر الإنترنت
+• تنزيل الأغلفة اختياري: تُرسل أسماء الألعاب فقط، ويمكنك إيقافه
+• بلا حسابات، بلا تحليلات، بلا تتبع
+
+مفتوح المصدر
+Den64 برنامج حر بموجب ترخيص GNU GPL v2. الشيفرة المصدرية كاملة متاحة على github.com/quillandcell-commits/den64. شراء Den64 من Google Play يدعم تطويره ويمنحك تحديثات تلقائية.
+
+مهم
+لا يتضمن Den64 أي ألعاب أو ملفات BIOS أو صور أغلفة. يجب أن توفر ملفات ألعابك التي حصلت عليها بطريقة قانونية. Den64 مشروع مستقل وغير تابع لأي شركة مصنعة لأجهزة الألعاب أو ناشر ألعاب، ولا يحظى بتأييدها أو رعايتها.
+
+يتطلب جهازًا يدعم OpenGL ES 3.0. يُنصح بهاتف حديث من الفئة المتوسطة أو أفضل لرفع الدقة HD.
+
+==== zh-TW ====
+Title: Den64：復古 N64 模擬器
+Short: 適用於你自己遊戲的 N64 模擬器：HD 畫質、即時存檔、支援各種控制器，無廣告。
+
+Den64 是一款快速、現代的 Android N64 模擬器，採用開源 Mupen64Plus-Next 核心與 GLideN64 繪圖引擎。在手機、平板、Android 掌機或 Android TV 上遊玩你自己的遊戲檔案，不必折騰設定。
+購買前可免費試用 90 分鐘。選好資料夾、按下「遊玩」，其餘交給 Den64。
+
+免設定
+• 將 Den64 指向存放你自己遊戲檔案（.z64、.n64、.v64、.zip 或 .7z）的資料夾，即可自動建立遊戲庫，包含內含多個遊戲版本的壓縮檔
+• 自動套用 ROM 修改與翻譯補丁（.bps / .ips），不會更動你的檔案
+• 每款遊戲的智慧預設值：Den64 知道哪些遊戲存到記憶卡、哪些支援震動，並自動幫你設定
+• 三種簡單的畫面預設（精確、HD、效能），取代數十個外掛選項
+
+前所未有的清晰
+• 2× 與 3× HD 升頻，3D 畫面更銳利
+• 可選 16:9 寬螢幕
+• 掃描線與 CRT 螢幕濾鏡
+• 一鍵匯入你已擁有的高解析度材質包
+• 遊戲設定：為每款遊戲分別設定螢幕方向、螢幕濾鏡、長寬比、畫面與快轉速度
+
+隨處存檔
+• 11 個附縮圖的即時存檔欄位：自動、快速、復原，以及 8 個自訂欄位
+• 從選單或控制器快捷鍵快速存檔／讀檔
+• 離開時自動存檔，回來時自動接續
+• 自動寫入遊戲存檔，並每隔幾分鐘建立復原存檔，以防遊戲當機
+• 將所有存檔、即時存檔、設定與按鍵配置備份成單一檔案，並在新手機上還原
+• 每次遊玩後自動備份到你選擇的檔案（可放在雲端資料夾）
+• 可復原誤讀的即時存檔
+
+隨你玩
+• 直向模式：遊戲在上、操控在下，手指不會擋住畫面
+• 可移動、縮放與隱藏的智慧觸控按鍵，使用控制器時自動隱藏
+• 組合鍵：一次觸碰同時按下兩個按鍵
+• 大多數藍牙與 USB 手把及 Android 遊戲掌機可直接使用
+• Android TV 與 Google TV：用控制器在大螢幕上遊玩
+• 完整按鍵重新配置，可依控制器或遊戲儲存
+• 可直接從 ES-DE、Daijisho、Beacon 等前端啟動遊戲
+• 4 個控制器最多 4 人同玩，重新連線後 Den64 仍記得誰是幾號玩家
+• 手機或控制器震動
+• 可調整搖桿死區與範圍
+• 可調整遊戲音量，音樂或 Podcast 可同時播放
+• 2×–4× 快轉
+• 金手指代碼，依遊戲儲存
+• 支援 Expansion Pak 與 Transfer Pak
+• 格狀或清單遊戲庫，支援搜尋與排序（A–Z、最近遊玩、最常遊玩、最近新增）
+• 自動封面圖（可選），或使用你自己的封面圖片
+
+尊重你
+• 一次買斷，全部功能：無廣告、無訂閱、無應用程式內購買
+• 不打擾：遊戲庫中最多一張小型評分卡片，遊玩時絕不出現
+• 不需要通知權限，無線上驗證
+• 封面下載為選用：只會傳送遊戲名稱，而且可以關閉
+• 無帳號、無分析、無追蹤
+
+開放原始碼
+Den64 是採用 GNU GPL v2 授權的自由軟體。完整原始碼位於 github.com/quillandcell-commits/den64。在 Google Play 購買 Den64 可支持開發，並獲得自動更新。
+
+重要
+Den64 不包含任何遊戲、BIOS 檔案或封面圖。你必須自行提供合法取得的遊戲檔案。Den64 為獨立專案，與任何遊戲主機製造商或遊戲發行商均無關聯，亦未獲其認可或贊助。
+
+需要支援 OpenGL ES 3.0 的裝置。HD 升頻建議使用近期中階或更高階的手機。
+
+==== nl-NL ====
+Title: Den64: Retro N64-emulator
+Short: N64-emulator voor je eigen games: HD, savestates, elke controller. Geen ads.
+
+Den64 is een snelle, moderne N64-emulator voor Android, gebouwd op de opensource-core Mupen64Plus-Next met de GLideN64-renderer. Speel je eigen gamebestanden op je telefoon, tablet, Android-handheld of Android TV, zonder gedoe met instellingen.
+Probeer het 90 minuten gratis voordat je koopt. Kies een map, druk op Spelen: Den64 doet de rest.
+
+GEEN INSTELWERK
+• Wijs Den64 de map met je eigen gamebestanden (.z64, .n64, .v64, .zip of .7z) en je bibliotheek wordt automatisch gemaakt, ook uit archieven met meerdere versies van een game
+• Patches voor ROM-hacks en vertalingen (.bps / .ips) worden automatisch toegepast, zonder je bestanden te wijzigen
+• Slimme standaardinstellingen per game: Den64 weet welke games op een memory card opslaan en welke rumble ondersteunen, en stelt elke game voor je in
+• Drie eenvoudige grafische presets (Nauwkeurig, HD, Prestaties) in plaats van tientallen plug-inopties
+
+SCHERPER DAN OOIT
+• 2× en 3× HD-opschaling voor strak 3D
+• Optioneel 16:9-breedbeeld
+• Scanline- en CRT-schermfilters
+• Hogeresolutie-texturepacks die je al hebt, met één tik geïmporteerd
+• Game-instellingen: geef elke game een eigen oriëntatie, schermfilter, beeldverhouding, grafische instellingen en doorspoelsnelheid
+
+OVERAL OPSLAAN
+• 11 savestate-sloten met miniaturen: Auto, Snel, Herstel en 8 van jezelf
+• Snel opslaan / laden via het menu of een controllersnelkoppeling
+• Automatisch opslaan bij afsluiten en automatisch verdergaan bij terugkeer
+• Gamesaves worden automatisch weggeschreven, plus elke paar minuten een herstelstate voor als een game vastloopt
+• Maak een back-up van al je saves, states, instellingen en knopindelingen in één bestand en zet ze terug op een nieuwe telefoon
+• Automatische back-up na elke sessie naar een bestand naar keuze (zet het in je cloudmap)
+• Maak het per ongeluk laden van een state ongedaan
+
+SPEEL OP JOUW MANIER
+• Staande modus: de game boven, de bediening eronder, zodat je duimen nooit de actie bedekken
+• Slimme aanraakknoppen die je kunt verplaatsen, vergroten en verbergen, en die vanzelf verdwijnen als je een controller gebruikt
+• Comboknoppen: één aanraking drukt twee knoppen tegelijk in
+• De meeste Bluetooth- en USB-gamepads en Android-gaminghandhelds werken direct
+• Android TV en Google TV: speel op het grote scherm met een controller
+• Volledige knoptoewijzing, opgeslagen per controller of per game
+• Start games direct vanuit frontends zoals ES-DE, Daijisho en Beacon
+• Tot 4 spelers met 4 controllers, en Den64 onthoudt na opnieuw verbinden wie wie is
+• Rumble op je telefoon of controller
+• Instelbare dode zone en bereik van de stick
+• Volumeregeling voor de game, en je muziek of podcast speelt gewoon door
+• Doorspoelen 2×–4×
+• Cheatcodes, opgeslagen per game
+• Ondersteuning voor Expansion Pak en Transfer Pak
+• Bibliotheek als raster of lijst met zoeken en sorteren (A–Z, recent gespeeld, meest gespeeld, recent toegevoegd)
+• Automatische covers (optioneel), of je eigen coverafbeeldingen gekoppeld aan je games
+
+RESPECTEERT JOU
+• Eén prijs, alles inbegrepen: geen advertenties, geen abonnementen, geen in-app-aankopen
+• Geen gezeur: hooguit één kleine beoordelingskaart in je bibliotheek, nooit tijdens het spelen
+• Geen meldingsrechten nodig, geen online controles
+• Optioneel covers downloaden: alleen gamenamen worden verzonden, en je kunt het uitzetten
+• Geen accounts, geen analyses, geen tracking
+
+OPEN SOURCE
+Den64 is vrije software onder de GNU GPL v2. De volledige broncode staat op github.com/quillandcell-commits/den64. Door Den64 via Google Play te kopen steun je de ontwikkeling en krijg je automatische updates.
+
+BELANGRIJK
+Den64 bevat geen games, BIOS-bestanden of covers. Je moet je eigen, legaal verkregen gamebestanden gebruiken. Den64 is een onafhankelijk project en is niet verbonden aan, goedgekeurd door of gesponsord door een consolefabrikant of gameuitgever.
+
+Vereist een apparaat met OpenGL ES 3.0. Voor HD-opschaling wordt een recente middenklassetelefoon of beter aanbevolen.
+
+==== fr-FR ====
+Title: Den64 : émulateur N64 rétro
+Short: Émulateur N64 pour vos propres jeux : HD, sauvegardes d'état, toute manette.
+
+Den64 est un émulateur N64 rapide et moderne pour Android, basé sur le cœur open source Mupen64Plus-Next et le moteur de rendu GLideN64. Jouez à vos propres fichiers de jeu sur téléphone, tablette, console portable Android ou Android TV, sans vous battre avec les réglages.
+Essayez-le gratuitement pendant 90 minutes avant d'acheter. Choisissez un dossier, appuyez sur Jouer : Den64 fait le reste.
+
+ZÉRO CONFIGURATION
+• Indiquez à Den64 le dossier contenant vos propres fichiers de jeu (.z64, .n64, .v64, .zip ou .7z) et il crée votre bibliothèque automatiquement, y compris les archives contenant plusieurs versions d'un jeu
+• Patchs de ROM hacks et de traductions (.bps / .ips) appliqués automatiquement, sans toucher à vos fichiers
+• Réglages intelligents par jeu : Den64 sait quels jeux sauvegardent sur carte mémoire et lesquels gèrent la vibration, et configure chacun pour vous
+• Trois préréglages graphiques simples (Précis, HD, Performance) au lieu de dizaines d'options de plugins
+
+PLUS NET QUE JAMAIS
+• Mise à l'échelle HD 2× et 3× pour une 3D nette
+• Écran large 16:9 en option
+• Filtres d'écran lignes de balayage et CRT
+• Packs de textures haute résolution que vous possédez déjà, importés en un geste
+• Réglages du jeu : donnez à chaque jeu sa propre orientation, son filtre d'écran, son format d'image, ses graphismes et sa vitesse d'avance rapide
+
+SAUVEGARDEZ PARTOUT
+• 11 emplacements de sauvegarde d'état avec miniatures : Auto, Rapide, Récupération et 8 à vous
+• Sauvegarde auto en quittant et reprise auto au retour
+• Sauvegardes de cartouche écrites automatiquement, plus un état de récupération toutes les quelques minutes au cas où un jeu se fige
+• Sauvegardez toutes vos sauvegardes, états, réglages et dispositions de boutons dans un seul fichier et restaurez-les sur un nouveau téléphone
+• Sauvegarde automatique après chaque session dans le fichier de votre choix (placez-le dans votre dossier cloud)
+
+JOUEZ À VOTRE FAÇON
+• Mode portrait : le jeu en haut, les commandes en dessous, vos pouces ne cachent jamais l'action
+• Commandes tactiles intelligentes à déplacer, redimensionner et masquer, qui se cachent automatiquement quand une manette est utilisée
+• La plupart des manettes Bluetooth et USB et des consoles portables Android fonctionnent immédiatement
+• Android TV et Google TV : jouez sur grand écran avec une manette
+• Remappage complet des boutons, enregistré par manette ou par jeu
+• Lancez les jeux directement depuis des interfaces comme ES-DE, Daijisho et Beacon
+• Jusqu'à 4 joueurs avec 4 manettes, et Den64 se souvient de qui est qui après une reconnexion
+• Avance rapide 2× à 4×
+• Codes de triche, enregistrés par jeu
+• Prise en charge de l'Expansion Pak et du Transfer Pak
+• Bibliothèque en grille ou en liste avec recherche et tri (A–Z, joués récemment, les plus joués, ajoutés récemment)
+• Jaquettes automatiques (facultatif), ou vos propres images associées à vos jeux
+
+VOUS RESPECTE
+• Un seul prix, tout compris : pas de pub, pas d'abonnement, pas d'achats intégrés
+• Aucune insistance : au plus une petite carte de notation dans votre bibliothèque, jamais pendant le jeu
+• Aucune autorisation de notification requise, aucune vérification en ligne
+• Téléchargement facultatif des jaquettes : seuls les noms des jeux sont envoyés, et vous pouvez le désactiver
+• Pas de compte, pas d'analyses, pas de pistage
+
+OPEN SOURCE
+Den64 est un logiciel libre sous licence GNU GPL v2. Le code source complet est disponible sur github.com/quillandcell-commits/den64. Acheter Den64 sur Google Play soutient son développement et vous donne les mises à jour automatiques.
+
+IMPORTANT
+Den64 n'inclut aucun jeu, fichier BIOS ni jaquette. Vous devez fournir vos propres fichiers de jeu obtenus légalement. Den64 est un projet indépendant, sans lien avec un fabricant de consoles ou un éditeur de jeux, ni approuvé ou sponsorisé par eux.
+
+Nécessite OpenGL ES 3.0. Un téléphone milieu de gamme récent est recommandé pour la HD.
+
+==== de-DE ====
+Title: Den64: Retro-N64-Emulator
+Short: N64-Emulator für deine eigenen Spiele: HD, Speicherstände, jeder Controller.
+
+Den64 ist ein schneller, moderner N64-Emulator für Android, basierend auf dem Open-Source-Kern Mupen64Plus-Next mit dem GLideN64-Renderer. Spiele deine eigenen Spieldateien auf Handy, Tablet, Android-Handheld oder Android TV, ohne an Einstellungen herumzubasteln.
+Teste ihn 90 Minuten kostenlos, bevor du kaufst. Ordner wählen, Spielen drücken: Den64 erledigt den Rest.
+
+OHNE EINRICHTUNG
+• Zeig Den64 den Ordner mit deinen eigenen Spieldateien (.z64, .n64, .v64, .zip oder .7z) und die Bibliothek entsteht automatisch, auch aus Archiven mit mehreren Versionen eines Spiels
+• ROM-Hack- und Übersetzungspatches (.bps / .ips) werden automatisch angewendet, ohne deine Dateien zu verändern
+• Intelligente Standardwerte pro Spiel: Den64 weiß, welche Spiele auf eine Memory Card speichern und welche Rumble unterstützen, und richtet jedes für dich ein
+• Drei einfache Grafik-Voreinstellungen (Genau, HD, Leistung) statt Dutzender Plugin-Optionen
+
+SCHÄRFER ALS JE ZUVOR
+• 2×- und 3×-HD-Hochskalierung für gestochen scharfes 3D
+• Optionales 16:9-Breitbild
+• Scanline- und CRT-Bildschirmfilter
+• Hochauflösende Texturpakete, die du bereits besitzt, mit einem Tipp importiert
+• Spieleinstellungen: Gib jedem Spiel eigene Ausrichtung, eigenen Filter, eigenes Seitenverhältnis, eigene Grafik und Vorspulgeschwindigkeit
+
+ÜBERALL SPEICHERN
+• 11 Speicherstand-Plätze mit Vorschaubildern: Auto, Schnell, Wiederherstellung und 8 eigene
+• Automatisches Speichern beim Verlassen und automatisches Fortsetzen bei der Rückkehr
+• Spielstände werden automatisch geschrieben, dazu alle paar Minuten ein Wiederherstellungsstand, falls ein Spiel einfriert
+• Sichere alle Spielstände, Speicherstände, Einstellungen und Tastenlayouts in einer Datei und stelle sie auf einem neuen Handy wieder her
+• Automatische Sicherung nach jeder Sitzung in eine Datei deiner Wahl (lege sie in deinen Cloud-Ordner)
+
+SPIEL, WIE DU WILLST
+• Hochformat: das Spiel oben, die Steuerung darunter, deine Daumen verdecken nie das Geschehen
+• Intelligente Touch-Steuerung zum Verschieben, Skalieren und Ausblenden, die sich automatisch versteckt, wenn ein Controller genutzt wird
+• Die meisten Bluetooth- und USB-Gamepads und Android-Gaming-Handhelds funktionieren sofort
+• Android TV und Google TV: Spiele auf dem großen Bildschirm mit Controller
+• Vollständige Tastenbelegung, gespeichert pro Controller oder pro Spiel
+• Starte Spiele direkt aus Frontends wie ES-DE, Daijisho und Beacon
+• Bis zu 4 Spieler mit 4 Controllern, und Den64 merkt sich nach dem Neuverbinden, wer wer ist
+• Vorspulen 2×–4×
+• Cheatcodes, gespeichert pro Spiel
+• Unterstützung für Expansion Pak und Transfer Pak
+• Bibliothek als Raster oder Liste mit Suche und Sortierung (A–Z, zuletzt gespielt, meistgespielt, zuletzt hinzugefügt)
+• Automatische Cover (optional) oder eigene Coverbilder, passend zu deinen Spielen
+
+RESPEKTIERT DICH
+• Ein Preis, alles inklusive: keine Werbung, keine Abos, keine In-App-Käufe
+• Kein Nerven: höchstens eine kleine Bewertungskarte in deiner Bibliothek, nie während des Spielens
+• Keine Benachrichtigungsberechtigung nötig, keine Online-Prüfungen
+• Optionaler Cover-Download: Es werden nur Spielnamen gesendet, und du kannst ihn ausschalten
+• Keine Konten, keine Analysen, kein Tracking
+
+OPEN SOURCE
+Den64 ist freie Software unter der GNU GPL v2. Der vollständige Quellcode ist unter github.com/quillandcell-commits/den64 verfügbar. Mit dem Kauf von Den64 bei Google Play unterstützt du die Entwicklung und erhältst automatische Updates.
+
+WICHTIG
+Den64 enthält keine Spiele, BIOS-Dateien oder Cover. Du musst deine eigenen, legal erworbenen Spieldateien bereitstellen. Den64 ist ein unabhängiges Projekt und steht in keiner Verbindung zu Konsolenherstellern oder Spielepublishern und wird von diesen weder unterstützt noch gesponsert.
+
+Erfordert ein Gerät mit OpenGL ES 3.0. Für HD-Hochskalierung wird ein aktuelles Mittelklasse-Handy oder besser empfohlen.
+
+==== hi-IN ====
+Title: Den64: रेट्रो N64 एमुलेटर
+Short: आपके अपने गेम के लिए N64 एमुलेटर: HD, सेव स्टेट, कोई भी कंट्रोलर, बिना विज्ञापन।
+
+Den64 Android के लिए एक तेज़, आधुनिक N64 एमुलेटर है, जो ओपन-सोर्स Mupen64Plus-Next कोर और GLideN64 रेंडरर पर बना है। अपनी गेम फ़ाइलें फ़ोन, टैबलेट, Android हैंडहेल्ड या Android TV पर खेलें, सेटिंग्स की झंझट के बिना।
+खरीदने से पहले 90 मिनट का मुफ़्त ट्रायल लें। फ़ोल्डर चुनें, Play दबाएँ: बाकी Den64 संभाल लेगा।
+
+बिना सेटअप
+• Den64 को अपनी गेम फ़ाइलों (.z64, .n64, .v64, .zip या .7z) वाला फ़ोल्डर दिखाएँ और आपकी लाइब्रेरी अपने-आप बन जाएगी, उन आर्काइव समेत जिनमें किसी गेम के कई वर्ज़न हों
+• ROM हैक और अनुवाद पैच (.bps / .ips) आपकी फ़ाइलों को छुए बिना अपने-आप लागू होते हैं
+• हर गेम के लिए स्मार्ट डिफ़ॉल्ट: Den64 जानता है कि कौन-से गेम मेमोरी कार्ड पर सेव करते हैं और कौन-से रंबल सपोर्ट करते हैं, और हर गेम को आपके लिए सेट कर देता है
+• दर्जनों प्लगइन विकल्पों की जगह तीन आसान ग्राफ़िक्स प्रीसेट (सटीक, HD, परफ़ॉर्मेंस)
+
+पहले से कहीं ज़्यादा साफ़
+• शार्प 3D के लिए 2× और 3× HD अपस्केलिंग
+• वैकल्पिक 16:9 वाइडस्क्रीन
+• स्कैनलाइन और CRT स्क्रीन फ़िल्टर
+• आपके पास पहले से मौजूद हाई-रिज़ॉल्यूशन टेक्सचर पैक, एक टैप में इम्पोर्ट
+• गेम सेटिंग्स: हर गेम को उसका अपना ओरिएंटेशन, स्क्रीन फ़िल्टर, आस्पेक्ट रेशियो, ग्राफ़िक्स और फ़ास्ट-फ़ॉरवर्ड स्पीड दें
+
+कहीं भी सेव करें
+• थंबनेल के साथ 11 सेव-स्टेट स्लॉट: ऑटो, क्विक, रिकवरी और आपके अपने 8
+• मेन्यू या कंट्रोलर शॉर्टकट से क्विक सेव / क्विक लोड
+• बाहर निकलने पर ऑटो-सेव और लौटने पर ऑटो-रिज़्यूम
+• गेम सेव अपने-आप लिखे जाते हैं, साथ ही गेम अटकने की स्थिति के लिए हर कुछ मिनट में एक रिकवरी स्टेट
+• अपने सभी सेव, स्टेट, सेटिंग्स और बटन लेआउट एक फ़ाइल में बैकअप करें और नए फ़ोन पर रीस्टोर करें
+• हर सेशन के बाद आपकी चुनी हुई फ़ाइल में ऑटोमैटिक बैकअप (उसे अपने क्लाउड फ़ोल्डर में रखें)
+• गलती से लोड हुई स्टेट को अनडू करें
+
+अपने तरीके से खेलें
+• पोर्ट्रेट मोड: ऊपर गेम, नीचे कंट्रोल, ताकि आपके अंगूठे कभी एक्शन न ढकें
+• स्मार्ट टच कंट्रोल जिन्हें आप हिला, छोटा-बड़ा और छिपा सकते हैं, और जो कंट्रोलर इस्तेमाल होने पर अपने-आप छिप जाते हैं
+• कॉम्बो बटन: एक टच में दो बटन एक साथ
+• ज़्यादातर Bluetooth और USB गेमपैड और Android गेमिंग हैंडहेल्ड तुरंत काम करते हैं
+• Android TV और Google TV: कंट्रोलर के साथ बड़ी स्क्रीन पर खेलें
+• पूरा बटन रीमैपिंग, हर कंट्रोलर या हर गेम के लिए सेव
+• ES-DE, Daijisho और Beacon जैसे फ़्रंटएंड से सीधे गेम लॉन्च करें
+• 4 कंट्रोलर के साथ 4 खिलाड़ी तक, और दोबारा कनेक्ट होने पर भी Den64 याद रखता है कि कौन कौन-सा खिलाड़ी है
+• फ़ोन या कंट्रोलर पर रंबल
+• स्टिक का डेडज़ोन और रेंज एडजस्ट करें
+• गेम वॉल्यूम कंट्रोल, और आपका संगीत या पॉडकास्ट साथ में चलता रहता है
+• 2×–4× फ़ास्ट-फ़ॉरवर्ड
+• चीट कोड, हर गेम के लिए सेव
+• Expansion Pak और Transfer Pak सपोर्ट
+• सर्च और सॉर्टिंग के साथ ग्रिड या लिस्ट लाइब्रेरी (A–Z, हाल में खेले, सबसे ज़्यादा खेले, हाल में जोड़े)
+• ऑटोमैटिक कवर आर्ट (वैकल्पिक), या आपके गेम से मिलाई गई आपकी अपनी कवर तस्वीरें
+
+आपका सम्मान
+• एक कीमत, सब कुछ शामिल: कोई विज्ञापन नहीं, कोई सब्सक्रिप्शन नहीं, कोई इन-ऐप खरीदारी नहीं
+• कोई परेशानी नहीं: लाइब्रेरी में ज़्यादा से ज़्यादा एक छोटा रेटिंग कार्ड, खेलते समय कभी नहीं
+• नोटिफ़िकेशन अनुमति की ज़रूरत नहीं, कोई ऑनलाइन जाँच नहीं
+• कवर आर्ट डाउनलोड वैकल्पिक: सिर्फ़ गेम के नाम भेजे जाते हैं, और आप इसे बंद कर सकते हैं
+• कोई अकाउंट नहीं, कोई एनालिटिक्स नहीं, कोई ट्रैकिंग नहीं
+
+ओपन सोर्स
+Den64 GNU GPL v2 के तहत मुफ़्त सॉफ़्टवेयर है। पूरा सोर्स कोड github.com/quillandcell-commits/den64 पर उपलब्ध है। Google Play पर Den64 खरीदने से इसके विकास में मदद मिलती है और आपको ऑटोमैटिक अपडेट मिलते हैं।
+
+ज़रूरी
+Den64 में कोई गेम, BIOS फ़ाइल या बॉक्स आर्ट शामिल नहीं है। आपको अपनी कानूनी रूप से प्राप्त गेम फ़ाइलें खुद देनी होंगी। Den64 एक स्वतंत्र प्रोजेक्ट है और किसी भी कंसोल निर्माता या गेम प्रकाशक से संबद्ध, समर्थित या प्रायोजित नहीं है।
+
+OpenGL ES 3.0 वाला डिवाइस ज़रूरी है। HD अपस्केलिंग के लिए हाल का मिड-रेंज या उससे बेहतर फ़ोन सुझाया जाता है।
+
+==== id ====
+Title: Den64: Emulator N64 Retro
+Short: Emulator N64 untuk game milikmu sendiri: HD, save state, controller apa pun.
+
+Den64 adalah emulator N64 yang cepat dan modern untuk Android, dibangun di atas core open source Mupen64Plus-Next dengan renderer GLideN64. Mainkan file game milikmu sendiri di ponsel, tablet, handheld Android, atau Android TV tanpa repot mengatur setelan.
+Coba gratis selama 90 menit sebelum membeli. Pilih folder, tekan Main: Den64 mengurus sisanya.
+
+TANPA PENGATURAN
+• Arahkan Den64 ke folder berisi file game milikmu (.z64, .n64, .v64, .zip, atau .7z) dan perpustakaanmu dibuat otomatis, termasuk arsip yang berisi beberapa versi game
+• Patch ROM hack dan terjemahan (.bps / .ips) diterapkan otomatis tanpa mengubah file-mu
+• Setelan bawaan pintar per game: Den64 tahu game mana yang menyimpan ke memory card dan mana yang mendukung getaran, lalu mengatur masing-masing untukmu
+• Tiga preset grafis sederhana (Akurat, HD, Performa) alih-alih puluhan opsi plugin
+
+LEBIH TAJAM DARI SEBELUMNYA
+• Upscaling HD 2× dan 3× untuk grafis 3D yang tajam
+• Layar lebar 16:9 opsional
+• Filter layar scanline dan CRT
+• Paket tekstur resolusi tinggi yang sudah kamu miliki, diimpor dengan sekali ketuk
+• Setelan game: beri setiap game orientasi, filter layar, rasio aspek, grafis, dan kecepatan fast-forward sendiri
+
+SIMPAN DI MANA SAJA
+• 11 slot save state dengan thumbnail: Auto, Cepat, Pemulihan, dan 8 milikmu sendiri
+• Simpan / muat cepat dari menu atau pintasan controller
+• Simpan otomatis saat keluar dan lanjut otomatis saat kembali
+• Save game ditulis otomatis, plus state Pemulihan setiap beberapa menit jika game macet
+• Cadangkan semua save, state, setelan, dan tata letak tombol ke satu file, lalu pulihkan di ponsel baru
+• Cadangan otomatis setelah setiap sesi ke file pilihanmu (taruh di folder cloud-mu)
+• Batalkan pemuatan state yang tidak disengaja
+
+MAIN SESUKAMU
+• Mode potret: game di atas, kontrol di bawah, jadi jempolmu tidak pernah menutupi aksi
+• Kontrol sentuh pintar yang bisa dipindah, diubah ukurannya, dan disembunyikan, serta tersembunyi otomatis saat controller dipakai
+• Tombol kombo: satu sentuhan menekan dua tombol sekaligus
+• Sebagian besar gamepad Bluetooth dan USB serta handheld gaming Android langsung berfungsi
+• Android TV dan Google TV: main di layar besar dengan controller
+• Pemetaan ulang tombol penuh, disimpan per controller atau per game
+• Jalankan game langsung dari frontend seperti ES-DE, Daijisho, dan Beacon
+• Hingga 4 pemain dengan 4 controller, dan Den64 ingat siapa pemain mana setelah tersambung ulang
+• Getaran di ponsel atau controller
+• Zona mati dan jangkauan stik yang bisa diatur
+• Kontrol volume game, dan musik atau podcast-mu tetap diputar bersamaan
+• Fast-forward 2×–4×
+• Kode cheat, disimpan per game
+• Dukungan Expansion Pak dan Transfer Pak
+• Perpustakaan grid atau daftar dengan pencarian dan pengurutan (A–Z, baru dimainkan, paling sering dimainkan, baru ditambahkan)
+• Sampul otomatis (opsional), atau gambar sampulmu sendiri yang dicocokkan dengan game-mu
+
+MENGHORMATIMU
+• Satu harga, semua termasuk: tanpa iklan, tanpa langganan, tanpa pembelian dalam aplikasi
+• Tanpa mengganggu: paling banyak satu kartu rating kecil di perpustakaanmu, tidak pernah saat bermain
+• Tidak perlu izin notifikasi, tanpa pemeriksaan online
+• Unduhan sampul opsional: hanya nama game yang dikirim, dan bisa kamu matikan
+• Tanpa akun, tanpa analitik, tanpa pelacakan
+
+OPEN SOURCE
+Den64 adalah perangkat lunak bebas di bawah GNU GPL v2. Kode sumber lengkap tersedia di github.com/quillandcell-commits/den64. Membeli Den64 di Google Play mendukung pengembangannya dan memberimu pembaruan otomatis.
+
+PENTING
+Den64 tidak menyertakan game, file BIOS, atau sampul. Kamu harus menyediakan file game sendiri yang diperoleh secara legal. Den64 adalah proyek independen dan tidak berafiliasi dengan, didukung, atau disponsori oleh produsen konsol atau penerbit game mana pun.
+
+Memerlukan perangkat dengan OpenGL ES 3.0. Ponsel kelas menengah terbaru atau lebih baik disarankan untuk upscaling HD.
+
+==== it-IT ====
+Title: Den64: emulatore N64 retrò
+Short: Emulatore N64 per i tuoi giochi: HD, salvataggi di stato, qualsiasi controller.
+
+Den64 è un emulatore N64 veloce e moderno per Android, basato sul core open source Mupen64Plus-Next con il renderer GLideN64. Gioca ai tuoi file di gioco su telefono, tablet, console portatile Android o Android TV, senza perdere tempo con le impostazioni.
+Provalo gratis per 90 minuti prima di acquistarlo. Scegli una cartella, premi Gioca: al resto pensa Den64.
+
+ZERO CONFIGURAZIONE
+• Indica a Den64 la cartella con i tuoi file di gioco (.z64, .n64, .v64, .zip o .7z) e la libreria si crea da sola, anche dagli archivi che contengono più versioni di un gioco
+• Patch di ROM hack e traduzioni (.bps / .ips) applicate automaticamente, senza modificare i tuoi file
+• Impostazioni predefinite intelligenti per gioco: Den64 sa quali giochi salvano su memory card e quali supportano la vibrazione, e configura ognuno per te
+• Tre semplici preset grafici (Preciso, HD, Prestazioni) invece di decine di opzioni dei plugin
+
+PIÙ NITIDO CHE MAI
+• Upscaling HD 2× e 3× per un 3D nitido
+• Widescreen 16:9 opzionale
+• Filtri schermo scanline e CRT
+• Pacchetti di texture ad alta risoluzione che già possiedi, importati con un tocco
+• Impostazioni del gioco: dai a ogni gioco orientamento, filtro, formato, grafica e velocità di avanzamento rapido propri
+
+SALVA OVUNQUE
+• 11 slot di salvataggio di stato con miniature: Auto, Rapido, Recupero e 8 tuoi
+• Salvataggio / caricamento rapido dal menu o con una scorciatoia del controller
+• Salvataggio automatico all'uscita e ripresa automatica al ritorno
+• Salvataggi della cartuccia scritti automaticamente, più uno stato di Recupero ogni pochi minuti nel caso un gioco si blocchi
+• Fai il backup di salvataggi, stati, impostazioni e layout dei tasti in un solo file e ripristinali su un nuovo telefono
+• Backup automatico dopo ogni sessione in un file a tua scelta (mettilo nella tua cartella cloud)
+
+GIOCA A MODO TUO
+• Modalità verticale: il gioco sopra, i comandi sotto, così i pollici non coprono mai l'azione
+• Comandi touch intelligenti da spostare, ridimensionare e nascondere, che si nascondono da soli quando usi un controller
+• Pulsanti combo: un tocco preme due tasti insieme
+• La maggior parte dei gamepad Bluetooth e USB e delle console portatili Android funziona subito
+• Android TV e Google TV: gioca sul grande schermo con un controller
+• Rimappatura completa dei tasti, salvata per controller o per gioco
+• Avvia i giochi direttamente da frontend come ES-DE, Daijisho e Beacon
+• Fino a 4 giocatori con 4 controller, e Den64 ricorda chi è chi dopo una riconnessione
+• Vibrazione su telefono o controller
+• Volume del gioco regolabile, e la tua musica o il tuo podcast continuano in sottofondo
+• Avanzamento rapido 2×–4×
+• Codici cheat, salvati per gioco
+• Supporto per Expansion Pak e Transfer Pak
+• Libreria a griglia o elenco con ricerca e ordinamento (A–Z, giocati di recente, più giocati, aggiunti di recente)
+• Copertine automatiche (facoltative), o le tue immagini abbinate ai tuoi giochi
+
+TI RISPETTA
+• Un solo prezzo, tutto incluso: niente pubblicità, abbonamenti o acquisti in-app
+• Niente insistenze: al massimo una piccola scheda di valutazione nella libreria, mai durante il gioco
+• Nessuna autorizzazione per le notifiche, nessun controllo online
+• Download facoltativo delle copertine: vengono inviati solo i nomi dei giochi, e puoi disattivarlo
+• Niente account, niente analisi, nessun tracciamento
+
+OPEN SOURCE
+Den64 è software libero con licenza GNU GPL v2. Il codice sorgente completo è disponibile su github.com/quillandcell-commits/den64. Acquistare Den64 su Google Play ne sostiene lo sviluppo e ti dà gli aggiornamenti automatici.
+
+IMPORTANTE
+Den64 non include giochi, file BIOS o copertine. Devi fornire i tuoi file di gioco ottenuti legalmente. Den64 è un progetto indipendente e non è affiliato, approvato o sponsorizzato da alcun produttore di console o editore di giochi.
+
+Richiede un dispositivo con OpenGL ES 3.0. Per l'upscaling HD è consigliato un telefono di fascia media recente o superiore.
+
+==== ja-JP ====
+Title: Den64: レトロN64エミュレーター
+Short: 自分のゲーム用N64エミュレーター。HD画質、ステートセーブ、各種コントローラー対応、広告なし。
+
+Den64は、オープンソースのMupen64Plus-NextコアとGLideN64レンダラーを使った、高速でモダンなAndroid向けN64エミュレーターです。ご自身のゲームファイルを、スマホ、タブレット、Android携帯ゲーム機、Android TVで、面倒な設定なしで楽しめます。
+購入前に90分間の無料トライアルでお試しいただけます。フォルダを選んで「プレイ」を押すだけで、あとはDen64におまかせ。
+
+設定不要
+• ご自身のゲームファイル（.z64、.n64、.v64、.zip、.7z）があるフォルダを指定するだけで、ライブラリを自動作成。複数バージョンを含むアーカイブにも対応
+• ROMハックや翻訳パッチ（.bps / .ips）を、元のファイルを変更せずに自動適用
+• ゲームごとの賢い初期設定：メモリーカードに保存するゲームや振動に対応するゲームを判別し、自動で設定
+• 何十ものプラグイン設定の代わりに、3つのシンプルなグラフィックプリセット（正確・HD・パフォーマンス）
+
+かつてない鮮明さ
+• 2倍・3倍のHDアップスケーリングでくっきりした3D
+• 16:9ワイドスクリーン（任意）
+• スキャンライン・CRT画面フィルター
+• お持ちの高解像度テクスチャパックをワンタップで読み込み
+• ゲーム設定：画面の向き、画面フィルター、アスペクト比、グラフィック、早送り速度をゲームごとに設定可能
+
+どこでもセーブ
+• サムネイル付きステートセーブ11枠：オート、クイック、リカバリー、自由に使える8枠
+• メニューやコントローラーのショートカットでクイックセーブ／ロード
+• 終了時に自動セーブ、再開時に自動で続きから
+• ゲーム内セーブは自動で書き込み、さらにフリーズに備えて数分ごとにリカバリーステートを保存
+• セーブ、ステート、設定、ボタン配置を1つのファイルにバックアップし、新しいスマホで復元
+• プレイ後に毎回、選んだファイルへ自動バックアップ（クラウドフォルダに置けます）
+• 誤ってロードしたステートを元に戻せます
+
+自分らしくプレイ
+• 縦画面モード：上にゲーム、下に操作ボタン。指で画面が隠れません
+• 移動・サイズ変更・非表示ができるスマートなタッチ操作。コントローラー使用時は自動で非表示
+• コンボボタン：1回のタッチで2つのボタンを同時押し
+• ほとんどのBluetooth・USBゲームパッドとAndroid携帯ゲーム機にそのまま対応
+• Android TV・Google TV：コントローラーで大画面プレイ
+• ボタン配置を自由に変更、コントローラーごと・ゲームごとに保存
+• ES-DE、Daijisho、Beaconなどのフロントエンドから直接起動
+• 4台のコントローラーで最大4人プレイ。再接続後も誰が何Pかを記憶
+• スマホまたはコントローラーで振動
+• スティックのデッドゾーンと範囲を調整可能
+• ゲーム音量を調整でき、音楽やポッドキャストを流しながらプレイ可能
+• 2〜4倍の早送り
+• チートコード（ゲームごとに保存）
+• 拡張パックと転送パックに対応
+• グリッド／リスト表示のライブラリ、検索と並べ替え（名前順、最近プレイ、プレイ回数順、追加順）
+• カバー画像の自動取得（任意）、またはご自身の画像を設定
+
+あなたを尊重
+• 買い切り、すべて込み：広告なし、サブスクなし、アプリ内課金なし
+• しつこくしません：表示されるのはライブラリの小さな評価カードが最大1回だけ。プレイ中は表示されません
+• 通知の許可は不要、オンライン認証なし
+• カバー画像のダウンロードは任意：送信されるのはゲーム名のみで、オフにもできます
+• アカウント不要、分析なし、トラッキングなし
+
+オープンソース
+Den64はGNU GPL v2のフリーソフトウェアです。全ソースコードはgithub.com/quillandcell-commits/den64で公開しています。Google PlayでDen64を購入すると開発の支援になり、自動アップデートが受けられます。
+
+重要
+Den64にはゲーム、BIOSファイル、パッケージ画像は含まれていません。合法的に入手したご自身のゲームファイルをご用意ください。Den64は独立したプロジェクトであり、ゲーム機メーカーやゲーム会社とは一切関係がなく、承認や後援も受けていません。
+
+OpenGL ES 3.0対応端末が必要です。HDアップスケーリングには、最近のミドルレンジ以上のスマホをおすすめします。
+
+==== ko-KR ====
+Title: Den64: 레트로 N64 에뮬레이터
+Short: 내 게임을 위한 N64 에뮬레이터: HD, 상태 저장, 모든 컨트롤러 지원, 광고 없음.
+
+Den64는 오픈 소스 Mupen64Plus-Next 코어와 GLideN64 렌더러를 기반으로 한 빠르고 현대적인 Android용 N64 에뮬레이터입니다. 내 게임 파일을 휴대폰, 태블릿, Android 휴대용 게임기, Android TV에서 복잡한 설정 없이 즐기세요.
+구매 전에 90분 무료 체험으로 사용해 보세요. 폴더를 고르고 플레이를 누르면 나머지는 Den64가 알아서 합니다.
+
+설정 필요 없음
+• 내 게임 파일(.z64, .n64, .v64, .zip, .7z)이 있는 폴더를 지정하면 라이브러리가 자동으로 만들어지며, 여러 버전이 담긴 압축 파일도 지원합니다
+• ROM 핵과 번역 패치(.bps / .ips)를 원본 파일을 건드리지 않고 자동 적용
+• 게임별 스마트 기본값: 메모리 카드에 저장하는 게임과 진동을 지원하는 게임을 알아서 설정
+• 수십 개의 플러그인 옵션 대신 간단한 그래픽 프리셋 3가지(정확, HD, 성능)
+
+그 어느 때보다 선명하게
+• 2배·3배 HD 업스케일링으로 선명한 3D
+• 16:9 와이드스크린(선택)
+• 스캔라인 및 CRT 화면 필터
+• 이미 가지고 있는 고해상도 텍스처 팩을 탭 한 번으로 가져오기
+• 게임 설정: 게임마다 화면 방향, 화면 필터, 화면비, 그래픽, 빨리 감기 속도를 따로 지정
+
+어디서나 저장
+• 썸네일이 있는 상태 저장 슬롯 11개: 자동, 빠른 저장, 복구, 그리고 내 슬롯 8개
+• 메뉴나 컨트롤러 단축키로 빠른 저장/불러오기
+• 나갈 때 자동 저장, 돌아오면 자동 이어하기
+• 게임 세이브 자동 기록, 게임이 멈출 때를 대비해 몇 분마다 복구 상태 저장
+• 모든 세이브, 상태, 설정, 버튼 배치를 파일 하나로 백업하고 새 휴대폰에서 복원
+• 매 세션 후 원하는 파일로 자동 백업(클라우드 폴더에 두세요)
+• 실수로 불러온 상태 되돌리기
+
+내 방식대로 플레이
+• 세로 모드: 위에는 게임, 아래에는 컨트롤러가 있어 손가락이 화면을 가리지 않습니다
+• 이동, 크기 조절, 숨기기가 가능하고 컨트롤러 사용 시 자동으로 숨는 스마트 터치 컨트롤
+• 콤보 버튼: 한 번 터치로 두 버튼을 동시에
+• 대부분의 블루투스·USB 게임패드와 Android 휴대용 게임기가 바로 작동
+• Android TV 및 Google TV: 컨트롤러로 큰 화면에서 플레이
+• 컨트롤러별 또는 게임별로 저장되는 전체 버튼 재설정
+• ES-DE, Daijisho, Beacon 같은 프런트엔드에서 바로 게임 실행
+• 컨트롤러 4개로 최대 4인 플레이, 재연결 후에도 플레이어 순서를 기억
+• 휴대폰 또는 컨트롤러 진동
+• 스틱 데드존과 범위 조절
+• 게임 볼륨 조절, 음악이나 팟캐스트를 들으며 플레이 가능
+• 2×–4× 빨리 감기
+• 게임별로 저장되는 치트 코드
+• 확장팩 및 전송팩 지원
+• 검색과 정렬(가나다순, 최근 플레이, 많이 플레이, 최근 추가)이 되는 그리드 또는 목록 라이브러리
+• 자동 커버 아트(선택) 또는 내 커버 이미지 지정
+
+사용자를 존중합니다
+• 한 번 구매로 모든 기능: 광고, 구독, 인앱 구매 없음
+• 귀찮게 하지 않음: 라이브러리에 작은 평가 카드가 최대 한 번, 게임 중에는 절대 없음
+• 알림 권한 필요 없음, 온라인 확인 없음
+• 커버 아트 다운로드는 선택 사항: 게임 이름만 전송되며 끌 수 있습니다
+• 계정, 분석, 추적 없음
+
+오픈 소스
+Den64는 GNU GPL v2 자유 소프트웨어입니다. 전체 소스 코드는 github.com/quillandcell-commits/den64 에서 볼 수 있습니다. Google Play에서 Den64를 구매하면 개발을 지원하고 자동 업데이트를 받을 수 있습니다.
+
+중요
+Den64에는 게임, BIOS 파일, 박스 아트가 포함되어 있지 않습니다. 합법적으로 얻은 본인의 게임 파일을 사용해야 합니다. Den64는 독립 프로젝트이며 어떤 게임기 제조사나 게임 퍼블리셔와도 관련이 없고, 그들의 보증이나 후원을 받지 않습니다.
+
+OpenGL ES 3.0을 지원하는 기기가 필요합니다. HD 업스케일링에는 최신 중급형 이상 휴대폰을 권장합니다.
+
+==== pl-PL ====
+Title: Den64: emulator N64 retro
+Short: Emulator N64 do Twoich gier: HD, zapisy stanu, dowolny kontroler. Bez reklam.
+
+Den64 to szybki, nowoczesny emulator N64 na Androida, oparty na otwartym rdzeniu Mupen64Plus-Next z rendererem GLideN64. Graj we własne pliki gier na telefonie, tablecie, handheldzie z Androidem lub Android TV, bez grzebania w ustawieniach.
+Wypróbuj za darmo przez 90 minut przed zakupem. Wybierz folder, naciśnij Graj: resztą zajmie się Den64.
+
+ZERO KONFIGURACJI
+• Wskaż Den64 folder z własnymi plikami gier (.z64, .n64, .v64, .zip lub .7z), a biblioteka utworzy się automatycznie, także z archiwów zawierających kilka wersji gry
+• Łatki ROM hacków i tłumaczeń (.bps / .ips) nakładane automatycznie, bez zmieniania Twoich plików
+• Inteligentne ustawienia domyślne dla każdej gry: Den64 wie, które gry zapisują na karcie pamięci, a które obsługują wibracje, i konfiguruje każdą za Ciebie
+• Trzy proste profile grafiki (Dokładny, HD, Wydajność) zamiast dziesiątek opcji wtyczek
+
+OSTRZEJ NIŻ KIEDYKOLWIEK
+• Skalowanie HD 2× i 3× dla wyraźnej grafiki 3D
+• Opcjonalny obraz panoramiczny 16:9
+• Filtry ekranu scanline i CRT
+• Paczki tekstur w wysokiej rozdzielczości, które już masz, importowane jednym dotknięciem
+• Ustawienia gry: nadaj każdej grze własną orientację, filtr ekranu, proporcje, grafikę i prędkość przewijania
+
+ZAPISUJ WSZĘDZIE
+• 11 slotów zapisu stanu z miniaturami: Auto, Szybki, Odzyskiwanie i 8 własnych
+• Szybki zapis / odczyt z menu lub skrótem kontrolera
+• Automatyczny zapis przy wyjściu i automatyczne wznowienie po powrocie
+• Zapisy gry tworzone automatycznie, a do tego stan odzyskiwania co kilka minut na wypadek zawieszenia gry
+• Zrób kopię wszystkich zapisów, stanów, ustawień i układów przycisków w jednym pliku i przywróć je na nowym telefonie
+• Automatyczna kopia po każdej sesji do wybranego pliku (umieść go w folderze w chmurze)
+• Cofnij przypadkowe wczytanie stanu
+
+GRAJ PO SWOJEMU
+• Tryb pionowy: gra u góry, sterowanie pod spodem, więc kciuki nigdy nie zasłaniają akcji
+• Inteligentne sterowanie dotykowe, które możesz przesuwać, skalować i ukrywać, a które chowa się samo, gdy używasz kontrolera
+• Przyciski combo: jedno dotknięcie wciska dwa przyciski naraz
+• Większość padów Bluetooth i USB oraz handheldów z Androidem działa od razu
+• Android TV i Google TV: graj na dużym ekranie z kontrolerem
+• Pełne przypisywanie przycisków, zapisywane dla kontrolera lub gry
+• Uruchamiaj gry bezpośrednio z frontendów takich jak ES-DE, Daijisho i Beacon
+• Do 4 graczy z 4 kontrolerami, a Den64 pamięta, kto jest kim po ponownym połączeniu
+• Wibracje w telefonie lub kontrolerze
+• Regulowana martwa strefa i zakres gałki
+• Regulacja głośności gry, a Twoja muzyka lub podcast gra dalej
+• Przewijanie 2×–4×
+• Kody, zapisywane dla każdej gry
+• Obsługa Expansion Pak i Transfer Pak
+• Biblioteka w siatce lub liście z wyszukiwaniem i sortowaniem (A–Z, ostatnio grane, najczęściej grane, ostatnio dodane)
+• Automatyczne okładki (opcjonalnie) lub własne obrazy dopasowane do gier
+
+SZANUJE CIĘ
+• Jedna cena, wszystko w zestawie: bez reklam, subskrypcji i zakupów w aplikacji
+• Bez natręctwa: najwyżej jedna mała karta oceny w bibliotece, nigdy podczas gry
+• Nie wymaga uprawnień do powiadomień, bez weryfikacji online
+• Opcjonalne pobieranie okładek: wysyłane są tylko nazwy gier, a funkcję można wyłączyć
+• Bez kont, bez analityki, bez śledzenia
+
+OPEN SOURCE
+Den64 to wolne oprogramowanie na licencji GNU GPL v2. Pełny kod źródłowy jest dostępny na github.com/quillandcell-commits/den64. Kupując Den64 w Google Play, wspierasz jego rozwój i otrzymujesz automatyczne aktualizacje.
+
+WAŻNE
+Den64 nie zawiera żadnych gier, plików BIOS ani okładek. Musisz dostarczyć własne, legalnie uzyskane pliki gier. Den64 to niezależny projekt, niepowiązany z żadnym producentem konsol ani wydawcą gier i przez nich niepopierany ani niesponsorowany.
+
+Wymaga urządzenia z OpenGL ES 3.0. Do skalowania HD zalecany jest nowszy telefon ze średniej półki lub lepszy.
+
+==== pt-BR ====
+Title: Den64: Emulador N64 Retrô
+Short: Emulador N64 para seus próprios jogos: HD, save states, qualquer controle.
+
+Den64 é um emulador N64 rápido e moderno para Android, baseado no núcleo open source Mupen64Plus-Next com o renderizador GLideN64. Jogue seus próprios arquivos de jogo no celular, tablet, portátil Android ou Android TV, sem ficar mexendo em configurações.
+Experimente grátis por 90 minutos antes de comprar. Escolha uma pasta, toque em Jogar: o Den64 faz o resto.
+
+ZERO CONFIGURAÇÃO
+• Aponte o Den64 para a pasta com seus próprios arquivos de jogo (.z64, .n64, .v64, .zip ou .7z) e ele monta sua biblioteca automaticamente, inclusive arquivos compactados com várias versões de um jogo
+• Patches de ROM hacks e traduções (.bps / .ips) aplicados automaticamente, sem alterar seus arquivos
+• Padrões inteligentes por jogo: o Den64 sabe quais jogos salvam em memory card e quais suportam vibração, e configura cada um para você
+• Três predefinições gráficas simples (Preciso, HD, Desempenho) em vez de dezenas de opções de plugins
+
+MAIS NÍTIDO QUE NUNCA
+• Upscaling HD 2× e 3× para um 3D nítido
+• Tela widescreen 16:9 opcional
+• Filtros de tela scanline e CRT
+• Pacotes de texturas em alta resolução que você já tem, importados com um toque
+• Configurações do jogo: dê a cada jogo sua própria orientação, filtro de tela, proporção, gráficos e velocidade de avanço rápido
+
+SALVE EM QUALQUER LUGAR
+• 11 slots de save state com miniaturas: Auto, Rápido, Recuperação e 8 seus
+• Salvar / carregar rápido pelo menu ou por um atalho do controle
+• Salvamento automático ao sair e retomada automática ao voltar
+• Saves do cartucho gravados automaticamente, além de um estado de Recuperação a cada poucos minutos caso um jogo trave
+• Faça backup de todos os saves, estados, configurações e layouts de botões em um único arquivo e restaure em um celular novo
+• Backup automático após cada sessão em um arquivo à sua escolha (coloque na sua pasta da nuvem)
+
+JOGUE DO SEU JEITO
+• Modo retrato: o jogo em cima, os controles embaixo, para seus polegares nunca cobrirem a ação
+• Controles de toque inteligentes que você pode mover, redimensionar e ocultar, e que se escondem sozinhos quando um controle está em uso
+• Botões combo: um toque aperta dois botões ao mesmo tempo
+• A maioria dos controles Bluetooth e USB e portáteis de jogos Android funciona na hora
+• Android TV e Google TV: jogue na tela grande com um controle
+• Remapeamento completo de botões, salvo por controle ou por jogo
+• Abra jogos direto de frontends como ES-DE, Daijisho e Beacon
+• Até 4 jogadores com 4 controles, e o Den64 lembra quem é quem depois de reconectar
+• Vibração no celular ou no controle
+• Zona morta e alcance do analógico ajustáveis
+• Controle de volume do jogo, e sua música ou podcast continua tocando junto
+• Avanço rápido 2×–4×
+• Códigos de trapaça, salvos por jogo
+• Suporte a Expansion Pak e Transfer Pak
+• Biblioteca em grade ou lista com busca e ordenação (A–Z, jogados recentemente, mais jogados, adicionados recentemente)
+• Capas automáticas (opcional) ou suas próprias imagens associadas aos seus jogos
+
+RESPEITA VOCÊ
+• Um preço, tudo incluído: sem anúncios, sem assinaturas, sem compras no app
+• Sem insistência: no máximo um pequeno cartão de avaliação na biblioteca, nunca durante o jogo
+• Não exige permissão de notificações nem verificações online
+• Download opcional de capas: apenas os nomes dos jogos são enviados, e você pode desativar
+• Sem contas, sem análises, sem rastreamento
+
+CÓDIGO ABERTO
+Den64 é software livre sob a GNU GPL v2. O código-fonte completo está disponível em github.com/quillandcell-commits/den64. Comprar o Den64 no Google Play apoia o desenvolvimento e garante atualizações automáticas.
+
+IMPORTANTE
+O Den64 não inclui jogos, arquivos de BIOS ou capas. Você precisa fornecer seus próprios arquivos de jogo obtidos legalmente. O Den64 é um projeto independente e não é afiliado, endossado ou patrocinado por nenhum fabricante de consoles ou editora de jogos.
+
+Requer um dispositivo com OpenGL ES 3.0. Recomenda-se um celular intermediário recente ou superior para o upscaling HD.
+
+==== es ====
+Title: Den64: emulador N64 retro
+Short: Emulador N64 para tus propios juegos: HD, guardado de estado, cualquier mando.
+
+Den64 es un emulador N64 rápido y moderno para Android, basado en el núcleo de código abierto Mupen64Plus-Next con el renderizador GLideN64. Juega a tus propios archivos de juego en tu teléfono, tableta, consola portátil Android o Android TV, sin pelearte con los ajustes.
+Pruébalo gratis durante 90 minutos antes de comprarlo. Elige una carpeta, pulsa Jugar: Den64 hace el resto.
+
+SIN CONFIGURACIÓN
+• Indica a Den64 la carpeta con tus propios archivos de juego (.z64, .n64, .v64, .zip o .7z) y crea tu biblioteca automáticamente, incluidos los archivos comprimidos con varias versiones de un juego
+• Parches de ROM hacks y traducciones (.bps / .ips) aplicados automáticamente, sin tocar tus archivos
+• Ajustes inteligentes por juego: Den64 sabe qué juegos guardan en tarjeta de memoria y cuáles admiten vibración, y configura cada uno por ti
+• Tres preajustes gráficos sencillos (Preciso, HD, Rendimiento) en lugar de docenas de opciones de plugins
+
+MÁS NÍTIDO QUE NUNCA
+• Escalado HD 2× y 3× para un 3D nítido
+• Pantalla panorámica 16:9 opcional
+• Filtros de pantalla de líneas de escaneo y CRT
+• Paquetes de texturas en alta resolución que ya tienes, importados con un toque
+• Ajustes del juego: da a cada juego su propia orientación, filtro de pantalla, relación de aspecto, gráficos y velocidad de avance rápido
+
+GUARDA EN CUALQUIER MOMENTO
+• 11 ranuras de guardado de estado con miniaturas: Auto, Rápida, Recuperación y 8 propias
+• Guardado / carga rápida desde el menú o con un atajo del mando
+• Guardado automático al salir y reanudación automática al volver
+• Partidas guardadas escritas automáticamente, más un estado de Recuperación cada pocos minutos por si un juego se congela
+• Copia todas tus partidas, estados, ajustes y diseños de botones en un solo archivo y restáuralos en un teléfono nuevo
+• Copia automática tras cada sesión en el archivo que elijas (ponlo en tu carpeta de la nube)
+
+JUEGA A TU MANERA
+• Modo vertical: el juego arriba y los controles abajo, para que tus pulgares nunca tapen la acción
+• Controles táctiles inteligentes que puedes mover, redimensionar y ocultar, y que se ocultan solos al usar un mando
+• La mayoría de mandos Bluetooth y USB y consolas portátiles Android funcionan al instante
+• Android TV y Google TV: juega en la pantalla grande con un mando
+• Reasignación completa de botones, guardada por mando o por juego
+• Abre juegos directamente desde frontends como ES-DE, Daijisho y Beacon
+• Hasta 4 jugadores con 4 mandos, y Den64 recuerda quién es quién tras reconectar
+• Vibración en el teléfono o en el mando
+• Control de volumen del juego, y tu música o pódcast sigue sonando a la vez
+• Avance rápido 2×–4×
+• Códigos de trucos, guardados por juego
+• Compatible con Expansion Pak y Transfer Pak
+• Biblioteca en cuadrícula o lista con búsqueda y orden (A–Z, jugados recientemente, más jugados, añadidos recientemente)
+• Carátulas automáticas (opcional) o tus propias imágenes asociadas a tus juegos
+
+TE RESPETA
+• Un solo precio, todo incluido: sin anuncios, sin suscripciones, sin compras dentro de la app
+• Sin insistir: como mucho, una pequeña tarjeta de valoración en tu biblioteca, nunca mientras juegas
+• No requiere permiso de notificaciones ni comprobaciones en línea
+• Descarga opcional de carátulas: solo se envían los nombres de los juegos, y puedes desactivarla
+• Sin cuentas, sin analíticas, sin rastreo
+
+CÓDIGO ABIERTO
+Den64 es software libre bajo la GNU GPL v2. El código fuente completo está disponible en github.com/quillandcell-commits/den64. Comprar Den64 en Google Play apoya su desarrollo y te da actualizaciones automáticas.
+
+IMPORTANTE
+Den64 no incluye juegos, archivos BIOS ni carátulas. Debes aportar tus propios archivos de juego obtenidos legalmente. Den64 es un proyecto independiente y no está afiliado, respaldado ni patrocinado por ningún fabricante de consolas ni editor de juegos.
+
+Requiere un dispositivo con OpenGL ES 3.0. Se recomienda un teléfono de gama media reciente o superior para el escalado HD.
+
+==== th ====
+Title: Den64: อีมูเลเตอร์ N64 เรโทร
+Short: อีมูเลเตอร์ N64 สำหรับเกมของคุณเอง: HD, เซฟสเตต, รองรับทุกจอย, ไม่มีโฆษณา
+
+Den64 คืออีมูเลเตอร์ N64 ที่รวดเร็วและทันสมัยสำหรับ Android สร้างบนคอร์โอเพนซอร์ส Mupen64Plus-Next พร้อมตัวเรนเดอร์ GLideN64 เล่นไฟล์เกมของคุณเองบนโทรศัพท์ แท็บเล็ต เครื่องเกมพกพา Android หรือ Android TV โดยไม่ต้องวุ่นวายกับการตั้งค่า
+ทดลองใช้ฟรี 90 นาทีก่อนซื้อ เลือกโฟลเดอร์ กดเล่น ที่เหลือ Den64 จัดการให้
+
+ไม่ต้องตั้งค่า
+• ชี้ Den64 ไปยังโฟลเดอร์ที่มีไฟล์เกมของคุณ (.z64, .n64, .v64, .zip หรือ .7z) แล้วคลังเกมจะสร้างขึ้นอัตโนมัติ รวมถึงไฟล์บีบอัดที่มีเกมหลายเวอร์ชัน
+• แพตช์ ROM hack และแพตช์แปลภาษา (.bps / .ips) ถูกใช้โดยอัตโนมัติ โดยไม่แตะต้องไฟล์ของคุณ
+• ค่าเริ่มต้นอัจฉริยะรายเกม: Den64 รู้ว่าเกมไหนเซฟลงเมมโมรีการ์ดและเกมไหนรองรับการสั่น แล้วตั้งค่าให้ทุกเกม
+• พรีเซ็ตกราฟิกง่าย ๆ 3 แบบ (แม่นยำ, HD, ประสิทธิภาพ) แทนตัวเลือกปลั๊กอินนับสิบ
+
+คมชัดกว่าที่เคย
+• อัปสเกล HD 2× และ 3× ให้ภาพ 3D คมชัด
+• จอไวด์สกรีน 16:9 (ไม่บังคับ)
+• ฟิลเตอร์หน้าจอ scanline และ CRT
+• นำเข้าแพ็กเท็กซ์เจอร์ความละเอียดสูงที่คุณมีอยู่แล้วได้ในแตะเดียว
+• การตั้งค่าเกม: กำหนดการหมุนจอ ฟิลเตอร์ อัตราส่วนภาพ กราฟิก และความเร็วกรอเร็วแยกให้แต่ละเกม
+
+เซฟได้ทุกที่
+• ช่องเซฟสเตต 11 ช่องพร้อมภาพย่อ: อัตโนมัติ, ด่วน, กู้คืน และอีก 8 ช่องของคุณ
+• เซฟ / โหลดด่วนจากเมนูหรือปุ่มลัดบนจอย
+• เซฟอัตโนมัติเมื่อออก และเล่นต่ออัตโนมัติเมื่อกลับมา
+• บันทึกเซฟเกมอัตโนมัติ พร้อมสเตตกู้คืนทุกไม่กี่นาทีเผื่อเกมค้าง
+• สำรองเซฟ สเตต การตั้งค่า และเลย์เอาต์ปุ่มทั้งหมดไว้ในไฟล์เดียว แล้วกู้คืนบนโทรศัพท์เครื่องใหม่
+• สำรองอัตโนมัติหลังเล่นทุกครั้งไปยังไฟล์ที่คุณเลือก (เก็บไว้ในโฟลเดอร์คลาวด์ได้)
+• ย้อนกลับเมื่อเผลอโหลดสเตตผิด
+
+เล่นในแบบของคุณ
+• โหมดแนวตั้ง: เกมอยู่ด้านบน ปุ่มควบคุมอยู่ด้านล่าง นิ้วไม่บังฉาก
+• ปุ่มสัมผัสอัจฉริยะที่ย้าย ปรับขนาด และซ่อนได้ และซ่อนเองเมื่อใช้จอย
+• ปุ่มคอมโบ: แตะครั้งเดียวกดสองปุ่มพร้อมกัน
+• จอยบลูทูธและ USB ส่วนใหญ่ รวมถึงเครื่องเกมพกพา Android ใช้งานได้ทันที
+• Android TV และ Google TV: เล่นบนจอใหญ่ด้วยจอย
+• ตั้งค่าปุ่มใหม่ได้ทั้งหมด บันทึกแยกตามจอยหรือตามเกม
+• เปิดเกมได้โดยตรงจากฟรอนต์เอนด์อย่าง ES-DE, Daijisho และ Beacon
+• เล่นได้สูงสุด 4 คนด้วย 4 จอย และ Den64 จำได้ว่าใครเป็นผู้เล่นคนไหนหลังเชื่อมต่อใหม่
+• การสั่นบนโทรศัพท์หรือจอย
+• ปรับเดดโซนและระยะของอนาล็อกได้
+• ปรับระดับเสียงเกมได้ และเพลงหรือพอดแคสต์ของคุณยังเล่นต่อไปพร้อมกัน
+• กรอเร็ว 2×–4×
+• โค้ดโกง บันทึกแยกตามเกม
+• รองรับ Expansion Pak และ Transfer Pak
+• คลังเกมแบบตารางหรือรายการ พร้อมค้นหาและจัดเรียง (A–Z, เล่นล่าสุด, เล่นบ่อยที่สุด, เพิ่มล่าสุด)
+• ภาพปกอัตโนมัติ (ไม่บังคับ) หรือใช้ภาพปกของคุณเอง
+
+เคารพคุณ
+• ราคาเดียว ได้ครบทุกอย่าง: ไม่มีโฆษณา ไม่มีการสมัครสมาชิก ไม่มีการซื้อในแอป
+• ไม่รบกวน: มีการ์ดให้คะแนนเล็ก ๆ ในคลังเกมอย่างมากหนึ่งครั้ง ไม่แสดงระหว่างเล่น
+• ไม่ต้องขอสิทธิ์การแจ้งเตือน ไม่มีการตรวจสอบออนไลน์
+• ดาวน์โหลดภาพปกได้ตามต้องการ: ส่งเฉพาะชื่อเกม และปิดได้
+• ไม่มีบัญชี ไม่มีการวิเคราะห์ ไม่มีการติดตาม
+
+โอเพนซอร์ส
+Den64 เป็นซอฟต์แวร์เสรีภายใต้ GNU GPL v2 ซอร์สโค้ดทั้งหมดอยู่ที่ github.com/quillandcell-commits/den64 การซื้อ Den64 บน Google Play ช่วยสนับสนุนการพัฒนาและได้รับอัปเดตอัตโนมัติ
+
+สำคัญ
+Den64 ไม่มีเกม ไฟล์ BIOS หรือภาพกล่องเกมใด ๆ คุณต้องใช้ไฟล์เกมของคุณเองที่ได้มาอย่างถูกกฎหมาย Den64 เป็นโปรเจกต์อิสระ ไม่มีส่วนเกี่ยวข้อง ไม่ได้รับการรับรองหรือสนับสนุนจากผู้ผลิตเครื่องเกมหรือผู้จัดจำหน่ายเกมรายใด
+
+ต้องใช้อุปกรณ์ที่รองรับ OpenGL ES 3.0 แนะนำโทรศัพท์ระดับกลางรุ่นใหม่ขึ้นไปสำหรับการอัปสเกล HD
+
+==== tr-TR ====
+Title: Den64: Retro N64 Emülatörü
+Short: Kendi oyunların için N64 emülatörü: HD, durum kaydı, her kontrolcü. Reklamsız.
+
+Den64, Android için hızlı ve modern bir N64 emülatörüdür; açık kaynaklı Mupen64Plus-Next çekirdeği ve GLideN64 işleyicisi üzerine kuruludur. Kendi oyun dosyalarını telefonunda, tabletinde, Android el konsolunda veya Android TV'de, ayarlarla uğraşmadan oyna.
+Satın almadan önce 90 dakika ücretsiz dene. Bir klasör seç, Oyna'ya bas: gerisini Den64 halleder.
+
+SIFIR KURULUM
+• Den64'ü kendi oyun dosyalarının (.z64, .n64, .v64, .zip veya .7z) bulunduğu klasöre yönlendir, kitaplığın otomatik oluşsun; bir oyunun birden çok sürümünü içeren arşivler dahil
+• ROM hack ve çeviri yamaları (.bps / .ips) dosyalarına dokunmadan otomatik uygulanır
+• Oyun başına akıllı varsayılanlar: Den64 hangi oyunların hafıza kartına kaydettiğini ve hangilerinin titreşimi desteklediğini bilir, her birini senin için ayarlar
+• Onlarca eklenti seçeneği yerine üç basit grafik ön ayarı (Doğru, HD, Performans)
+
+HİÇ OLMADIĞI KADAR NET
+• Keskin 3D için 2× ve 3× HD ölçekleme
+• İsteğe bağlı 16:9 geniş ekran
+• Tarama çizgisi ve CRT ekran filtreleri
+• Zaten sahip olduğun yüksek çözünürlüklü doku paketleri, tek dokunuşla içe aktarılır
+• Oyun ayarları: her oyuna kendi yönünü, ekran filtresini, en-boy oranını, grafiklerini ve hızlı ileri sarma hızını ver
+
+HER YERDE KAYDET
+• Küçük resimli 11 durum kaydı yuvası: Otomatik, Hızlı, Kurtarma ve 8 tane senin
+• Menüden veya kontrolcü kısayoluyla hızlı kaydet / yükle
+• Çıkarken otomatik kayıt, dönünce otomatik devam
+• Oyun kayıtları otomatik yazılır, ayrıca oyun donarsa diye birkaç dakikada bir Kurtarma durumu
+• Tüm kayıtlarını, durumlarını, ayarlarını ve tuş düzenlerini tek bir dosyaya yedekle ve yeni telefonda geri yükle
+• Her oturumdan sonra seçtiğin dosyaya otomatik yedek (bulut klasörüne koy)
+• Yanlışlıkla yapılan durum yüklemesini geri al
+
+İSTEDİĞİN GİBİ OYNA
+• Dikey mod: oyun üstte, kontroller altta, başparmakların aksiyonu asla kapatmaz
+• Taşıyabildiğin, boyutlandırabildiğin ve gizleyebildiğin, kontrolcü kullanılınca kendiliğinden gizlenen akıllı dokunmatik kontroller
+• Kombo tuşlar: tek dokunuş iki tuşa birden basar
+• Çoğu Bluetooth ve USB oyun kumandası ile Android oyun el konsolu kutudan çıktığı gibi çalışır
+• Android TV ve Google TV: büyük ekranda kontrolcüyle oyna
+• Kontrolcü veya oyun başına kaydedilen tam tuş atama
+• Oyunları ES-DE, Daijisho ve Beacon gibi ön yüzlerden doğrudan başlat
+• 4 kontrolcüyle 4 oyuncuya kadar; Den64 yeniden bağlanınca kimin kim olduğunu hatırlar
+• Telefonda veya kontrolcüde titreşim
+• Ayarlanabilir analog ölü bölge ve menzil
+• Oyun ses kontrolü; müziğin veya podcast'in oyunla birlikte çalmaya devam eder
+• 2×–4× hızlı ileri sarma
+• Oyun başına kaydedilen hile kodları
+• Expansion Pak ve Transfer Pak desteği
+• Arama ve sıralamalı ızgara veya liste kitaplığı (A–Z, son oynanan, en çok oynanan, son eklenen)
+• Otomatik kapak görselleri (isteğe bağlı) veya oyunlarınla eşleşen kendi kapak resimlerin
+
+SANA SAYGI DUYAR
+• Tek fiyat, her şey dahil: reklam yok, abonelik yok, uygulama içi satın alma yok
+• Israr yok: kitaplığında en fazla bir küçük puanlama kartı, oyun sırasında asla
+• Bildirim izni gerekmez, çevrimiçi kontrol yok
+• İsteğe bağlı kapak indirme: yalnızca oyun adları gönderilir ve kapatabilirsin
+• Hesap yok, analiz yok, izleme yok
+
+AÇIK KAYNAK
+Den64, GNU GPL v2 lisanslı özgür bir yazılımdır. Kaynak kodunun tamamı github.com/quillandcell-commits/den64 adresinde. Den64'ü Google Play'den satın almak geliştirilmesini destekler ve otomatik güncellemeler sağlar.
+
+ÖNEMLİ
+Den64 hiçbir oyun, BIOS dosyası veya kapak görseli içermez. Yasal yollarla edindiğin kendi oyun dosyalarını sağlamalısın. Den64 bağımsız bir projedir; hiçbir konsol üreticisi veya oyun yayıncısıyla bağlantılı değildir, onlar tarafından onaylanmaz veya desteklenmez.
+
+OpenGL ES 3.0 destekli bir cihaz gerekir. HD ölçekleme için yeni bir orta seviye telefon veya üstü önerilir.
+
+==== vi ====
+Title: Den64: Giả lập N64 Retro
+Short: Giả lập N64 cho game của riêng bạn: HD, lưu trạng thái, mọi tay cầm, không QC.
+
+Den64 là trình giả lập N64 nhanh và hiện đại cho Android, xây dựng trên lõi mã nguồn mở Mupen64Plus-Next với trình kết xuất GLideN64. Chơi các tệp game của riêng bạn trên điện thoại, máy tính bảng, máy chơi game cầm tay Android hoặc Android TV mà không phải loay hoay với cài đặt.
+Dùng thử miễn phí 90 phút trước khi mua. Chọn thư mục, nhấn Chơi: Den64 lo phần còn lại.
+
+KHÔNG CẦN CÀI ĐẶT
+• Chỉ cho Den64 thư mục chứa các tệp game của bạn (.z64, .n64, .v64, .zip hoặc .7z) và thư viện được tạo tự động, kể cả các tệp nén chứa nhiều phiên bản của một game
+• Bản vá ROM hack và Việt hóa (.bps / .ips) được áp dụng tự động mà không thay đổi tệp của bạn
+• Mặc định thông minh cho từng game: Den64 biết game nào lưu vào thẻ nhớ và game nào hỗ trợ rung, rồi tự thiết lập cho bạn
+• Ba cấu hình đồ họa đơn giản (Chính xác, HD, Hiệu năng) thay vì hàng chục tùy chọn plugin
+
+SẮC NÉT HƠN BAO GIỜ HẾT
+• Nâng cấp HD 2× và 3× cho đồ họa 3D sắc nét
+• Màn hình rộng 16:9 tùy chọn
+• Bộ lọc màn hình scanline và CRT
+• Gói texture độ phân giải cao bạn đã có, nhập chỉ với một chạm
+• Cài đặt game: đặt riêng hướng màn hình, bộ lọc, tỷ lệ khung hình, đồ họa và tốc độ tua nhanh cho từng game
+
+LƯU Ở BẤT CỨ ĐÂU
+• 11 ô lưu trạng thái có ảnh thu nhỏ: Tự động, Nhanh, Khôi phục và 8 ô của riêng bạn
+• Lưu / tải nhanh từ menu hoặc phím tắt tay cầm
+• Tự động lưu khi thoát và tự động chơi tiếp khi quay lại
+• Bản lưu game được ghi tự động, cùng trạng thái Khôi phục vài phút một lần phòng khi game bị treo
+• Sao lưu toàn bộ bản lưu, trạng thái, cài đặt và bố cục nút vào một tệp và khôi phục trên điện thoại mới
+• Tự động sao lưu sau mỗi phiên chơi vào tệp bạn chọn (đặt trong thư mục đám mây)
+• Hoàn tác khi lỡ tải nhầm trạng thái
+
+CHƠI THEO CÁCH CỦA BẠN
+• Chế độ dọc: game ở trên, nút điều khiển ở dưới, ngón tay không bao giờ che màn hình
+• Nút cảm ứng thông minh có thể di chuyển, đổi kích thước, ẩn đi và tự ẩn khi dùng tay cầm
+• Nút combo: một lần chạm nhấn cùng lúc hai nút
+• Hầu hết tay cầm Bluetooth, USB và máy chơi game cầm tay Android hoạt động ngay
+• Android TV và Google TV: chơi trên màn hình lớn bằng tay cầm
+• Đổi phím đầy đủ, lưu theo tay cầm hoặc theo game
+• Mở game trực tiếp từ các frontend như ES-DE, Daijisho và Beacon
+• Tối đa 4 người chơi với 4 tay cầm, Den64 nhớ ai là người chơi nào sau khi kết nối lại
+• Rung trên điện thoại hoặc tay cầm
+• Điều chỉnh vùng chết và phạm vi cần analog
+• Điều chỉnh âm lượng game, nhạc hoặc podcast vẫn phát song song
+• Tua nhanh 2×–4×
+• Mã cheat, lưu theo từng game
+• Hỗ trợ Expansion Pak và Transfer Pak
+• Thư viện dạng lưới hoặc danh sách với tìm kiếm và sắp xếp (A–Z, chơi gần đây, chơi nhiều nhất, thêm gần đây)
+• Ảnh bìa tự động (tùy chọn), hoặc ảnh bìa riêng của bạn
+
+TÔN TRỌNG BẠN
+• Một giá, đầy đủ tính năng: không quảng cáo, không thuê bao, không mua hàng trong ứng dụng
+• Không làm phiền: tối đa một thẻ đánh giá nhỏ trong thư viện, không bao giờ khi đang chơi
+• Không cần quyền thông báo, không kiểm tra trực tuyến
+• Tải ảnh bìa là tùy chọn: chỉ gửi tên game, và bạn có thể tắt
+• Không tài khoản, không phân tích, không theo dõi
+
+MÃ NGUỒN MỞ
+Den64 là phần mềm tự do theo giấy phép GNU GPL v2. Toàn bộ mã nguồn có tại github.com/quillandcell-commits/den64. Mua Den64 trên Google Play giúp hỗ trợ phát triển và nhận cập nhật tự động.
+
+QUAN TRỌNG
+Den64 không bao gồm game, tệp BIOS hay ảnh bìa nào. Bạn phải tự cung cấp các tệp game có được hợp pháp. Den64 là dự án độc lập, không liên kết, không được chứng thực hay tài trợ bởi bất kỳ nhà sản xuất máy chơi game hay nhà phát hành game nào.
+
+Yêu cầu thiết bị hỗ trợ OpenGL ES 3.0. Nên dùng điện thoại tầm trung đời mới trở lên để nâng cấp HD.

@@ -1,0 +1,57 @@
+<en-US>
+New: a small, optional rating card in your library. It never appears during play, and it's gone for good once you rate Den64 or tap No thanks.
+</en-US>
+<ar>
+جديد: بطاقة تقييم صغيرة واختيارية في مكتبتك. لا تظهر أبدًا أثناء اللعب، وتختفي نهائيًا بمجرد التقييم أو النقر على لا، شكرًا.
+</ar>
+<zh-TW>
+新功能：遊戲庫中新增一張小型、可選的評分卡片。遊玩時絕不會出現，只要評分或點選「不用了，謝謝」，就不會再顯示。
+</zh-TW>
+<nl-NL>
+Nieuw: een kleine, optionele beoordelingskaart in je bibliotheek. Hij verschijnt nooit tijdens het spelen en verdwijnt voorgoed zodra je beoordeelt of op Nee, bedankt tikt.
+</nl-NL>
+<fr-FR>
+Nouveau : une petite carte de notation facultative dans votre bibliothèque. Elle n'apparaît jamais pendant le jeu et disparaît définitivement dès que vous notez l'app ou touchez « Non merci ».
+</fr-FR>
+<de-DE>
+Neu: eine kleine, optionale Bewertungskarte in deiner Bibliothek. Sie erscheint nie während des Spielens und verschwindet dauerhaft, sobald du bewertest oder auf „Nein danke“ tippst.
+</de-DE>
+<hi-IN>
+नया: आपकी लाइब्रेरी में एक छोटा, वैकल्पिक रेटिंग कार्ड। यह खेलते समय कभी नहीं दिखता, और रेटिंग देने या नहीं, धन्यवाद पर टैप करने के बाद हमेशा के लिए गायब हो जाता है।
+</hi-IN>
+<id>
+Baru: kartu rating kecil dan opsional di perpustakaanmu. Kartu ini tidak pernah muncul saat bermain, dan hilang selamanya begitu kamu memberi rating atau mengetuk Tidak, terima kasih.
+</id>
+<it-IT>
+Novità: una piccola scheda di valutazione facoltativa nella tua libreria. Non appare mai durante il gioco e sparisce per sempre quando lasci una valutazione o tocchi «No, grazie».
+</it-IT>
+<ja-JP>
+新機能：ライブラリに小さな評価カード（任意）を追加しました。プレイ中には表示されず、評価するか「今後表示しない」をタップすると二度と表示されません。
+</ja-JP>
+<ko-KR>
+새 기능: 라이브러리에 작고 선택적인 평가 카드가 추가되었습니다. 게임 중에는 절대 나타나지 않으며, 평가하거나 '괜찮아요'를 누르면 다시 표시되지 않습니다.
+</ko-KR>
+<pl-PL>
+Nowość: mała, opcjonalna karta oceny w bibliotece. Nigdy nie pojawia się podczas gry i znika na zawsze, gdy ocenisz aplikację lub dotkniesz „Nie, dziękuję”.
+</pl-PL>
+<pt-BR>
+Novo: um pequeno cartão de avaliação opcional na sua biblioteca. Ele nunca aparece durante o jogo e some para sempre assim que você avalia ou toca em Não, obrigado.
+</pt-BR>
+<es-419>
+Novedad: una pequeña tarjeta de valoración opcional en tu biblioteca. Nunca aparece mientras juegas y desaparece para siempre en cuanto valoras la app o tocas «No, gracias».
+</es-419>
+<es-ES>
+Novedad: una pequeña tarjeta de valoración opcional en tu biblioteca. Nunca aparece mientras juegas y desaparece para siempre en cuanto valoras la app o tocas «No, gracias».
+</es-ES>
+<es-US>
+Novedad: una pequeña tarjeta de valoración opcional en tu biblioteca. Nunca aparece mientras juegas y desaparece para siempre en cuanto valoras la app o tocas «No, gracias».
+</es-US>
+<th>
+ใหม่: การ์ดให้คะแนนขนาดเล็กแบบไม่บังคับในคลังเกม ไม่แสดงระหว่างเล่นเกม และจะหายไปถาวรเมื่อคุณให้คะแนนหรือแตะ ไม่ล่ะ ขอบคุณ
+</th>
+<tr-TR>
+Yeni: kitaplığında küçük, isteğe bağlı bir puanlama kartı. Oyun sırasında asla görünmez; puan verdiğinde veya Hayır, teşekkürler'e dokunduğunda kalıcı olarak kaybolur.
+</tr-TR>
+<vi>
+Mới: một thẻ đánh giá nhỏ, không bắt buộc trong thư viện. Thẻ không bao giờ xuất hiện khi đang chơi và biến mất vĩnh viễn khi bạn đánh giá hoặc chạm Không, cảm ơn.
+</vi>

@@ -33,3 +33,6 @@ tools/emu_install.txt
 tools/emu_run.txt
 tools/emu_status.txt
 tools/emu_shot.png
+/tools/emu_target.txt
+/tools/avd_list.txt
+/tools/emu_start.txt
